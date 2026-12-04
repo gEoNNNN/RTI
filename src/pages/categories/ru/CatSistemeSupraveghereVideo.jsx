@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemeSupraveghereVideo() {
@@ -720,131 +721,7 @@ export default function CatSistemeSupraveghereVideo() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <h2 className="ql-align-center">
-                    Системы видеонаблюдения для бизнеса в Молдове 
-                  </h2>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    <strong>
-                      Системы видеонаблюдения для магазинов в Кишиневе
-                    </strong>
-                     могут защитить ваш бизнес от кражи, вторжения, пожара или наводнения. Сетевые или уличные видеокамеры можно встретить в каждом общественном здании, ведь это самый эффективный способ обеспечить безопасность для клиентов и для сотрудников.
-                  </p>
-                  <p>
-                    Независимо от того, нужна ли вам широко распространенная система, которая может охватывать несколько мест, или несколько камер для наблюдения за вашим магазином, есть решение для каждого.
-                  </p>
-                  <p>
-                    <strong>
-                      Системы сетевого видеонаблюдения в Молдове 
-                    </strong>
-                    являются самыми востребованными на сегодняшний день. Эти системы работают вместе с IP-камерами для цифровой записи и хранения видео из сети, что позволяет передавать больший объем информации. Мы можем предложить вам IP видеорегистраторы DVR, которые означают видеонаблюдение профессионального уровня. 
-                    <strong>
-                      IP видеонаблюдение в Кишиневе 
-                    </strong>
-                    обеспечивает невероятное качество видео и высокий уровень безопасности программного обеспечения. Данные с этих камер поступают в сетевые видеорегистраторы, они обеспечивают запись и хранение достаточно больших объемов данных.
-                  </p>
-                  <p>
-                    Если вам требуется вести наблюдение за небольшой территорией, рекомендуем выбрать
-                    <strong>
-                       аналоговые камеры в Молдове. 
-                    </strong>
-                    Запись с таких камер моментально передается на регистратор, а вы можете наблюдать съемку в режиме реального времени. С помощью таких камер легче всего вести видеонаблюдение для бизнеса или для ресторанов. Аналоговые камеры могут быть любого размера и их достаточно просто поместить в любой предмет.
-                  </p>
-                  <p>
-                    Но обеспечение безопасности является не единственной функцией наблюдения. Например, 
-                    <strong>
-                      купить видеосистемы для ресторанов в Кишиневе 
-                    </strong>
-                    рекомендуется для мониторинга работы сотрудников, соблюдения санитарных норм и процесса изготовления блюд. Таким образом вы сможете найти видеосистемы и видеорегистраторы NVR. Мы поможем вам выбрать правильное решение, спроектировать и настроить вашу систему, чтобы все работало надежно и эффективно! Вы также можете выбрать в нашем каталоге проходные турникеты и звуковые системы.
-                  </p>
-                  <p>
-                    Мы предлагаем вам
-                    <span>
-                       товары и комплексные решения для автоматизации бизнеса
-                    </span>
-                    :
-                  </p>
-                  <ul>
-                    <li>
-                      <a href="https://rti.md/ru/category/echipamente-fiscale" target="_blank">
-                        Фискальное оборудование
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/pospc-specializat" target="_blank">
-                        POS оборудование
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/scanere-coduri-de-bare" target="_blank">
-                        Сканеры штрих-кодов
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/cantare-comerciale" target="_blank">
-                        Торговые весы
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/imprimante" target="_blank">
-                        Принтеры
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/solutii-automatizare-horeca" target="_blank">
-                        Автоматизация HoReCa
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/automatizare-retail" target="_blank">
-                        Автоматизация розничной торговли
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/supraveghere-video" target="_blank">
-                        Системы видеонаблюдения
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/sisteme-de-parcare" target="_blank">
-                        Парковочные системы
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/panouri-digitale" target="_blank">
-                        Цифровые вывески
-                      </a>
-                    </li>
-                  </ul>
-                  <p>
-                    <br />
-                  </p>
-                  <p className="ql-align-center">
-                    Компания RTI - 
-                    <a href="https://rti.md/ru" target="_blank">
-                      Автоматизация бизнес процессов в Молдове
-                    </a>
-                    !
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Расширить 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sisteme-supraveghere-video" />
         </div>
       </app-product-category>
       </app-product-category>

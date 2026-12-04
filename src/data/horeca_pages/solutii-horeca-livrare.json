@@ -1,0 +1,208 @@
+{
+ "blocks": [
+  {
+   "type": "hero",
+   "title": "Livrare",
+   "bgImage": {
+    "path": "public/widgets/files/96d54e29-2c86-47fd-8d52-032979b8c797.jpg"
+   },
+   "overlay": "linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 108.24%)",
+   "links": null
+  },
+  {
+   "type": "breadcrumbs",
+   "items": [
+    {
+     "title": "Principala",
+     "link": "/"
+    },
+    {
+     "title": "Solutii",
+     "link": "/"
+    },
+    {
+     "title": "Automatizare HoReCa",
+     "link": "/solutii-automatizare-horeca"
+    },
+    {
+     "title": "Livrare"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "title": "<h1>Software pentru gestionarea livrărilor</h1>",
+   "description": "<p>Creșteți veniturile și eficientizați activitatea afacerii dumneavoastră cu software-ul inteligent Syrve pentru gestionarea livrărilor, conceput pentru implementare rapidă și administrarea centralizată a comenzilor provenite din multiple canale de vânzare.</p><p>Sistemul facilitează preluarea și procesarea eficientă a comenzilor, monitorizarea livrărilor, reducerea timpului de așteptare și optimizarea proceselor operaționale, contribuind la îmbunătățirea calității serviciilor și creșterea gradului de satisfacție a clienților.</p>",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4-kCCG6cuVM",
+    "image": {
+     "path": "public/widgets/files/da35be07-11fa-476f-a474-9374e933d4c9.png"
+    }
+   }
+  },
+  {
+   "type": "offers",
+   "button": {
+    "text": "Trimiteți o cerere",
+    "link": "/contacte"
+   },
+   "information": [
+    {
+     "number": "−50 % ",
+     "title": "Ofertă specială: −50 % la trecerea de la un alt software",
+     "description": "Treceți la Syrve cu o reducere de 50 %. Software și echipamente pentru sectorul HoReCa — totul sub control: consumul de produse, costul de producție, veniturile și activitatea personalului în timp real."
+    },
+    {
+     "title": "Mai puține pierderi, mai mult profit",
+     "description": "Restaurantele care au implementat Syrve reduc pierderile cu 20–30 % în medie încă din primele luni. Aveți o imagine reală a situației în fiecare zi, nu doar la sfârșitul lunii."
+    },
+    {
+     "title": "Tot ce este necesar pentru funcționarea unui restaurant",
+     "description": "Previziuni bazate pe IA și rapoarte fiabile, comenzi către furnizori și livrare, asistență 24/7. De la 59 €/lună."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "Software-ul Syrve",
+   "description": "Un sistem special de planificare a resurselor întreprinderii, destinat automatizării evidenței contabile în restaurante, baruri, cafenele și servicii de livrare a preparatelor gata preparate.",
+   "disclaimer": "Prețurile menționate în pachetele de mai sus sunt exprimate în euro, fără TVA.",
+   "packages": [
+    {
+     "title": "Basic",
+     "description": "Aplicație pentru întreprinderile mici",
+     "price": "39 EURO/lună",
+     "content": "<ul>\n<li>Asistență tehnică de nivel BASIC </li>\n<li>Preț pe punct de vânzare (POS)*</li>\n</ul>"
+    },
+    {
+     "title": "Professional",
+     "description": "Funcții avansate pentru restaurante",
+     "price": "59 EURO/lună",
+     "content": "<ul>\n<li>Asistență tehnică de nivel BASIC </li>\n<li>Preț pe punct de vânzare (POS)*</li>\n</ul>"
+    },
+    {
+     "title": "Enterprise",
+     "description": "Pentru marile lanțuri de restaurante ",
+     "price": "89 EURO/lună",
+     "content": "<ul>\n<li>Asistență tehnică de nivel BASIC</li>\n<li>Preț pe punct de vânzare (POS)*</li>\n</ul>"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Etapele de pregatire ",
+   "cards": [
+    {
+     "image": {
+      "path": "public/widgets/files/b5f5a617-f874-4aee-96f2-e563b2a571aa.png"
+     },
+     "title": "Planificam",
+     "description": "Planificam proiectul in concordanta cu specificul afacerii. Convenim detaliile proiectului si semnam contractul."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/c9e89176-062d-4cfa-a2e2-c2255081b4c3.svg"
+     },
+     "title": "Implementam",
+     "description": "Instalam si configuram echipamente. Implementam software. Instruim personalul pentru a lucra cu sistemul Syrve."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/6574c7ce-b953-4dfa-bdfe-90cc2ce1ae96.svg"
+     },
+     "title": "Lansam",
+     "description": "In ziua lansarii livrarii, specialistii nostri ajuta angajatii dvs. sa evite greselile atunci cand opereaza cu sistemul."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7b36ce37-e33b-4f00-ab2e-2d5c75f474ac.svg"
+     },
+     "title": "Insotim",
+     "description": "Dupa lansarea livrarii va oferim servicii de mentenanta, instruire a personalului si suport informational. "
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "title": "Proiecte realizate",
+   "slides": [
+    {
+     "title": "Fuior Gourmet",
+     "image": {
+      "path": "public/widgets/files/37669ff5-92d4-4806-be42-acf34e23c0fd.jpg"
+     }
+    },
+    {
+     "title": "Sincer",
+     "image": {
+      "path": "public/widgets/files/64744a86-aa5c-4f22-8997-0298d050c725.jpg"
+     }
+    },
+    {
+     "title": "Aproape",
+     "image": {
+      "path": "public/widgets/files/a3206ba6-e9e1-4413-bc4a-323e7f3054e2.jpg"
+     }
+    },
+    {
+     "title": "Black Rabbit Gastro-Burrow",
+     "image": {
+      "path": "public/widgets/files/453e4609-f21c-434c-9539-a8c2cbc86bad.jpg"
+     }
+    },
+    {
+     "title": "Castel Mimi",
+     "image": {
+      "path": "public/widgets/files/81fd7214-9b4c-4d3d-825b-6ac10bb8cb99.jpg"
+     }
+    },
+    {
+     "title": "Chernomorka",
+     "image": {
+      "path": "public/widgets/files/4b039216-6d8f-4656-a5a9-e77cf2dc729e.jpg"
+     }
+    },
+    {
+     "title": "Draft",
+     "image": {
+      "path": "public/widgets/files/7e09cb0b-fff3-406a-99b9-0cd6a9ff2acf.jpg"
+     }
+    },
+    {
+     "title": "Esushi",
+     "image": {
+      "path": "public/widgets/files/0b13ec28-d220-4299-b33d-65ec12168d1b.jpg"
+     }
+    },
+    {
+     "title": "Gastrobar",
+     "image": {
+      "path": "public/widgets/files/a99f6e6d-4739-4943-bad4-3f378e91422b.jpg"
+     }
+    },
+    {
+     "title": "Mangal",
+     "image": {
+      "path": "public/widgets/files/ee85b3b2-e279-45a7-8d2a-d8a8ba6c0e7c.jpg"
+     }
+    },
+    {
+     "title": "Motif",
+     "image": {
+      "path": "public/widgets/files/9ad63158-a276-42fb-af23-38336ae0af09.jpg"
+     }
+    },
+    {
+     "title": "Teatrul Gastronomic",
+     "image": {
+      "path": "public/widgets/files/b2e0197c-7341-4968-b897-c075262b4426.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "type": "seo",
+   "description": "<p><strong>Echipamente si sistem de gestiune pentru automatizarea restaurantelor in Moldova.</strong></p><p>Afacerea restaurantelor este ca un univers unic in care absolut toate procesele de afaceri se impletesc. Acest domeniu este mereu dinamic si intr-o dezvoltare continua. De aceea puteti vedea cum se deschid tot mai multe restaurante, cafenele si baruri noi. Instalarea echipamentelor pentru automatizare de restaurante in Chisinau va permite sa controlati si sa reglementati toate procesele care au loc. Tehnologiile moderne ajuta la combinarea intr-un singur loc a bucatariei, a depozitului, a holului si a casei de marcat cu toate schimbarile care au loc. Instalarea si configurarea software pentru automatizare de cafenea in Moldova vor simplifica si imbunatati munca atat a angajatilor, cat si a conducerii.</p><p>Un sistem convenabil si extins pentru o astfel de optimizare este sistem CRM dedicat HoReCa in Chisinau. Acest sistem va permite sa gestionati restaurantul, finantele si alte obiecte dintr-un singur software. Dupa instalarea programului, angajatii vor fi capabili sa gestioneze toate procesele de afaceri:</p><ul><li>Vanzari si acceptarea comenzilor;</li><li>Introducerea modificarilor privind clientii;</li><li>Decontari, precum si emiterea cecurilor;</li></ul><p>Sistem CRM pentru automatizare de baruri in Moldova, creste semnificativ productivitatea muncii si calitatea deservirii a angajatilor catre vizitatorii. Se organizeaza un control peste tot ce se intampla pe teritoriul institutiei.</p><p>Automatizare restaurant in Chisinau, este extrem de eficienta, ca metoda de gestionare electronica centralizata a tuturor proceselor institutiei. Personalizarea programului si echipamentele moderne va permit sa minimizati sau sa eliminati complet erorile la preluarea comenzilor si la intocmirea facturilor. Servicii de mentenanta pentru cafenea in Moldova organizate corect va creste semnificativ calitatea contabilitatii, a personalului si a sistemelor de supraveghere video. Va oferim sa procurati echipamente de la producatori de incredere, precum si sa primiti servicii de garantie si reparatie a echipamentelor de bar. Rezolvam toate cererile de instalare, operare si reparatii.</p><p>Noi oferim produse si solutii complexe pentru automatizarea afacerilor:</p><ul><li><a href=\"/category/echipamente-fiscale\">Echipamente fiscale</a></li><li><a href=\"/category/pospc-specializat\">Echipamente POS</a></li><li><a href=\"/category/scanere-coduri-de-bare\">Scanere codurilor de bare</a></li><li><a href=\"/category/cantare-comerciale\">Cantare comerciale</a></li><li><a href=\"/category/imprimante\">Imprimante</a></li><li><a href=\"/solutii-automatizare-horeca\">Automatizare HoReCa</a></li><li><a href=\"/automatizare-retail\">Automatizare retail</a></li><li><a href=\"/supraveghere-video\">Sisteme de supraveghere video</a></li><li><a href=\"/sisteme-de-parcare\">Sisteme de parcare</a></li><li><a href=\"/panouri-digitale\">Panouri digitale</a></li></ul><p><br></p><p>Compania RTI - <a href=\"/\" style=\"background-color: rgb(255, 255, 255); color: rgb(22, 22, 22);\">Automatizarea proceselor de afaceri in Moldova</a></p>"
+  }
+ ]
+}

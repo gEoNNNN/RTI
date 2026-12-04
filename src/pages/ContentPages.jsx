@@ -83,16 +83,20 @@ export function ArticlePage() {
   if (!article) return <NotFoundPage />;
   const newsLabel = t('blog.categoryPage.title', 'Noutăți');
   return (
-    <div className="site__body">
-      <PageHeader title={article.title} crumbs={[{ label: newsLabel, to: to('/noutati') }, { label: article.title }]} />
+    <div className="site__body article-page">
+      <PageHeader
+        title={article.title}
+        crumbs={[{ label: newsLabel, to: to('/noutati') }, { label: article.title }]}
+        containerStyle={{ maxWidth: 890 }}
+      />
       <div className="block">
-        <div className="container" style={{ paddingTop: 30, paddingBottom: 60 }}>
+        <div className="container" style={{ paddingTop: 0, paddingBottom: 60 }}>
           <div style={{ maxWidth: 860, margin: '0 auto' }}>
             {article.image && (
               <img
                 src={imgUrl(article.image)}
                 alt={article.title}
-                style={{ width: '100%', borderRadius: 4, marginBottom: 24 }}
+                style={{ width: '100%', marginBottom: 32 }}
               />
             )}
             <div

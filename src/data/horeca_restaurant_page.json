@@ -1,0 +1,437 @@
+{
+ "hero": {
+  "title": "Software și echipamente pentru automatizarea restaurantelor",
+  "description": "Soluții profesionale pentru automatizarea restaurantelor, cafenelelor, barurilor, cantinelor și unităților de tip fast-food.<br>Oferim servicii complete de automatizare a afacerilor din domeniul HoReCa, de la pregătirea pentru deschiderea localului și implementarea soluțiilor software și hardware până la asistență și mentenanță tehnică.",
+  "bgImage": {
+   "path": "public/images/Modern Restaurant POS Device Display.png"
+  }
+ },
+ "solutions": {
+  "slides": [
+   {
+    "image": {
+     "path": "public/widgets/files/4f97ce99-f445-4289-8c70-919addc9996e.jpg"
+    },
+    "label": "Restaurant",
+    "target": {
+     "url": "/solutii-horeca-restaurant"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/75085013-09ae-4862-befe-5c2859c10445.jpg"
+    },
+    "label": "Cafenea",
+    "target": {
+     "url": "/solutii-horeca-cafenea"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/4adf268d-0fa1-4a10-bafb-565843da591e.jpg"
+    },
+    "label": "Bar",
+    "target": {
+     "url": "/solutii-horeca-bar"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/1086b844-1794-41aa-83fb-569fb5d4f49a.jpg"
+    },
+    "label": "Fast Food",
+    "target": {
+     "url": "/solutii-automatizare-fast-food"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/b4c05c20-e7e8-4ed3-a2a9-7d11e5be68f9.jpg"
+    },
+    "label": "Sala de evenimente",
+    "target": {
+     "url": "/solutii-horeca-sala-de-evenimente"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/3e22183c-567d-4a90-9637-5138b3bda1ef.jpg"
+    },
+    "label": "Livrare",
+    "target": {
+     "url": "/solutii-horeca-livrare"
+    }
+   }
+  ]
+ },
+ "entrust": {
+  "title": "Peste 300 de proiecte realizate",
+  "description": "Descoperiți experiența clienților RTI și beneficiile utilizării soluțiilor noastre de automatizare în domeniul HoReCa.",
+  "slides": [
+   {
+    "image": {
+     "path": "public/widgets/files/0442f173-02ea-4383-a37e-f5a30cebdc92.png"
+    },
+    "description": "Compania RTI ne-a furnizat soluții complete pentru facilitarea proceselor de gestiune și control al rețelei de berării DRAFT. Astăzi este foarte important să poți urmări online toate activitățile afacerii. Acest lucru ne permite să fim pregătiți să reacționăm la toate schimbările și să gestionăm eficient rețeaua de la distanță. Recomand tuturor serviciile companiei RTI...",
+    "author": "Zaitev Roman",
+    "job": "Director comercial",
+    "company": "Rețeaua de berării Draft",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=6hZerpOQGKw",
+     "image": {
+      "path": "public/widgets/files/03703f30-f89c-4e7d-9f5d-0d5766c5216d.png"
+     }
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/3d2f136d-4302-40de-9093-b49f08e117e9.png"
+    },
+    "description": "Datorită sistemului de gestiune a proceselor de business implementat de compania RTI, care include echipamente și software, patiseria noastră obține cele mai calitative rezultate în finanțe și management.",
+    "author": "Dmitrii Bucicov",
+    "job": "Co-fondator rețelei de patiserie Covrigo",
+    "company": "Covrigo",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=M3LiHbD9uI4",
+     "image": {
+      "path": "public/widgets/files/1e8169fb-26f5-4550-b487-2bb9892943fb.png"
+     }
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/b5166e4e-03c0-4083-ac71-0ac361431211.png"
+    },
+    "description": "Lucrăm cu compania RTI încă de la lansarea afacerii. Suntem foarte mulțumiți de colaborarea noastră. Cu încredere recomand tuturor companiilor care activează în domeniul restaurantelor și hotelier să folosească serviciile RTI.",
+    "author": "Mihai Tanase",
+    "job": "Director General",
+    "company": "BERD'S Hotel",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=DOvqtWMoZ_U",
+     "image": {
+      "path": "public/widgets/files/61fe16f8-d4b6-4ff3-838f-b701c1271f9d.png"
+     }
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/cb5a097d-89ad-461c-b71f-05d0052c9c36.png"
+    },
+    "description": "De 10 ani împreună cu compania RTI avem o colaborare frumoasă. În această perioadă, am lansat multe proiecte, dintre care ultimul a fost Gourmet Fourchette. Cooperarea noastră constă în furnizarea și instalarea echipamentelor fiscale, cântare și rețele IT. Recomand cu încredere RTI tuturor agenților economici din Republica Moldova.",
+    "author": "Adrian Lazarencu",
+    "job": "Director general al rețelei de magazine",
+    "company": "Fourchette",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=uSTHbXbwI2I",
+     "image": {
+      "path": "public/widgets/files/23fe3bc7-0bff-465d-8e8b-0638f1dd6d3e.jpg"
+     }
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/239879b5-3e1b-41a1-b321-dc6fd4cc3bf8.jpg"
+    },
+    "description": "Restaurantul Black Rabbit a ales o soluție de gestiune integrată, deoarece este un program all-in-one, care integrează vânzările, achizițiile și toate rapoartele într-un singur sistem. Toate operațiunile financiare și contabilitatea sunt centralizate.",
+    "author": "Ecaterina Zidu",
+    "job": "Manager",
+    "company": "Black Rabbit Gastro-Burrow",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=iUUP_nweJ5k",
+     "image": {
+      "path": "public/widgets/files/5a4beb38-5b90-4f2c-b91c-202c90d778e4.jpg"
+     }
+    }
+   }
+  ]
+ },
+ "offers": {
+  "button": {
+   "text": "Trimiteți o cerere",
+   "link": "/contacte"
+  },
+  "information": [
+   {
+    "number": "−50%",
+    "title": "Ofertă specială: reducere de 50% la trecerea de la un alt software",
+    "description": "Treceți la Syrve și beneficiați de o reducere de 50%. Software și echipamente profesionale pentru sectorul HoReCa, care vă permit să monitorizați în timp real consumul de produse, costurile de producție, veniturile și activitatea personalului."
+   },
+   {
+    "title": "Mai puține pierderi, mai mult profit",
+    "description": "Automatizarea cu Syrve contribuie la reducerea pierderilor, optimizarea consumului de materii prime și îmbunătățirea rentabilității restaurantului. Aveți acces la informații actualizate despre situația afacerii în fiecare zi, nu doar la sfârșitul lunii."
+   },
+   {
+    "title": "Tot ce aveți nevoie pentru gestionarea eficientă a restaurantului",
+    "description": "Prognoze bazate pe inteligență artificială, rapoarte detaliate, gestionarea comenzilor către furnizori, administrarea livrărilor și asistență tehnică 24/7, în funcție de abonamentul și serviciile contractate.<br>Abonamente începând de la 39 €/lună."
+   }
+  ]
+ },
+ "pricing": {
+  "title": "Software-ul Syrve",
+  "description": "Syrve este un sistem integrat de management și planificare a resurselor întreprinderii (ERP), conceput special pentru automatizarea proceselor operaționale și a evidenței de gestiune în restaurante, baruri, cafenele și unități specializate în livrarea preparatelor culinare.",
+  "disclaimer": "Prețurile abonamentelor prezentate mai sus sunt exprimate în euro și nu includ TVA.",
+  "packages": [
+   {
+    "title": "Basic",
+    "description": "Soluție de automatizare pentru afacerile mici din domeniul HoReCa.",
+    "price": "39 €/lună",
+    "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+   },
+   {
+    "title": "Professional",
+    "description": "Funcționalități avansate pentru gestionarea eficientă a restaurantelor.",
+    "price": "59 €/lună",
+    "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+   },
+   {
+    "title": "Enterprise",
+    "description": "Soluție complexă pentru rețelele și lanțurile mari de restaurante.",
+    "price": "89 €/lună",
+    "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+   }
+  ]
+ },
+ "gallery": {
+  "images": [
+   {
+    "image": {
+     "path": "public/widgets/files/2b69cada-0797-4a53-adf7-02da134a7bec.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/04309cb4-1629-4770-a4da-6d3b14145d40.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/0ba7e4c5-1c59-469a-9999-72f14c382e4b.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/d810aa97-6ffc-4a3a-8856-35940d2bf9bc.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/032530bd-26bb-4b4e-8c2d-8586ffdceb6e.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/842ff1ef-1bbd-4298-aac8-1779ef4faac6.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/5b8c53f1-893d-4a54-8285-49bd44fdbb60.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/d395932b-3bd1-484f-b2ec-f28ac3df164b.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/c0c7daee-3883-4a9a-ba67-c4f29cef8e62.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/ca7b6467-d173-4054-a735-d90c74e5024b.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/b4ff3def-80fb-446a-a8ab-0d3e34a0ab93.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/e82ac5cb-406b-4483-8c4e-cad4a6fc75d3.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/a7442ee5-3312-4532-b12a-0ace9b59ec71.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/159eea5e-a8ec-4a15-9282-81654591fcf2.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/ce088db6-2a23-4823-8081-681a327a17d2.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/2a2d677d-b918-49ea-bfc3-411208912c8d.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/345aee17-bbe9-40c0-b21c-37d822fac1fd.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/87cf36d3-c95c-4dc7-9089-a46fa57b750c.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/5de61e0d-4fe6-4d5e-becb-55c7f0df4731.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/adb92f59-49be-47ec-88b4-8cda8aeb0d2c.jpg"
+    }
+   }
+  ]
+ },
+ "equipment": {
+  "title": "Echipamente și accesorii profesionale pentru restaurante",
+  "description": "Echipamentele profesionale destinate domeniului HoReCa sunt concepute pentru a răspunde cerințelor specifice de exploatare din restaurante, cafenele, baruri și bucătării profesionale.<br>În funcție de model, acestea pot oferi rezistență sporită la vărsarea accidentală a lichidelor, umiditate, șocuri mecanice și temperaturi ridicate.<br>Vă punem la dispoziție echipamente profesionale cu garanție de până la 5 ani, în funcție de model și condițiile producătorului, care și-au demonstrat fiabilitatea și eficiența în timp.",
+  "products": [
+   {
+    "image": {
+     "path": "public/widgets/files/cda51cca-123e-4f88-bbf4-69aa3c4cc9a5.png"
+    },
+    "title": "Terminale POS",
+    "description": "Gamă variată de terminale POS profesionale, echipate cu ecrane tactile sau monitoare LCD cu iluminare LED, destinate automatizării vânzărilor și gestionării comenzilor.",
+    "target": {
+     "text": "Mai multe",
+     "url": "/category/sistem-pos"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/af336c99-7791-4d3f-b533-02cc660dc484.jpg"
+    },
+    "title": "Imprimante fiscale",
+    "description": "Imprimante fiscale profesionale pentru înregistrarea operațiunilor comerciale și emiterea bonurilor fiscale, în conformitate cu cerințele legale aplicabile.",
+    "target": {
+     "text": "Mai multe",
+     "url": "/category/echipamente-fiscale"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/630990c3-36ae-4248-8ba0-9f65b9bcd0eb.jpg"
+    },
+    "title": "Imprimante termice",
+    "description": "Imprimante termice cu lățimea hârtiei de 57 sau 80 mm, destinate imprimării comenzilor în bucătării, baruri și alte zone de lucru.",
+    "target": {
+     "text": "Mai multe",
+     "url": "/category/imprimante-termice"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/77a7a0d4-1774-443d-9e14-d077dcd9bf4f.jpg"
+    },
+    "title": "Sertare de bani",
+    "description": "Sertare de bani profesionale, cu compartimente configurabile pentru bancnote și monede și mecanisme de deschidere electronică.",
+    "target": {
+     "text": "Mai multe",
+     "url": "/product/sertar-de-bani-hs-410a"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/bd7b3847-1c32-4cc9-b342-5d5011553548.jpg"
+    },
+    "title": "Scanere de coduri de bare",
+    "description": "Dispozitive pentru identificarea rapidă a produselor, utilizate împreună cu echipamentele POS, casele de marcat sau terminalele mobile compatibile.",
+    "target": {
+     "text": "Mai multe",
+     "url": "/category/scanere-manuale"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/a837411a-5f58-4880-99fa-09d44b3c5a1f.jpg"
+    },
+    "title": "Afișaje pentru clienți",
+    "description": "Afișaje compacte, cu design modern și elegant, destinate prezentării informațiilor privind produsele, prețurile, valoarea comenzilor și sumele de plată.",
+    "target": {
+     "text": "Mai multe",
+     "url": "/category/display-client-pos"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/b8e53a25-ca97-4201-9b7f-857a637f8957.jpg"
+    },
+    "title": "Ecrane pentru bucătărie",
+    "description": "Ecrane tactile pentru gestionarea comenzilor în bucătărie (KDS – Kitchen Display System), care facilitează recepționarea, afișarea și monitorizarea comenzilor în procesul de preparare.",
+    "target": {
+     "text": "Mai multe",
+     "url": "/category/imprimante-termice"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/e92a7c53-c9c1-4aa2-8a44-1009f4075194.jpg"
+    },
+    "title": "Cântare de bucătărie",
+    "description": "Cântare electronice profesionale pentru dozarea precisă a ingredientelor, respectarea gramajelor prevăzute în rețete și standardizarea proceselor de preparare.",
+    "target": {
+     "text": "Mai multe",
+     "url": "/category/cantare-comerciale"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/1c9694d4-23a0-4416-8619-e8a1e041ae6f.jpg"
+    },
+    "title": "Sisteme de supraveghere video",
+    "description": "Camere și sisteme profesionale de supraveghere video, destinate îmbunătățirii securității și monitorizării activității în spațiile HoReCa.",
+    "target": {
+     "text": "Mai multe",
+     "url": "/category/sisteme-supraveghere-video"
+    }
+   }
+  ]
+ },
+ "advantages": {
+  "title": "Proiect la cheie în 4 pași",
+  "advantages": [
+   {
+    "title": "Selectarea, configurarea și programarea echipamentelor",
+    "description": "Selectăm soluții individuale, adaptate specificului afacerii dumneavoastră. Vă oferim un pachet complet de echipamente și software, configurat și testat înainte de implementare."
+   },
+   {
+    "title": "Instalarea și punerea în funcțiune",
+    "description": "Instalăm și configurăm echipamentele și soluțiile software necesare automatizării afacerii dumneavoastră. Oferim garanție pentru echipamentele comercializate, în conformitate cu condițiile aplicabile fiecărui produs."
+   },
+   {
+    "title": "Instruirea profesională a personalului",
+    "description": "Instruim gratuit personalul pentru utilizarea eficientă a sistemului și oferim asistență în configurarea funcționalităților software, în funcție de necesitățile afacerii."
+   },
+   {
+    "title": "Suport tehnic și consultanță",
+    "description": "Departamentul tehnic autorizat al companiei RTI vă oferă consultanță, asistență tehnică și suport la distanță pentru utilizarea și configurarea soluțiilor implementate."
+   }
+  ],
+  "image": {
+   "path": "public/widgets/files/61bd6427-e8a2-47e4-bf57-a907cefd842f.jpg"
+  }
+ },
+ "cta": {
+  "title": "Descoperiți soluția potrivită pentru eficientizarea și dezvoltarea afacerii dumneavoastră!",
+  "button": {
+   "text": "Contactați-ne acum",
+   "link": "/contacte"
+  }
+ },
+ "seo": {
+  "description": "<h2>Software și echipamente pentru automatizarea restaurantelor în Moldova</h2><p>Administrarea unei afaceri din domeniul HoReCa presupune coordonarea simultană a numeroase procese operaționale, de la preluarea comenzilor și prepararea produselor până la gestionarea stocurilor, achizițiilor, personalului și resurselor financiare.</p><p>Automatizarea restaurantelor în Chișinău permite centralizarea acestor procese într-un singur sistem informațional, facilitând gestionarea eficientă a activității și luarea deciziilor pe baza datelor actualizate.</p><p>Tehnologiile moderne permit integrarea bucătăriei, depozitului, sălii de servire și punctelor de vânzare într-un sistem unitar de management.</p><p>Implementarea unui software pentru automatizarea cafenelelor în Moldova contribuie la simplificarea activității personalului, optimizarea proceselor operaționale și îmbunătățirea experienței clienților.</p><h2>Syrve – sistem integrat de management pentru restaurante</h2><p>Software-ul Syrve pentru automatizarea restaurantelor în Chișinău reprezintă o soluție complexă de management, concepută pentru gestionarea centralizată a afacerilor din domeniul HoReCa.</p><p>Sistemul permite administrarea activităților operaționale, comerciale și financiare prin intermediul unei platforme integrate.</p><p>În funcție de abonamentul selectat și modulele implementate, principalele funcționalități ale sistemului pot include:</p><ul><li>Gestionarea vânzărilor și preluarea comenzilor;</li><li>Administrarea meniurilor și a prețurilor;</li><li>Transmiterea comenzilor către bucătărie și bar;</li><li>Gestionarea meselor și a rezervărilor;</li><li>Evidența stocurilor și a materiilor prime;</li><li>Gestionarea achizițiilor și a relațiilor cu furnizorii;</li><li>Configurarea rețetelor și a fișelor tehnologice;</li><li>Calcularea costurilor de producție ale preparatelor;</li><li>Monitorizarea consumului de ingrediente;</li><li>Gestionarea încasărilor și emiterea bonurilor fiscale prin echipamente compatibile;</li><li>Administrarea relațiilor cu clienții și a programelor de fidelizare;</li><li>Gestionarea personalului și monitorizarea activității acestuia;</li><li>Administrarea comenzilor pentru livrare;</li><li>Generarea rapoartelor financiare și operaționale;</li><li>Monitorizarea activității de la distanță.</li></ul><h2>Automatizarea cafenelelor, barurilor și unităților de tip fast-food</h2><p>Sistemele de automatizare pentru baruri și cafenele în Moldova contribuie la creșterea productivității personalului, reducerea timpului de procesare a comenzilor și îmbunătățirea calității serviciilor oferite clienților.</p><p>Prin utilizarea unui sistem integrat de management, administratorii pot monitoriza activitatea localului, analiza performanța vânzărilor și identifica oportunitățile de optimizare a costurilor.</p><p>Soluțiile de automatizare pot fi adaptate diferitelor tipuri de afaceri:</p><ul><li>Restaurante și rețele de restaurante;</li><li>Cafenele și cofetării;</li><li>Baruri și puburi;</li><li>Pizzerii;</li><li>Cantine;</li><li>Unități de tip fast-food;</li><li>Servicii de catering;</li><li>Bucătării specializate în prepararea comenzilor pentru livrare (dark kitchens);</li><li>Unități HoReCa din cadrul hotelurilor.</li></ul><h2>Avantajele automatizării restaurantelor</h2><p>Implementarea unui sistem profesional de automatizare HoReCa în Chișinău oferă numeroase avantaje:</p><ul><li>Centralizarea proceselor de management;</li><li>Reducerea erorilor la preluarea și procesarea comenzilor;</li><li>Optimizarea costurilor operaționale;</li><li>Monitorizarea stocurilor și a consumului de materii prime;</li><li>Reducerea pierderilor de produse;</li><li>Îmbunătățirea controlului financiar;</li><li>Accelerarea procesului de servire a clienților;</li><li>Creșterea productivității personalului;</li><li>Îmbunătățirea calității serviciilor;</li><li>Accesul rapid la rapoarte și indicatori de performanță;</li><li>Sprijinirea procesului decizional;</li><li>Facilitarea dezvoltării și extinderii afacerii.</li></ul><p>Configurarea corespunzătoare a software-ului și utilizarea echipamentelor profesionale contribuie la reducerea erorilor operaționale și la optimizarea activității zilnice a restaurantului.</p><h2>Instalarea și mentenanța echipamentelor pentru HoReCa</h2><p>Compania RTI oferă servicii complete de instalare, configurare și mentenanță a echipamentelor pentru restaurante în Moldova.</p><p>Specialiștii noștri vă oferă:</p><ul><li>Consultanță profesională în alegerea soluțiilor;</li><li>Selectarea echipamentelor și a modulelor software;</li><li>Instalarea și configurarea sistemelor de automatizare;</li><li>Integrarea cu echipamentele fiscale și perifericele compatibile;</li><li>Instruirea personalului;</li><li>Asistență tehnică la distanță;</li><li>Diagnosticarea și remedierea defecțiunilor;</li><li>Servicii de garanție și postgaranție;</li><li>Mentenanță și suport tehnic.</li></ul><p>Întreținerea periodică a echipamentelor și actualizarea soluțiilor software contribuie la menținerea performanței sistemului și la reducerea riscului de întrerupere a activității.</p><h2>Soluții complete pentru automatizarea restaurantelor în Chișinău și Republica Moldova</h2><p>Dacă doriți să cumpărați software și echipamente pentru automatizarea restaurantelor în Moldova, compania RTI vă pune la dispoziție soluții profesionale, adaptate specificului afacerii, volumului de activitate și bugetului dumneavoastră.</p><p>Vă oferim echipamente de la producători de încredere, software specializat pentru domeniul HoReCa și servicii complete de implementare, instruire și suport tehnic.</p><p>Indiferent dacă urmează să deschideți un restaurant, să modernizați un local existent sau să dezvoltați o rețea de restaurante, specialiștii noștri vă ajută să identificați soluția potrivită pentru eficientizarea activității și dezvoltarea afacerii.</p><h2>Produse și soluții complete pentru automatizarea afacerilor</h2><ul><li><a href=\"/category/echipamente-fiscale\">Echipamente fiscale</a></li><li><a href=\"/category/pospc-specializat\">Echipamente POS</a></li><li><a href=\"/category/scanere-coduri-de-bare\">Scanere de coduri de bare</a></li><li><a href=\"/category/cantare-comerciale\">Cântare comerciale</a></li><li><a href=\"/category/imprimante\">Imprimante</a></li><li><a href=\"/solutii-automatizare-horeca\">Automatizare HoReCa</a></li><li><a href=\"/automatizare-retail\">Automatizare retail</a></li><li><a href=\"/supraveghere-video\">Sisteme de supraveghere video</a></li><li><a href=\"/solutii-sisteme-parcare\">Sisteme de parcare</a></li><li><a href=\"/panouri-digitale\">Panouri digitale</a></li></ul><p><a href=\"/\">Compania RTI – Automatizarea proceselor de afaceri în Moldova</a></p>"
+ }
+}

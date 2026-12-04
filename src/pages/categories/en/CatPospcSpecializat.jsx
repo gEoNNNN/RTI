@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatPospcSpecializat() {
@@ -535,99 +536,7 @@ export default function CatPospcSpecializat() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <p>
-                    <strong>
-                      POS computers and POS terminals for business in Moldova
-                    </strong>
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    <strong>
-                      POS computers for retail Chisinau
-                    </strong>
-                     are specialized system units that represent the basis of cash equipment. On the outside, they are not much different from the regular home computer, but they have distinctive functional features. Other devices are connected to this computer, such as a 
-                    <strong>
-                      magnetic card reader,
-                    </strong>
-                     f
-                    <strong>
-                      ingerprint reader
-                    </strong>
-                    , and
-                    <strong>
-                       POS terminals for business
-                    </strong>
-                    . In Moldova, such devices can be found in almost every store, because they have an increased performance.
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    <strong>
-                      POS terminals for restaurants in Chisinau 
-                    </strong>
-                    are professional equipment for trade. Such computers are a great opportunity to accelerate and improve the customer settlement process. POS business equipment is characterized by the following parameters:
-                  </p>
-                  <ul>
-                    <li>
-                      Compact and small in size, which means they can be used in the smallest shops and even in wheeled cafes.
-                    </li>
-                    <li>
-                      High performance - such computers can easily handle large amounts of information and process it quickly.
-                    </li>
-                    <li>
-                      Instead of a hard drive, the information is stored on a flash drive. This allows you to avoid losing important information in the event of a system failure or sudden power outage.
-                    </li>
-                    <li>
-                      To operate another equipment complex as a POS system in Moldova, you do not need the intervention of programmers. Everything is arranged in such a way that an unskilled employee can fully cope with all the functions of the system.
-                    </li>
-                  </ul>
-                  <p>
-                    Perhaps the main argument for buying 
-                    <strong>
-                      POS systems for HoReCa
-                    </strong>
-                     in Chisinau is that the equipment has protection against overheating, blocking, or data loss due to a high-performance processor and a cooling system. This allows you to ensure efficient and uninterrupted work non-stop in any condition.
-                  </p>
-                  <p>
-                    Our company offers you modern and high-quality 
-                    <strong>
-                      POS equipment in Chisinau,
-                    </strong>
-                     as well as its complete installation. You can also choose from our catalog 
-                    <strong>
-                      tax equipment
-                    </strong>
-                     and 
-                    <strong>
-                      barcode scanners.
-                    </strong>
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    RTI company - Business process automation in Moldova
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="pospc-specializat" />
         </div>
       </app-product-category>
       </app-product-category>

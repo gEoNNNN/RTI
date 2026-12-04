@@ -1,7 +1,7 @@
 {
  "Widget Page Header Automatizare PARCARE - RO": {
-  "title": "Sisteme gestionare parcari",
-  "description": "Soluții de automatizare pentru parcări, create pentru a simplifica gestionarea accesului, a plăților și a controlului operațional.",
+  "title": "Sisteme de gestionare a parcărilor",
+  "description": "Soluții moderne pentru automatizarea parcărilor, concepute pentru simplificarea gestionării accesului autovehiculelor, procesarea plăților, monitorizarea gradului de ocupare și eficientizarea activității operaționale.",
   "bgImage": {
    "mimetype": "image/webp",
    "path": "public/widgets/files/91fa8b08-a204-45b5-874e-36ca188d3fc9.webp"
@@ -225,7 +225,7 @@
     },
     "payload": {
      "label": "Sisteme de parcare",
-     "description": "<p>O solutie moderna, special conceputa pentru optimizarea spatiului de parcare, gestionarea fluxului de automobile si procesarea platilor.</p>"
+     "description": "<p>Oferim soluții integrate de automatizare a parcărilor, adaptate specificului fiecărei locații, care permit optimizarea utilizării spațiului disponibil, gestionarea eficientă a fluxului de autovehicule, controlul accesului și automatizarea proceselor de plată.</p>"
     },
     "createdAt": "2022-03-17T16:23:28.712Z",
     "updatedAt": "2022-05-19T11:26:02.336Z",

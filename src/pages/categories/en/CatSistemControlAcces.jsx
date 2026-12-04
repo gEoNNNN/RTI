@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemControlAcces() {
@@ -734,47 +735,7 @@ export default function CatSistemControlAcces() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <p>
-                    Access control systems perform identification authentication and authorization of users and entities by:
-                  </p>
-                  <p>
-                    Strengthening login security through multi-factor authentication
-                  </p>
-                  <p>
-                    Restricting user privilege through elevated authority management solutions
-                  </p>
-                  <p>
-                    Granting requests for access to systems and data based on the user's identity and the request's context. 
-                  </p>
-                  <p>
-                    A complete system access control solution requires a layered defense to protect access control systems.
-                  </p>
-                  <p>
-                    How is system access control performed?
-                  </p>
-                  <p>
-                    System access control solutions determine how users are allowed to interact with specific systems and resources. A robust system access control regime allows an organization to manage, restrict, and monitor user activity while protecting sensitive systems and data. 
-                  </p>
-                  <p>
-                    A robust system access control solution will intercept every request for access through network protocols, open source database protocols, communications ports, SQL statements, command lines, and more, determine whether to grant or deny the request based on precise rules and log both accepted and rejected access attempts.
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sistem-control-acces" />
         </div>
       </app-product-category>
       </app-product-category>

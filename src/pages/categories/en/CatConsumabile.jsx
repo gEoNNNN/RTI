@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatConsumabile() {
@@ -561,26 +562,7 @@ export default function CatConsumabile() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <p>
-                    RTI offers a wide range of consumables to work with the complete range of barcode printers. Our approved ribbons are available in different grades to suit multiple business and application requirements. And our versatile consumables offer an easy-to-use solution while providing the best quality results available.
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="consumabile" />
         </div>
       </app-product-category>
       </app-product-category>

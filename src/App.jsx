@@ -19,11 +19,14 @@ import {
 } from './pages/ContentPages';
 import CatSolutiiHoreca from './pages/categories/CatSolutiiHoreca';
 import SolutiiHorecaPage from './pages/SolutiiHorecaPage';
+import SolutiiHorecaRestaurantPage from './pages/SolutiiHorecaRestaurantPage';
+import HorecaSolutionPage from './pages/HorecaSolutionPage';
 import SolutiiRetailPage from './pages/SolutiiRetailPage';
 import SupraveghereVideoPage from './pages/SupraveghereVideoPage';
+import SupraveghereSubPage from './pages/SupraveghereSubPage';
+import PanouriSubPage from './pages/PanouriSubPage';
 import SolutiiParcarePage from './pages/SolutiiParcarePage';
 import SolutiiPanouriPage from './pages/SolutiiPanouriPage';
-import IikoPage from './pages/IikoPage';
 import SyrvePricingPage from './pages/SyrvePricingPage';
 import OneCPricingPage from './pages/OneCPricingPage';
 import AboutPage from './pages/AboutPage';
@@ -171,16 +174,38 @@ const ROUTES = [
 
   /* Solution pages mapped to matching imported categories */
   ['/solutii-automatizare-horeca', <SolutiiHorecaPage />],
+  ['/solutii-horeca-restaurant', <SolutiiHorecaRestaurantPage />],
+  ['/solutii-horeca-cafenea', <HorecaSolutionPage slug="/solutii-horeca-cafenea" />],
+  ['/solutii-horeca-bar', <HorecaSolutionPage slug="/solutii-horeca-bar" />],
+  ['/solutii-automatizare-fast-food', <HorecaSolutionPage slug="/solutii-automatizare-fast-food" />],
+  ['/solutii-horeca-sala-de-evenimente', <HorecaSolutionPage slug="/solutii-horeca-sala-de-evenimente" />],
+  ['/solutii-horeca-livrare', <HorecaSolutionPage slug="/solutii-horeca-livrare" />],
   ['/automatizare-retail', <CatSolutiiRetail />],
   ['/automatizarea-magazinelor-si-retelelor-de-vanzare-cu-amanuntul', <SolutiiRetailPage />],
   ['/solutii-sisteme-parcare', <SolutiiParcarePage />],
   ['/supraveghere-video', <CatSistemeSupraveghereVideo />],
   ['/instalarea-sistemelor-de-supraveghere-video-pentru-casa-si-afacere', <SupraveghereVideoPage />],
 
+  /* Surveillance sub-pages (one per vertical) */
+  ['/solutii-supraveghere-pt-centrul-comercial', <SupraveghereSubPage slug="/solutii-supraveghere-pt-centrul-comercial" />],
+  ['/supraveghere-pentru-comert', <SupraveghereSubPage slug="/supraveghere-pentru-comert" />],
+  ['/supraveghere-pentru-spatiu-public', <SupraveghereSubPage slug="/supraveghere-pentru-spatiu-public" />],
+  ['/supraveghere-video-pentru-banca', <SupraveghereSubPage slug="/supraveghere-video-pentru-banca" />],
+  ['/sisteme-de-supraveghere-video-pentru-oficii', <SupraveghereSubPage slug="/sisteme-de-supraveghere-video-pentru-oficii" />],
+  ['/supraveghere-video-pentru-gara-si-aeroport', <SupraveghereSubPage slug="/supraveghere-video-pentru-gara-si-aeroport" />],
+  ['/supraveghere-video-pentru-santier', <SupraveghereSubPage slug="/supraveghere-video-pentru-santier" />],
+  ['/supraveghere-video-pentru-fabrica', <SupraveghereSubPage slug="/supraveghere-video-pentru-fabrica" />],
+
   /* Remaining informational pages */
   ['/panouri-digitale', <SolutiiPanouriPage />],
-  ['/iiko-soft-de-gestiune-horeca', <IikoPage />],
-  ['/iiko-sistem-de-gestiune-pentru-restaurant-bar-si-cafenea', <IikoPage />],
+
+  /* Digital signage sub-pages (one per type) */
+  ['/panouri-digitale-pentru-interior', <PanouriSubPage slug="/panouri-digitale-pentru-interior" />],
+  ['/panouri-digitale-pentru-exterior', <PanouriSubPage slug="/panouri-digitale-pentru-exterior" />],
+  ['/panouri-digitale-transparente', <PanouriSubPage slug="/panouri-digitale-transparente" />],
+  ['/panouri-perete-video', <PanouriSubPage slug="/panouri-perete-video" />],
+  ['/panouri-chiosc', <PanouriSubPage slug="/panouri-chiosc" />],
+  ['/panouri-interactive', <PanouriSubPage slug="/panouri-interactive" />],
   ['/politica-de-confidentialitate', <GenericPage titleKey="footer.policyPrivacy" title="Politica de confidențialitate" />],
   ['/termeni-si-conditii', <GenericPage titleKey="footer.termsAndCond" title="Termeni și condiții" />],
   ['/account/profilul-meu', <GenericPage titleKey="account.global.login" title="Profilul meu" />],

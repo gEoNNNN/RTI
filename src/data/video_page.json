@@ -1,7 +1,7 @@
 {
  "Cover - Landing sisteme de supraveghere - Business Branch Widget-6": {
-  "title": "Proiectare - Montaj - Vânzare a sistemelor de supraveghere video",
-  "description": "Instalarea camerelor de supraveghere video pentru orice domeniu — începând cu apartamente obișnuite și terminând cu obiecte industriale",
+  "title": "Proiectare, instalare și vânzare de sisteme de supraveghere video",
+  "description": "Soluții profesionale de supraveghere video, adaptate fiecărui domeniu de utilizare – de la apartamente și case individuale până la spații comerciale, clădiri administrative și obiective industriale.",
   "bgImage": {
    "mimetype": "image/jpeg",
    "path": "public/widgets/files/11091b14-0a7d-422a-938a-d975c2be6206.jpeg"
@@ -167,7 +167,7 @@
      "icon": "public/widget-templates/icons/24d45201-05d3-458e-9d4e-6427283bc052.png"
     },
     "payload": {
-     "title": "<h2>Unde pot fi implementate sistemele de supraveghere videoere video</h2>",
+     "title": "<h2>Unde pot fi implementate sistemele de supraveghere video?</h2>",
      "maxWidth": "700"
     },
     "createdAt": "2022-03-17T15:59:03.528Z",
@@ -225,7 +225,7 @@
     },
     "payload": {
      "label": "Sisteme video",
-     "description": "<p>Produse complexe pentru supraveghere video IP, inclusiv camere IP, video recordere IP, decodoare, software client si aplicatii de stocare a datelor.</p>"
+     "description": "<p>Oferim soluții complete de supraveghere video IP, care includ camere video IP, înregistratoare video de rețea (NVR), decodoare video, aplicații software pentru monitorizare și soluții de stocare a înregistrărilor video.</p><p>Sistemele noastre pot fi adaptate diferitelor tipuri de obiective, în funcție de particularitățile acestora și cerințele de securitate.</p>"
     },
     "createdAt": "2022-03-17T15:59:37.239Z",
     "updatedAt": "2022-06-27T07:44:13.644Z",
@@ -365,40 +365,40 @@
      "mimetype": "image/png",
      "path": "public/widgets/files/ce8c4757-cb0e-4764-84b4-c0042c37191b.png"
     },
-    "title": "Calitate la preț bun",
-    "description": "Negociem cu fiecare client și oferim soluții în dependență de buget și cerințe."
+    "title": "Raport optim calitate-preț",
+    "description": "Abordăm individual fiecare proiect și oferim soluții adaptate bugetului, necesităților și cerințelor fiecărui client."
    },
    {
     "image": {
      "mimetype": "image/png",
      "path": "public/widgets/files/23e9cd12-1e4f-4055-aca8-29ba0d7f3af5.png"
     },
-    "title": "Proiect la cheie",
-    "description": "Un sortiment vast de peste 2000 de produse și sisteme specializate"
+    "title": "Proiecte la cheie",
+    "description": "Oferim soluții complete, de la proiectare și selectarea echipamentelor până la instalare și punere în funcțiune, beneficiind de un portofoliu de peste 2.000 de produse și sisteme specializate."
    },
    {
     "image": {
      "mimetype": "image/png",
      "path": "public/widgets/files/3d8d137f-c743-40f4-8748-06dd80a5b90f.png"
     },
-    "title": "Experiență de 18 ani",
-    "description": "În 18 ani de activitate, compania RTI a dotat cu sisteme de securitate peste 400 de obiecte"
+    "title": "Peste 18 ani de experiență",
+    "description": "De-a lungul activității sale, compania RTI a echipat peste 400 de obiective cu sisteme profesionale de securitate."
    },
    {
     "image": {
      "mimetype": "image/png",
      "path": "public/widgets/files/f3d4d16f-ceb3-4382-a4e3-f53037a4165e.png"
     },
-    "title": "Sortiment vast ",
-    "description": "De peste 500 de camere video cu posibilitate de testare în Showroom."
+    "title": "Gamă variată de echipamente",
+    "description": "Un sortiment de peste 500 de camere de supraveghere video, cu posibilitatea de testare și demonstrare a echipamentelor disponibile în showroom-ul nostru."
    },
    {
     "image": {
      "mimetype": "image/png",
      "path": "public/widgets/files/e1f6cc35-d5d4-4939-bbad-558f8ce17d02.png"
     },
-    "title": "Instalare, vânzare și deservire",
-    "description": "Executăm lucrări de proiectare, instalare și deservire a echipamentelor "
+    "title": "Vânzare, instalare și mentenanță",
+    "description": "Oferim servicii profesionale de proiectare, instalare, configurare și întreținere a sistemelor de supraveghere video."
    },
    {
     "image": {
@@ -406,7 +406,7 @@
      "path": "public/widgets/files/0b136d42-37d2-446b-b35a-72911840e50c.png"
     },
     "title": "Deplasarea gratuită a specialistului",
-    "description": "Deplasaraea specialistului la fața locului este gratuită"
+    "description": "Specialistul nostru se deplasează gratuit la fața locului pentru evaluarea obiectivului și identificarea soluției de supraveghere video potrivite."
    }
   ]
  },
@@ -421,13 +421,13 @@
    "mimetype": "image/png",
    "path": "public/widgets/files/d779da42-10ff-4bef-866c-3ed92e3a94db.png"
   },
-  "title": "Detectează mișcarea și îți trimite alerte imediate",
-  "description": "Vei primi o notificare pe telefon atunci când camera detectează mișcare la intrare în casă, garaj sau oficiu. Poate fi o notificare de sosire sau intruziune suspectă. În plus, declanșează afecte de lumină și sunet pentru a speria vizitatorii nedoriți. \n<br>✓  Pătrundere pe teritoriul supravegheat\n<br>✓  Pierderea semnalului cu sistemul de supraveghere\n<br>✓  Schimbarea poziției camerei",
+  "title": "Detectarea mișcării și transmiterea alertelor în timp real",
+  "description": "<p>Primiți notificări pe telefonul mobil atunci când camera de supraveghere detectează mișcare la intrarea în locuință, în garaj, în birou sau în alte zone monitorizate.</p><p>În funcție de model și configurație, camerele video pot diferenția anumite tipuri de evenimente și pot activa semnale sonore sau luminoase pentru descurajarea accesului neautorizat.</p><ul><li>Detectarea pătrunderii în zona monitorizată;</li><li>Transmiterea alertelor în cazul pierderii conexiunii cu sistemul de supraveghere;</li><li>Detectarea modificării poziției camerei sau a tentativelor de manipulare a acesteia.</li></ul>",
   "color": "#ffffff",
   "text-color": "#000000"
  },
  "Conectare wifi - Landing sisteme supraveghere - Text Features-5": {
-  "title": "Conectare rapidă și stocare sigură",
+  "title": "Conectare rapidă și stocare securizată a înregistrărilor video",
   "image": {
    "mimetype": "image/png",
    "path": "public/widgets/files/5dab9730-e58f-4b00-80ff-003758ef6d5b.png"
@@ -449,8 +449,8 @@
    "mimetype": "image/png",
    "path": "public/widgets/files/d779da42-10ff-4bef-866c-3ed92e3a94db.png"
   },
-  "title": "Vedere nocturnă avansată sporește protecția atunci când dormi",
-  "description": "Dormi în siguranță, lasă camera să îți supravegheze casa sau oficiul în timp de noapte. Night vision cu infraroșu de 850 nm acceptă filtrul automat de schimbare a culorii în condiții de lumină scăzută, cu o distanță vizuală mărită.\n<br>✓  Matricile sensibile permit observarea mai multor detalii în întuneric",
+  "title": "Vedere nocturnă avansată pentru monitorizare inclusiv pe timpul nopții",
+  "description": "<p>Monitorizați locuința, biroul sau spațiul comercial inclusiv în condiții de iluminare redusă.</p><p>Camerele echipate cu iluminare în infraroșu (IR) de 850 nm și filtru IR automat permit monitorizarea pe timpul nopții, în limitele distanței de iluminare specifice fiecărui model.</p><ul><li>Senzorii de imagine cu sensibilitate ridicată permit captarea mai multor detalii în condiții de iluminare redusă.</li></ul>",
   "color": "#ffffff"
  },
  "Imagine IP67 - Landing supraveghere video - Widget Images-8": {
@@ -549,24 +549,24 @@
      "icon": "public/widget-templates/icons/c8787b77-7ea3-4329-910e-b8312320ee1e.png"
     },
     "payload": {
-     "title": "Servicii de proiectare, instalare și mentenanță. La cheie doar în câteva zile!",
-     "label": "Executăm lucrări de proiectare, instalare și montare a echipamentelor de securitate și protecție, iar Dumneavoastră vă bucurați de beneficiile aduse de un sistem de supraveghere video",
+     "title": "Servicii de proiectare, instalare și mentenanță. Soluții la cheie, într-un timp optim!",
+     "label": "Executăm lucrări profesionale de proiectare, instalare, configurare și întreținere a echipamentelor de securitate, oferindu-vă soluții complete de supraveghere video, adaptate particularităților obiectivului.",
      "advantages": [
       {
-       "title": "Proiectarea și estimarea costurilor ",
-       "description": "Evaluarea proiectului și determinarea nevoilor concrete ale viitorului sistem de supraveghere"
+       "title": "Proiectarea și estimarea costurilor",
+       "description": "Evaluăm obiectivul, identificăm necesitățile de securitate, selectăm echipamentele potrivite și estimăm costurile de implementare a sistemului de supraveghere video."
       },
       {
        "title": "Instalarea și configurarea sistemului",
-       "description": "Integrare după caz, în infrastructura existentă sau conectându-l la alte dispozitive"
+       "description": "Instalăm și configurăm echipamentele de supraveghere video, asigurând, după caz, integrarea acestora în infrastructura existentă sau conectarea la alte sisteme și dispozitive compatibile."
       },
       {
-       "title": "Punerea în funcțiune eficientă",
-       "description": "Suntem distribuitor exclusiv al echipamentelor furnizate"
+       "title": "Punerea în funcțiune și testarea sistemului",
+       "description": "Verificăm funcționalitatea echipamentelor, configurăm parametrii de monitorizare și înregistrare și efectuăm testele necesare înainte de predarea sistemului către beneficiar."
       },
       {
        "title": "Suport tehnic și consultanță",
-       "description": "Reparăm defecțiunile la centrul tehnic autorizat al companiei"
+       "description": "Oferim consultanță, suport tehnic, servicii de mentenanță, diagnosticare și reparații în cadrul centrului tehnic autorizat al companiei RTI."
       }
      ]
     },
@@ -819,7 +819,7 @@
   "showViewAll": false
  },
  "Description Widget-5 RO": {
-  "description": "<h2>Proiectarea și montarea de sisteme de supraveghere video în Moldova.</h2><p>Montarea de sisteme de supraveghere video în Chișînău este una dintre cei mai necesari acțiuni pentru creșterea nivelului de securitate. Permite controlul a ceea ce se întâmplă, ceea ce este deosebit de important în locurile care necesită o securitate sporită, cum ar fi băncile, instituțiile medicale și guvernamentale.</p><p>Vânzare de sisteme video în Moldova câștigă avant în fiecare an, deoarece fiecare antreprenor încearcă să-și protejeze afacerea și angajații de la amenințare. Montarea camerelor video poate fi realizată în orice clădire publică, atât în interior, cât și în exterior, acoperind întregul teritoriu.</p><p>Sisteme de supraveghere video pentru oficii în Chișînău, precum și pentru case și centre comerciale, permite nu numai creșterea securității, ci și îmbunătățirea controlului calității muncii. Veți putea observă viață afacerii dvs., chiar și atunci când nu va aflați în preajma lucrătorilor.</p><p>Întregul proces de instalare a sistemului constă în mai multe etape:</p><ul><li>Proiectarea de camere video în Moldova este prima etapă a instalării echipamentelor, pe parcursul căreia teritoriul este studiat pentru lucrări ulterioare. Sunt selectate camere adecvate și sunt stabilite locațiile de instalare. Numărul camerelor și locația lor este determinat în așa fel încât, că urmare, nu există zone moarte care nu ar intră sub supraveghere.</li><li>Montarea și servicii de mentenanță pentru supraveghere video în Chișînău. Echipamente video au nevoie de service regulat pentru a se asigura că camere sunt întotdeauna în stare de funcționare și nu se defectează la momentul potrivit.</li></ul><p>Unul dintre cele mai moderne sisteme de supraveghere este sistemul legat de IP. Acest sistem video pentru centrele comerciale în Moldova are capacitatea de a transmite un flux video în format digital. Este format din dispozitive conectate în rețea, în care fiecare dispozitiv are propria adresa IP și o adresa MAC unică.</p><p>Proiectarea de sistem de supraveghere video IP în Chișînău include câteva sarcini importante:</p><ul><li>Selectarea echipamentului de baza;</li><li>Construirea unei rețele locale;</li><li>Calcularea cantității de memorie pentru stocarea înregistrărilor video;</li></ul><p>Costul unui astfel de sistem larg este destul de mare, dar în ciuda acestui fapt, vânzarea de camere video IP în Moldova nu încetează să crească. Camerele IP au o rezoluție foarte mare în comparație cu camerele analogice simple. Camera video este capabilă de analiză video a imaginii și integrarea cu aplicații de rețea și servicii cloud. Prin urmare, montarea de supravegherea video IP în Chișînău este o oportunitate uimitoare pentru a va asigura siguranță afacerii dvs.</p><p>Compania noastră va oferă un serviciu de garanție pentru un sistem video, deoarece, că orice alt echipament, are nevoie de inspecție și întreținere periodică. De asemenea, nu uitați de faptul că un sistem de supraveghere video pentru casă în Moldova necesită și controale periodice. În caz că echipamentul este defectat, vom efectua reparații rapide ale camerelor video și ale sistemului.</p><p>Noi oferim produse si solutii complexe pentru automatizarea afacerilor:</p><ul><li><a href=\"https://rti.md/category/echipamente-fiscale\" target=\"_blank\">Echipamente fiscale</a></li><li><a href=\"https://rti.md/category/pospc-specializat\" target=\"_blank\">Echipamente POS</a></li><li><a href=\"https://rti.md/ru/category/scanere-coduri-de-bare\" target=\"_blank\">Scanere codurilor de bare</a></li><li><a href=\"https://rti.md/category/cantare-comerciale\" target=\"_blank\">Cantare comerciale</a></li><li><a href=\"https://rti.md/category/imprimante\" target=\"_blank\">Imprimante</a></li><li><a href=\"https://rti.md/solutii-automatizare-horeca\" target=\"_blank\">Automatizare HoReCa</a></li><li><a href=\"https://rti.md/automatizare-retail\" target=\"_blank\">Automatizare retail</a></li><li><a href=\"https://rti.md/supraveghere-video\" target=\"_blank\">Sisteme de supraveghere video</a></li><li><a href=\"https://rti.md/sisteme-de-parcare\" target=\"_blank\">Sisteme de parcare</a></li><li><a href=\"https://rti.md/panouri-digitale\" target=\"_blank\">Panouri digitale</a></li></ul><p><br></p><p>Compania RTI - <a href=\"https://rti.md/\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(22, 22, 22);\">Automatizarea proceselor de afaceri in Moldova</a></p>",
+  "description": "\n<h2>Proiectarea și instalarea sistemelor de supraveghere video în Moldova</h2>\n<p>Instalarea sistemelor de supraveghere video în Chișinău reprezintă una dintre măsurile importante pentru îmbunătățirea securității persoanelor, bunurilor și proprietăților.</p>\n<p>Sistemele moderne de supraveghere video permit monitorizarea activităților din zonele protejate, înregistrarea evenimentelor și identificarea situațiilor potențial periculoase.</p>\n<p>Aceste soluții sunt deosebit de importante pentru obiectivele care necesită un nivel sporit de securitate, precum instituțiile bancare, instituțiile medicale, clădirile administrative și întreprinderile industriale.</p>\n<p>Compania RTI oferă servicii de vânzare și instalare a sistemelor de supraveghere video în Moldova, adaptate atât clienților persoane fizice, cât și companiilor și instituțiilor publice.</p>\n<h2>Sisteme de supraveghere video pentru locuințe și afaceri</h2>\n<p>Sistemele de supraveghere video pentru birouri în Chișinău, locuințe, magazine și centre comerciale contribuie la îmbunătățirea securității și eficientizarea monitorizării operaționale.</p>\n<p>Aceste sisteme pot fi instalate în:</p>\n<ul>\n  <li>Apartamente și case individuale;</li>\n  <li>Clădiri de birouri și centre de afaceri;</li>\n  <li>Magazine, supermarketuri și centre comerciale;</li>\n  <li>Restaurante, cafenele și hoteluri;</li>\n  <li>Depozite și centre logistice;</li>\n  <li>Întreprinderi de producție și obiective industriale;</li>\n  <li>Instituții medicale și de învățământ;</li>\n  <li>Instituții publice și administrative;</li>\n  <li>Parcări și spații exterioare.</li>\n</ul>\n<p>În funcție de configurația sistemului, puteți monitoriza zonele protejate de la distanță, prin intermediul unui telefon mobil, al unei tablete sau al unui calculator.</p>\n<p>Implementarea și utilizarea sistemelor de supraveghere video trebuie realizate cu respectarea legislației aplicabile privind protecția datelor cu caracter personal și dreptul la viață privată.</p>\n<h2>Proiectarea profesională a sistemelor de supraveghere video</h2>\n<p>Proiectarea sistemelor de supraveghere video în Moldova reprezintă etapa inițială și esențială pentru implementarea unei soluții eficiente de securitate.</p>\n<p>În cadrul acestei etape, specialiștii noștri evaluează obiectivul, identifică zonele care necesită monitorizare și selectează echipamentele în funcție de cerințele proiectului.</p>\n<p>Procesul de proiectare include:</p>\n<ul>\n  <li>Evaluarea caracteristicilor obiectivului;</li>\n  <li>Identificarea zonelor de interes și a punctelor vulnerabile;</li>\n  <li>Stabilirea numărului necesar de camere video;</li>\n  <li>Selectarea tipurilor de camere și a caracteristicilor tehnice;</li>\n  <li>Determinarea pozițiilor optime de instalare;</li>\n  <li>Reducerea zonelor neacoperite de supraveghere;</li>\n  <li>Proiectarea infrastructurii de rețea;</li>\n  <li>Calcularea capacității necesare de stocare a înregistrărilor;</li>\n  <li>Estimarea costurilor de implementare.</li>\n</ul>\n<p>O proiectare corectă contribuie la optimizarea costurilor și la asigurarea unui nivel de monitorizare corespunzător cerințelor beneficiarului.</p>\n<h2>Sisteme de supraveghere video IP în Chișinău și Republica Moldova</h2>\n<p>Sistemele de supraveghere video IP în Moldova reprezintă soluții moderne de securitate, bazate pe transmiterea digitală a imaginilor prin intermediul unei rețele de date.</p>\n<p>Un sistem de supraveghere video IP poate include camere video de rețea, înregistratoare NVR, switch-uri de rețea, dispozitive de stocare și aplicații software pentru monitorizare și gestionare.</p>\n<p>Comparativ cu sistemele analogice tradiționale, soluțiile IP pot oferi o flexibilitate mai mare în configurare, extindere și integrare cu alte sisteme.</p>\n<p>Printre principalele avantaje ale sistemelor de supraveghere video IP se numără:</p>\n<ul>\n  <li>Imagini video de înaltă rezoluție;</li>\n  <li>Monitorizare locală și de la distanță;</li>\n  <li>Stocarea și accesarea înregistrărilor video;</li>\n  <li>Detectarea mișcării și transmiterea notificărilor;</li>\n  <li>Funcții inteligente de analiză video, în funcție de model;</li>\n  <li>Posibilitatea extinderii sistemului;</li>\n  <li>Alimentarea prin Ethernet (PoE), pentru echipamentele compatibile;</li>\n  <li>Integrarea cu alte sisteme de securitate;</li>\n  <li>Posibilitatea utilizării serviciilor cloud, în funcție de soluția implementată.</li>\n</ul>\n<p>Costul implementării unui sistem de supraveghere video IP depinde de numărul camerelor, rezoluția acestora, infrastructura necesară, capacitatea de stocare și funcționalitățile solicitate.</p>\n<h2>Instalarea și configurarea camerelor de supraveghere video</h2>\n<p>Instalarea camerelor de supraveghere video în Chișinău este realizată în funcție de proiectul tehnic și particularitățile obiectivului.</p>\n<p>Serviciile de instalare pot include:</p>\n<ul>\n  <li>Montarea camerelor video în interior și exterior;</li>\n  <li>Instalarea infrastructurii de cablare;</li>\n  <li>Conectarea și configurarea echipamentelor de rețea;</li>\n  <li>Instalarea și configurarea înregistratoarelor video;</li>\n  <li>Configurarea parametrilor de înregistrare și stocare;</li>\n  <li>Configurarea notificărilor și a funcțiilor de analiză video disponibile;</li>\n  <li>Configurarea accesului securizat de la distanță;</li>\n  <li>Testarea și punerea în funcțiune a sistemului.</li>\n</ul>\n<p>Specialiștii RTI urmăresc asigurarea unei instalări profesionale și a unei funcționări corespunzătoare a echipamentelor, în conformitate cu cerințele proiectului și recomandările producătorilor.</p>\n<h2>Mentenanța și repararea sistemelor de supraveghere video</h2>\n<p>Pentru menținerea performanței și fiabilității echipamentelor, serviciile de mentenanță a sistemelor de supraveghere video în Moldova trebuie efectuate periodic.</p>\n<p>Compania RTI oferă servicii de garanție și suport tehnic pentru echipamentele comercializate, în conformitate cu condițiile de garanție aplicabile.</p>\n<p>Serviciile de mentenanță pot include:</p>\n<ul>\n  <li>Verificarea funcționării camerelor video;</li>\n  <li>Verificarea calității imaginilor și înregistrărilor;</li>\n  <li>Curățarea și întreținerea echipamentelor;</li>\n  <li>Verificarea conexiunilor și a surselor de alimentare;</li>\n  <li>Verificarea dispozitivelor de stocare;</li>\n  <li>Actualizarea software-ului și firmware-ului;</li>\n  <li>Diagnosticarea și remedierea defecțiunilor;</li>\n  <li>Înlocuirea componentelor defecte, după caz.</li>\n</ul>\n<p>Întreținerea periodică a sistemelor de supraveghere video contribuie la reducerea riscului de defecțiuni și la menținerea eficienței monitorizării.</p>\n<h2>Sisteme profesionale de supraveghere video în Chișinău și Republica Moldova</h2>\n<p>Dacă doriți să cumpărați și să instalați sisteme de supraveghere video în Moldova, compania RTI vă pune la dispoziție soluții profesionale, adaptate cerințelor de securitate și bugetului dumneavoastră.</p>\n<p>Vă oferim servicii complete, de la consultanță, evaluarea obiectivului și proiectare până la furnizarea echipamentelor, instalare, configurare și mentenanță.</p>\n<p>Indiferent dacă aveți nevoie de un sistem de supraveghere video pentru locuință, magazin, birou, restaurant, depozit sau obiectiv industrial, specialiștii noștri vă ajută să identificați soluția potrivită.</p>\n\n<h2>Produse și soluții complete pentru automatizarea afacerilor</h2>\n<ul>\n  <li><a href=\"/category/echipamente-fiscale\">Echipamente fiscale</a></li>\n  <li><a href=\"/category/pospc-specializat\">Echipamente POS</a></li>\n  <li><a href=\"/category/scanere-coduri-de-bare\">Scanere de coduri de bare</a></li>\n  <li><a href=\"/category/cantare-comerciale\">Cântare comerciale</a></li>\n  <li><a href=\"/category/imprimante\">Imprimante</a></li>\n  <li><a href=\"/solutii-automatizare-horeca\">Automatizare HoReCa</a></li>\n  <li><a href=\"/automatizare-retail\">Automatizare retail</a></li>\n  <li><a href=\"/supraveghere-video\">Sisteme de supraveghere video</a></li>\n  <li><a href=\"/solutii-sisteme-parcare\">Sisteme de parcare</a></li>\n  <li><a href=\"/panouri-digitale\">Panouri digitale</a></li>\n</ul>\n<p className=\"ql-align-center\">Compania RTI - <a href=\"/\">Automatizarea proceselor de afaceri în Moldova</a></p>",
   "rows": 14
  }
 }

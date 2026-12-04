@@ -1,0 +1,214 @@
+{
+ "blocks": [
+  {
+   "type": "hero",
+   "title": "Delivery",
+   "bgImage": {
+    "path": "public/widgets/files/bc3783cd-8f1b-4e32-b09d-f3f43890ff5d.jpg"
+   },
+   "overlay": "linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 108.24%)",
+   "links": null
+  },
+  {
+   "type": "breadcrumbs",
+   "items": [
+    {
+     "title": "Main",
+     "link": "/"
+    },
+    {
+     "title": "Solutions",
+     "link": "/"
+    },
+    {
+     "title": "HoReCa automation",
+     "link": "/solutii-automatizare-horeca"
+    },
+    {
+     "title": "Delivery"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "title": "<h1>Software for delivery management</h1>",
+   "description": "<p>Increase your revenue and make your business more efficient with Syrve intelligent delivery management software, designed for quick implementation and centralized management of orders coming from multiple sales channels.</p><p>The system facilitates efficient order taking and processing, delivery monitoring, reduced waiting times and optimized operational processes, helping improve service quality and customer satisfaction.</p>",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4-kCCG6cuVM",
+    "image": {
+     "path": "public/widgets/files/da35be07-11fa-476f-a474-9374e933d4c9.png"
+    }
+   }
+  },
+  {
+   "type": "offers",
+   "button": {
+    "text": "Submit an enquiry",
+    "link": "/contacte"
+   },
+   "information": [
+    {
+     "number": "−50 %",
+     "title": "50% off when switching from another software programme",
+     "description": "Switch to Syrve with a 50% discount. Software and equipment for the HoReCa sector — everything under control: food consumption, cost price, turnover and staff activities in real time."
+    },
+    {
+     "title": "Fewer losses, higher profits",
+     "description": "Restaurants that have implemented Syrve reduce wastage by an average of 20–30 per cent within the first few months. You can see the true picture every day, rather than just at the end of the month."
+    },
+    {
+     "title": "Everything you need to run a restaurant",
+     "description": "AI forecasts and reliable reports, orders to suppliers and delivery, 24/7 support. From €59 per month."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "The Syrve software",
+   "description": "A specialized enterprise resource planning system designed to automate accounting processes in restaurants, bars, cafes, and ready-to-eat food delivery services.",
+   "disclaimer": "The prices listed in the packages above are in euros, excluding VAT.",
+   "packages": [
+    {
+     "title": "Basic",
+     "description": "App for Small Businesses",
+     "price": "39 EURO/month",
+     "content": "<ul>\n<li>BASIC-level technical support </li>\n<li>Price at the point of sale (POS)*</li>\n</ul>"
+    },
+    {
+     "title": "Professional",
+     "description": "Advanced Features for Restaurants",
+     "price": "59 EURO/month",
+     "content": "<ul>\n<li>BASIC-level technical support </li>\n<li>Price at the point of sale (POS)*</li>\n</ul>"
+    },
+    {
+     "title": "Enterprise",
+     "description": "For large restaurant chains ",
+     "price": "89 EURO/month",
+     "content": "<ul>\n<li>BASIC-level technical support</li>\n<li>Price at the point of sale (POS)*</li>\n</ul>"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Stages of preparation",
+   "cards": [
+    {
+     "image": {
+      "path": "public/widgets/files/b5f5a617-f874-4aee-96f2-e563b2a571aa.png"
+     },
+     "title": "Plan",
+     "description": "We plan the project according to the specifics of the business. As well agree the details of the project and sign the contract."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/c9e89176-062d-4cfa-a2e2-c2255081b4c3.svg"
+     },
+     "title": "Implement",
+     "description": "We install and configure equipment and implement the software. As well we train staff to work with the Syrve system."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/6574c7ce-b953-4dfa-bdfe-90cc2ce1ae96.svg"
+     },
+     "title": "Launch",
+     "description": "On the day of launch, our specialists help your employees avoid mistakes when operating the system."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7b36ce37-e33b-4f00-ab2e-2d5c75f474ac.svg"
+     },
+     "title": "Accompany",
+     "description": "After launching the delivery we offer maintenance services, staff training and information support."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "title": "Completed projects",
+   "slides": [
+    {
+     "title": "Steak Me",
+     "image": {
+      "path": "public/widgets/files/c5453a0a-4423-4510-a19c-fe0e7932beb2.png"
+     }
+    },
+    {
+     "title": "Fuior Gourmet",
+     "image": {
+      "path": "public/widgets/files/37669ff5-92d4-4806-be42-acf34e23c0fd.jpg"
+     }
+    },
+    {
+     "title": "Aproape",
+     "image": {
+      "path": "public/widgets/files/83895403-b273-412a-850a-c312257109c2.jpg"
+     }
+    },
+    {
+     "title": "Black Rabbit Gastro-Burrow",
+     "image": {
+      "path": "public/widgets/files/f3783de5-19a2-48c5-8eed-30514bce46cd.jpg"
+     }
+    },
+    {
+     "title": "Castel Mimi",
+     "image": {
+      "path": "public/widgets/files/7e1ace1c-d461-43df-8738-324cf7a53e06.jpg"
+     }
+    },
+    {
+     "title": "Chernomorka",
+     "image": {
+      "path": "public/widgets/files/a4c3c192-2911-4f5f-b34a-d70732110e99.jpg"
+     }
+    },
+    {
+     "title": "Draft",
+     "image": {
+      "path": "public/widgets/files/5ca4b216-f7c8-4b84-8dd9-f9d8cebaa12e.jpg"
+     }
+    },
+    {
+     "title": "Esushi",
+     "image": {
+      "path": "public/widgets/files/cba525e4-a6a0-4ed6-9942-13669960bf65.jpg"
+     }
+    },
+    {
+     "title": "Gastrobar",
+     "image": {
+      "path": "public/widgets/files/f1dd819c-95a2-4fb4-b48e-270e6e4f7e82.jpg"
+     }
+    },
+    {
+     "title": "Mangal",
+     "image": {
+      "path": "public/widgets/files/ad6f48f1-fe41-4444-abec-202dc23fc5dd.jpg"
+     }
+    },
+    {
+     "title": "Motif",
+     "image": {
+      "path": "public/widgets/files/87e5e7b3-61fe-42bc-ab87-3eab79cdb651.jpg"
+     }
+    },
+    {
+     "title": "Sincer",
+     "image": {
+      "path": "public/widgets/files/89085488-9c36-4a46-b858-5b828b06272f.jpg"
+     }
+    },
+    {
+     "title": "Teatrul Gastronomic",
+     "image": {
+      "path": "public/widgets/files/83fb2f3d-3158-473e-a39d-e9e765dd4fca.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "type": "seo",
+   "description": "<p><strong>Equipment and management system for restaurant automation in Moldova.</strong></p><p>The restaurant business is like a unique universe in which absolutely all business processes are intertwined. This field is always dynamic and in continuous development. That&s;s why you can see more and more new restaurants, cafes and bars opening. The installation of restaurant automation equipment in Chisinau allows you to control and regulate all processes that take place. Modern technologies help to combine in one place the kitchen, the warehouse, the hall, and the cash register with all the changes that take place. Installing and configuring software for cafe automation in Moldova will simplify and improve the work of both employees and management.</p><p>A convenient and extensive system for such optimization is Syrve. This system allows you to manage the restaurant, finances, and other objects in a single software. After installing the program, employees will be able to learn how to manage all business processes, such as:</p><ul><li>Sales and order acceptance;</li><li>Introducing customer changes;</li><li>Settlements, as well as issuing checks;</li></ul><p>CRM system for bar automation in Moldova significantly increases labor productivity and quality of service to employees to visitors. An available control is organized, everywhere that happens on the territory of the institution.</p><p>Restaurant automation in Chisinau is extremely efficient, as a method of centralized electronic management of all establishment processes. Customizing the program and modern equipment allows you to minimize or completely eliminate errors when taking orders and preparing invoices. Properly organized cafe maintenance services in Moldova will significantly increase the quality of accounting, staffing and video surveillance systems. We offer you to buy equipment from reliable manufacturers, as well as to receive warranty and repair services for bar equipment. We solve all requests for installation, operation, and repairs.</p><p>RTI company Automation of business processes in Moldova</p>"
+  }
+ ]
+}

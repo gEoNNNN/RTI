@@ -1,0 +1,213 @@
+{
+ "blocks": [
+  {
+   "type": "hero",
+   "title": "Bar",
+   "bgImage": {
+    "path": "public/widgets/files/9c85ee16-9cf5-4ed1-8b69-d1e9efddee57.jpg"
+   },
+   "overlay": "linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 108.24%)",
+   "links": null
+  },
+  {
+   "type": "breadcrumbs",
+   "items": [
+    {
+     "title": "Home",
+     "link": "/"
+    },
+    {
+     "title": "Solutions"
+    },
+    {
+     "title": "HoReCa automation",
+     "link": "/solutii-automatizare-horeca"
+    },
+    {
+     "title": "Bar"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "title": "<h1>All-in-One integrated solutions for bars</h1>",
+   "description": "<p>Speed and efficiency are essential for a POS system built for bars and pubs, especially during periods of high customer flow.</p><p>Syrve software lets staff spend more time interacting with customers, simplifies back-office processes, improves service quality and helps reduce operational bottlenecks that affect business profitability.</p>",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4-kCCG6cuVM",
+    "image": {
+     "path": "public/widgets/files/da35be07-11fa-476f-a474-9374e933d4c9.png"
+    }
+   }
+  },
+  {
+   "type": "offers",
+   "button": {
+    "text": "Send a request",
+    "link": "/contacte"
+   },
+   "information": [
+    {
+     "number": "−50%",
+     "title": "Special offer: 50% discount when switching from another software",
+     "description": "Switch to Syrve and get a 50% discount. Professional software and equipment for HoReCa that let you monitor product consumption, production costs, revenue and staff activity in real time."
+    },
+    {
+     "title": "Fewer losses, more profit",
+     "description": "Automation with Syrve helps reduce losses, optimise raw material consumption and improve the bar's profitability. You get up-to-date information about your business every day, not only at the end of the month."
+    },
+    {
+     "title": "Everything you need to manage your bar efficiently",
+     "description": "AI-based forecasting, detailed reports, supplier order management, delivery administration and 24/7 technical support, depending on your subscription and contracted services.<br>Subscriptions from €39/month."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "Syrve software",
+   "description": "Syrve is an integrated enterprise resource planning and management system (ERP) designed specifically to automate operational processes and management accounting in restaurants, bars, cafés and businesses specialising in food delivery.",
+   "disclaimer": "The subscription prices above are expressed in euros and do not include VAT.",
+   "packages": [
+    {
+     "title": "Basic",
+     "description": "Automation solution for small HoReCa businesses.",
+     "price": "€39/month",
+     "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+    },
+    {
+     "title": "Professional",
+     "description": "Advanced features for efficient management of HoReCa businesses.",
+     "price": "€59/month",
+     "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+    },
+    {
+     "title": "Enterprise",
+     "description": "Comprehensive solution for large restaurant and bar chains.",
+     "price": "€89/month",
+     "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Implementation stages of the automation solution",
+   "cards": [
+    {
+     "image": {
+      "path": "public/widgets/files/b5f5a617-f874-4aee-96f2-e563b2a571aa.png"
+     },
+     "title": "We plan",
+     "description": "We plan the project according to your business specifics, identify automation needs, agree on implementation details and sign the contract."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/c9e89176-062d-4cfa-a2e2-c2255081b4c3.svg"
+     },
+     "title": "We implement",
+     "description": "We install and configure the professional equipment, implement Syrve software and train your staff to use the system efficiently."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/6574c7ce-b953-4dfa-bdfe-90cc2ce1ae96.svg"
+     },
+     "title": "We launch",
+     "description": "On the day your bar opens, our specialists assist your staff, helping reduce operational errors and ensuring correct use of the system."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7b36ce37-e33b-4f00-ab2e-2d5c75f474ac.svg"
+     },
+     "title": "We provide ongoing support",
+     "description": "After the bar opens, we provide maintenance, additional staff training, consulting and technical support for the implemented solutions."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "title": "Completed projects",
+   "slides": [
+    {
+     "title": "Steak Me",
+     "image": {
+      "path": "public/widgets/files/c5453a0a-4423-4510-a19c-fe0e7932beb2.png"
+     }
+    },
+    {
+     "title": "Fuior Gourmet",
+     "image": {
+      "path": "public/widgets/files/37669ff5-92d4-4806-be42-acf34e23c0fd.jpg"
+     }
+    },
+    {
+     "title": "Aproape",
+     "image": {
+      "path": "public/widgets/files/74edc838-dbcf-413c-944f-609968f4e653.jpg"
+     }
+    },
+    {
+     "title": "Black Rabbit Gastro-Burrow",
+     "image": {
+      "path": "public/widgets/files/5f6b4392-cf91-4dc0-908e-d2a2400bbbda.jpg"
+     }
+    },
+    {
+     "title": "Castel Mimi",
+     "image": {
+      "path": "public/widgets/files/1ef3af8f-2303-4d8e-9895-19f28dd8609d.jpg"
+     }
+    },
+    {
+     "title": "Chernomorka",
+     "image": {
+      "path": "public/widgets/files/ea7f1726-7930-4324-b463-4d3624e1b280.jpg"
+     }
+    },
+    {
+     "title": "Draft",
+     "image": {
+      "path": "public/widgets/files/de5c283f-abf5-4296-8c30-4737f34d3350.jpg"
+     }
+    },
+    {
+     "title": "Esushi",
+     "image": {
+      "path": "public/widgets/files/1074bcf6-3d0c-40c3-9fd4-3e4614197f47.jpg"
+     }
+    },
+    {
+     "title": "Gastrobar",
+     "image": {
+      "path": "public/widgets/files/deed1d56-e239-473c-b240-ec951e2d36d0.jpg"
+     }
+    },
+    {
+     "title": "Mangal",
+     "image": {
+      "path": "public/widgets/files/58342fc9-0963-439f-8108-62f068e8e476.jpg"
+     }
+    },
+    {
+     "title": "Motif",
+     "image": {
+      "path": "public/widgets/files/7ff5ff43-93e9-4593-bec4-50c806b71728.jpg"
+     }
+    },
+    {
+     "title": "Sincer",
+     "image": {
+      "path": "public/widgets/files/76c1e5d5-3275-4a6a-b2b5-02d419ec375e.jpg"
+     }
+    },
+    {
+     "title": "Teatrul Gastronomic",
+     "image": {
+      "path": "public/widgets/files/eeac989e-590d-4f24-a9da-ef2254680ac5.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "type": "seo",
+   "description": "<h2>Software and equipment for bar automation in Moldova</h2><p>Managing a bar means coordinating many operational processes at once — from taking orders and preparing drinks to stock records, purchasing, staff management and monitoring takings.</p><p>Bar automation in Chișinău brings these processes together in a single information system, helping increase staff productivity, optimise costs and improve the customer experience.</p><p>Modern technologies connect points of sale, drink preparation areas, the warehouse, the dining area and administrative activities into one unified management platform.</p><p>Implementing bar automation software in Moldova simplifies daily work for bartenders and waiters as well as for managers and business owners.</p><h2>Syrve – an integrated management system for bars and pubs</h2><p>Syrve software for bars in Chișinău is a modern management solution built for centralised control of operational, commercial and financial processes in the HoReCa sector.</p><p>Depending on the selected subscription and the implemented modules, the system can provide the following features:</p><ul><li>Fast order taking and processing;</li><li>Sales and payment management;</li><li>Drinks menu and price management;</li><li>Table and open order management;</li><li>Splitting and settling bills;</li><li>Sending orders to the bar or kitchen;</li><li>Stock records for drinks and ingredients;</li><li>Recipe and technical sheet management for cocktails;</li><li>Calculating drink and dish production costs;</li><li>Monitoring raw material consumption;</li><li>Purchasing and supplier relationship management;</li><li>Managing special offers, discounts and Happy Hour promotions;</li><li>Issuing fiscal receipts via compatible equipment;</li><li>Managing customer loyalty programmes;</li><li>Staff management and activity monitoring;</li><li>Financial and operational reporting;</li><li>Remote monitoring of bar activity.</li></ul><h2>Efficient stock management and loss reduction</h2><p>Accurate stock records and monitoring drink consumption are essential to a bar's profitability.</p><p>By implementing a bar management system in Moldova, you can monitor stocks of alcoholic and non-alcoholic drinks, syrups, juices, fruit and other ingredients used to prepare drinks and cocktails.</p><p>Configuring recipes and technical sheets makes it possible to calculate the theoretical ingredient consumption for the products sold and compare it with actual stock levels.</p><p>These features help to:</p><ul><li>Comply with the weights and volumes set in recipes;</li><li>Standardise cocktail preparation;</li><li>Identify differences between theoretical and actual consumption;</li><li>Reduce losses and unjustified product consumption;</li><li>Monitor production costs;</li><li>Identify high-margin products;</li><li>Plan purchases efficiently;</li><li>Optimise stock levels;</li><li>Improve business profitability.</li></ul><h2>POS systems for bars, pubs and nightclubs</h2><p>POS systems for bars in Chișinău are designed to simplify the sales process and make staff work more efficient, including during busy periods.</p><p>With professional POS equipment and specialised software, staff can take orders quickly, manage bills and process payments, reducing customer waiting time.</p><p>Automation solutions can be adapted to different types of business:</p><ul><li>Bars and pubs;</li><li>Cocktail bars;</li><li>Wine bars;</li><li>Beer halls;</li><li>Sports bars;</li><li>Nightclubs;</li><li>Lounge bars;</li><li>Terraces and seasonal bars;</li><li>Bars within restaurants and hotels;</li><li>Bar and entertainment venue chains.</li></ul><h2>Professional equipment for bar automation</h2><p>RTI offers a wide range of professional equipment needed to implement a complete bar automation system.</p><p>Depending on the business specifics and needs, the solution may include:</p><ul><li>POS terminals with touch screens;</li><li>Fiscal printers;</li><li>Thermal order printers;</li><li>Cash drawers;</li><li>Barcode scanners;</li><li>Customer displays;</li><li>Mobile terminals for order taking;</li><li>Screens for order management;</li><li>Electronic scales;</li><li>Video surveillance systems;</li><li>Professional audio systems;</li><li>Digital screens for displaying menus and promotional offers.</li></ul><p>Professional HoReCa equipment is built for intensive use and, depending on the model, offers increased resistance to humidity, accidental liquid spills, dust and mechanical shocks.</p><h2>The benefits of bar automation</h2><p>Implementing a professional bar automation solution in Moldova brings numerous benefits:</p><ul><li>Shorter order taking and processing time;</li><li>Faster customer service;</li><li>Fewer operational errors;</li><li>Efficient order and bill management;</li><li>Real-time monitoring of sales and takings;</li><li>Reduced drink and ingredient losses;</li><li>Optimised operating costs;</li><li>Efficient stock and purchasing management;</li><li>Monitoring of discounts and cancelled orders;</li><li>Improved financial control;</li><li>Higher staff productivity;</li><li>Increased customer loyalty;</li><li>Quick access to reports and performance indicators;</li><li>Easier management of multiple venues from one system.</li></ul><p>Proper software configuration and the use of professional equipment help reduce errors, streamline daily operations and increase the bar's profitability.</p><h2>Bar equipment installation and maintenance</h2><p>RTI provides complete installation, configuration and maintenance services for bar equipment in Chișinău and the Republic of Moldova.</p><p>Our specialists offer:</p><ul><li>Professional advice on choosing automation solutions;</li><li>Selection of POS equipment and compatible peripherals;</li><li>Installation and configuration of Syrve software;</li><li>Integration with compatible fiscal equipment;</li><li>Configuration of features according to business specifics;</li><li>Training for bartenders, waiters and managers;</li><li>Support during project launch;</li><li>Remote technical support;</li><li>Fault diagnosis and repair;</li><li>Warranty and post-warranty services;</li><li>Periodic equipment maintenance.</li></ul><p>Using professional equipment and regularly servicing automation systems help maintain their performance and reduce the risk of downtime, including during periods with many customers.</p><h2>Complete bar automation solutions in Chișinău and the Republic of Moldova</h2><p>If you want to buy software and POS equipment for bars in Moldova, RTI offers professional solutions tailored to your business specifics, activity volume and budget.</p><p>We provide equipment from trusted manufacturers, software specialised for HoReCa and complete implementation, training and technical support services.</p><p>Whether you are about to open a bar, modernise an existing venue or grow a pub chain, our specialists will help you find the right solution to streamline operations, optimise costs and improve the customer experience.</p><h2>Products and complete business automation solutions</h2><ul><li><a href=\"/category/echipamente-fiscale\">Fiscal equipment</a></li><li><a href=\"/category/pospc-specializat\">POS equipment</a></li><li><a href=\"/category/scanere-coduri-de-bare\">Barcode scanners</a></li><li><a href=\"/category/cantare-comerciale\">Commercial scales</a></li><li><a href=\"/category/imprimante\">Printers</a></li><li><a href=\"/solutii-automatizare-horeca\">HoReCa automation</a></li><li><a href=\"/automatizare-retail\">Retail automation</a></li><li><a href=\"/supraveghere-video\">Video surveillance systems</a></li><li><a href=\"/solutii-sisteme-parcare\">Parking systems</a></li><li><a href=\"/panouri-digitale\">Digital signage</a></li></ul><p><a href=\"/\">RTI company — business process automation in Moldova</a></p>"
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "blocks": [
+  {
+   "type": "hero",
+   "title": "Cafenea",
+   "bgImage": {
+    "path": "public/widgets/files/56d19649-305e-498b-9f7f-60093e6ee492.jpg"
+   },
+   "overlay": "linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 108.24%)",
+   "links": null
+  },
+  {
+   "type": "breadcrumbs",
+   "items": [
+    {
+     "title": "Pagina principală",
+     "link": "/"
+    },
+    {
+     "title": "Soluții"
+    },
+    {
+     "title": "Automatizare HoReCa",
+     "link": "/solutii-automatizare-horeca"
+    },
+    {
+     "title": "Cafenea"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "title": "<h1>Sisteme POS pentru cafenele</h1>",
+   "description": "<p>Creșteți eficiența cafenelei dumneavoastră și îmbunătățiți experiența clienților cu un sistem POS profesional, conceput special pentru cafenele și coffee shop-uri.</p><p>Indiferent dacă administrați o cafenea independentă sau o rețea de cafenele la nivel național, soluțiile noastre POS vă oferă o platformă integrată pentru gestionarea eficientă a operațiunilor zilnice, de la preluarea comenzilor și procesarea plăților până la evidența stocurilor și monitorizarea vânzărilor.</p>",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4-kCCG6cuVM",
+    "image": {
+     "path": "public/widgets/files/da35be07-11fa-476f-a474-9374e933d4c9.png"
+    }
+   }
+  },
+  {
+   "type": "offers",
+   "button": {
+    "text": "Trimiteți o cerere",
+    "link": "/contacte"
+   },
+   "information": [
+    {
+     "number": "−50%",
+     "title": "Ofertă specială: reducere de 50% la trecerea de la un alt software",
+     "description": "Treceți la Syrve și beneficiați de o reducere de 50%. Software și echipamente profesionale pentru sectorul HoReCa, care vă permit să monitorizați în timp real consumul de produse, costurile de producție, veniturile și activitatea personalului."
+    },
+    {
+     "title": "Mai puține pierderi, mai mult profit",
+     "description": "Automatizarea cu Syrve contribuie la reducerea pierderilor, optimizarea consumului de materii prime și îmbunătățirea rentabilității cafenelei. Aveți acces la informații actualizate despre situația afacerii în fiecare zi, nu doar la sfârșitul lunii."
+    },
+    {
+     "title": "Tot ce aveți nevoie pentru gestionarea eficientă a cafenelei",
+     "description": "Prognoze bazate pe inteligență artificială, rapoarte detaliate, gestionarea comenzilor către furnizori, administrarea livrărilor și asistență tehnică 24/7, în funcție de abonamentul și serviciile contractate.<br>Abonamente începând de la 39 €/lună."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "Software-ul Syrve",
+   "description": "Syrve este un sistem integrat de management și planificare a resurselor întreprinderii (ERP), conceput special pentru automatizarea proceselor operaționale și a evidenței de gestiune în restaurante, cafenele, baruri și unități specializate în livrarea preparatelor culinare.",
+   "disclaimer": "Prețurile abonamentelor prezentate mai sus sunt exprimate în euro și nu includ TVA.",
+   "packages": [
+    {
+     "title": "Basic",
+     "description": "Soluție de automatizare pentru afacerile mici din domeniul HoReCa.",
+     "price": "39 €/lună",
+     "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+    },
+    {
+     "title": "Professional",
+     "description": "Funcționalități avansate pentru gestionarea eficientă a afacerilor din domeniul HoReCa.",
+     "price": "59 €/lună",
+     "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+    },
+    {
+     "title": "Enterprise",
+     "description": "Soluție complexă pentru rețelele și lanțurile mari de restaurante și cafenele.",
+     "price": "89 €/lună",
+     "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Etapele de implementare a soluției de automatizare",
+   "cards": [
+    {
+     "image": {
+      "path": "public/widgets/files/b5f5a617-f874-4aee-96f2-e563b2a571aa.png"
+     },
+     "title": "Planificăm",
+     "description": "Planificăm proiectul în funcție de specificul afacerii dumneavoastră, identificăm necesitățile de automatizare, stabilim detaliile implementării și semnăm contractul."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/c9e89176-062d-4cfa-a2e2-c2255081b4c3.svg"
+     },
+     "title": "Implementăm",
+     "description": "Instalăm și configurăm echipamentele profesionale, implementăm software-ul Syrve și instruim personalul pentru utilizarea eficientă a sistemului."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/6574c7ce-b953-4dfa-bdfe-90cc2ce1ae96.svg"
+     },
+     "title": "Lansăm",
+     "description": "În ziua deschiderii cafenelei, specialiștii noștri oferă asistență personalului, contribuind la reducerea erorilor operaționale și facilitând utilizarea corectă a sistemului."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7b36ce37-e33b-4f00-ab2e-2d5c75f474ac.svg"
+     },
+     "title": "Oferim suport continuu",
+     "description": "După deschiderea cafenelei, vă oferim servicii de mentenanță, instruire suplimentară a personalului, consultanță și asistență tehnică pentru soluțiile implementate."
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "title": "Suport tehnic și mentenanță",
+   "description": "Atât soluțiile software, cât și echipamentele profesionale necesită întreținere și asistență tehnică periodică.<br>Specialiștii calificați ai centrului nostru de service și ai departamentului de suport tehnic vă oferă asistența necesară pentru menținerea funcționării corespunzătoare a sistemului de automatizare după lansarea proiectului.",
+   "image": {
+    "path": "public/widgets/files/f5cc9cd4-7211-4b9c-b379-3728350d2a86.jpg"
+   }
+  },
+  {
+   "type": "products",
+   "title": "Echipamente profesionale pentru automatizarea cafenelelor",
+   "description": "Mai jos puteți consulta principalele echipamente necesare automatizării unei cafenele.<br>Acestea sunt concepute pentru a răspunde cerințelor specifice de exploatare din domeniul HoReCa și, în funcție de model, pot oferi rezistență sporită la vărsarea accidentală a lichidelor, șocuri mecanice, praf, murdărie și temperaturi ridicate.<br>Vă punem la dispoziție echipamente profesionale cu garanție dublă, care și-au demonstrat fiabilitatea și eficiența în timp.",
+   "products": [
+    {
+     "image": {
+      "path": "public/widgets/files/cda51cca-123e-4f88-bbf4-69aa3c4cc9a5.png"
+     },
+     "title": "POS Terminal",
+     "description": "Gamă variată de POS cu monitoare touchscreen\nsau LCD-LED",
+     "target": {
+      "text": "Mai multe",
+      "url": "/category/sistem-pos"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/2da4615e-e655-437b-9ddd-6027b2272e82.jpg"
+     },
+     "title": "Imprimante termice",
+     "description": "Imprimantă termică 57 sau 80 mm pentru bucătărie/bar",
+     "target": {
+      "text": "Mai multe",
+      "url": "/category/imprimante-termice"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/af336c99-7791-4d3f-b533-02cc660dc484.jpg"
+     },
+     "title": "Imprimantă fiscală",
+     "description": "Imprimantă fiscală pentru activitatea comercială",
+     "target": {
+      "text": "Mai multe",
+      "url": "/product/imprimanta-fiscala-rti-1000-f"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/77a7a0d4-1774-443d-9e14-d077dcd9bf4f.jpg"
+     },
+     "title": "Sertar de bani",
+     "description": "Sertare de bani cu spații configurabile și deschidere electronică",
+     "target": {
+      "text": "Mai multe",
+      "url": "/product/sertar-de-bani-hs-410a"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7f38180c-48d3-4732-bbc8-623590d9bf51.jpg"
+     },
+     "title": "Cântar ",
+     "description": "Cantare electronice cu printare termincă a etichetelor",
+     "target": {
+      "text": "Mai multe",
+      "url": "/category/cantare"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/1366e539-7e78-4d4f-a0ee-0d3c6d7b6ce2.jpg"
+     },
+     "title": "Telefon pentru ospătari",
+     "description": "Telefon pentru primirea și să transmiterea comenzilor",
+     "target": {
+      "text": "Mai multe"
+     }
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "title": "Proiecte realizate",
+   "slides": [
+    {
+     "title": "Fuior Gourmet",
+     "image": {
+      "path": "public/widgets/files/37669ff5-92d4-4806-be42-acf34e23c0fd.jpg"
+     }
+    },
+    {
+     "title": "Sincer",
+     "image": {
+      "path": "public/widgets/files/64744a86-aa5c-4f22-8997-0298d050c725.jpg"
+     }
+    },
+    {
+     "title": "Aproape",
+     "image": {
+      "path": "public/widgets/files/a3206ba6-e9e1-4413-bc4a-323e7f3054e2.jpg"
+     }
+    },
+    {
+     "title": "Black Rabbit Gastro-Burrow",
+     "image": {
+      "path": "public/widgets/files/453e4609-f21c-434c-9539-a8c2cbc86bad.jpg"
+     }
+    },
+    {
+     "title": "Castel Mimi",
+     "image": {
+      "path": "public/widgets/files/81fd7214-9b4c-4d3d-825b-6ac10bb8cb99.jpg"
+     }
+    },
+    {
+     "title": "Chernomorka",
+     "image": {
+      "path": "public/widgets/files/4b039216-6d8f-4656-a5a9-e77cf2dc729e.jpg"
+     }
+    },
+    {
+     "title": "Draft",
+     "image": {
+      "path": "public/widgets/files/7e09cb0b-fff3-406a-99b9-0cd6a9ff2acf.jpg"
+     }
+    },
+    {
+     "title": "Esushi",
+     "image": {
+      "path": "public/widgets/files/0b13ec28-d220-4299-b33d-65ec12168d1b.jpg"
+     }
+    },
+    {
+     "title": "Gastrobar",
+     "image": {
+      "path": "public/widgets/files/a99f6e6d-4739-4943-bad4-3f378e91422b.jpg"
+     }
+    },
+    {
+     "title": "Mangal",
+     "image": {
+      "path": "public/widgets/files/ee85b3b2-e279-45a7-8d2a-d8a8ba6c0e7c.jpg"
+     }
+    },
+    {
+     "title": "Motif",
+     "image": {
+      "path": "public/widgets/files/9ad63158-a276-42fb-af23-38336ae0af09.jpg"
+     }
+    },
+    {
+     "title": "Teatrul Gastronomic",
+     "image": {
+      "path": "public/widgets/files/b2e0197c-7341-4968-b897-c075262b4426.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "type": "seo",
+   "description": "<h2>Software și echipamente pentru automatizarea cafenelelor în Moldova</h2><p>Gestionarea unei cafenele presupune coordonarea simultană a numeroase activități, de la preluarea și procesarea comenzilor până la evidența stocurilor, aprovizionare, administrarea personalului și monitorizarea veniturilor.</p><p>Automatizarea cafenelelor în Chișinău permite centralizarea acestor procese într-un singur sistem informațional, contribuind la optimizarea activității, reducerea costurilor operaționale și îmbunătățirea calității serviciilor oferite clienților.</p><p>Tehnologiile moderne permit integrarea punctelor de vânzare, barului, bucătăriei, depozitului și activităților administrative într-o platformă unitară de management.</p><p>Implementarea unui software pentru automatizarea cafenelelor în Moldova simplifică activitatea zilnică atât pentru personal, cât și pentru administratori și proprietarii afacerilor.</p><h2>Syrve – sistem integrat de management pentru cafenele</h2><p>Software-ul Syrve pentru cafenele în Chișinău reprezintă o soluție modernă de management, concepută pentru gestionarea centralizată a proceselor operaționale, comerciale și financiare din domeniul HoReCa.</p><p>În funcție de abonamentul selectat și modulele implementate, sistemul poate oferi următoarele funcționalități:</p><ul><li>Preluarea și procesarea rapidă a comenzilor;</li><li>Gestionarea vânzărilor și a încasărilor;</li><li>Administrarea meniurilor și a prețurilor;</li><li>Personalizarea comenzilor în funcție de preferințele clienților;</li><li>Transmiterea comenzilor către bar sau bucătărie;</li><li>Evidența stocurilor și a materiilor prime;</li><li>Gestionarea rețetelor și a fișelor tehnologice;</li><li>Calcularea costurilor de producție ale băuturilor și preparatelor;</li><li>Monitorizarea consumului de ingrediente;</li><li>Gestionarea achizițiilor și a relațiilor cu furnizorii;</li><li>Emiterea bonurilor fiscale prin intermediul echipamentelor compatibile;</li><li>Administrarea programelor de fidelizare a clienților;</li><li>Gestionarea personalului și monitorizarea activității acestuia;</li><li>Generarea rapoartelor financiare și operaționale;</li><li>Monitorizarea activității cafenelei de la distanță.</li></ul><h2>Gestionarea eficientă a stocurilor și a consumului de ingrediente</h2><p>Una dintre principalele provocări în administrarea unei cafenele este gestionarea corectă a materiilor prime și monitorizarea consumului de ingrediente.</p><p>Prin implementarea unui sistem de gestiune pentru cafenele în Moldova, puteți monitoriza consumul de cafea, lapte, siropuri, zahăr, ceai, produse de patiserie și alte ingrediente utilizate în activitatea zilnică.</p><p>Configurarea rețetelor și a fișelor tehnologice permite evidența consumului de materii prime în funcție de produsele comercializate, contribuind la:</p><ul><li>Optimizarea consumului de ingrediente;</li><li>Reducerea pierderilor de produse;</li><li>Monitorizarea costurilor de producție;</li><li>Menținerea unui nivel optim al stocurilor;</li><li>Planificarea eficientă a achizițiilor;</li><li>Standardizarea rețetelor;</li><li>Îmbunătățirea rentabilității afacerii.</li></ul><h2>Sisteme POS pentru cafenele și coffee shop-uri</h2><p>Sistemele POS pentru cafenele în Chișinău sunt concepute pentru simplificarea procesului de vânzare și eficientizarea activității personalului, inclusiv în perioadele cu un flux ridicat de clienți.</p><p>Prin utilizarea echipamentelor POS și a software-ului specializat, personalul poate prelua comenzile, selecta opțiunile de personalizare a băuturilor, procesa plățile și transmite comenzile către zonele de preparare.</p><p>Soluțiile de automatizare pot fi adaptate diferitelor tipuri de afaceri:</p><ul><li>Cafenele independente;</li><li>Coffee shop-uri;</li><li>Rețele de cafenele;</li><li>Cofetării și patiserii;</li><li>Cafenele cu servire la masă;</li><li>Unități de tip coffee-to-go;</li><li>Cafenele cu servicii de livrare;</li><li>Cafenele amplasate în centre comerciale sau clădiri de birouri.</li></ul><h2>Avantajele automatizării cafenelelor</h2><p>Implementarea unei soluții profesionale de automatizare a cafenelelor în Moldova oferă numeroase avantaje:</p><ul><li>Reducerea timpului de preluare și procesare a comenzilor;</li><li>Îmbunătățirea vitezei de servire a clienților;</li><li>Reducerea erorilor operaționale;</li><li>Monitorizarea vânzărilor în timp real;</li><li>Gestionarea eficientă a stocurilor și achizițiilor;</li><li>Optimizarea costurilor de producție;</li><li>Reducerea pierderilor de materii prime;</li><li>Îmbunătățirea controlului financiar;</li><li>Creșterea productivității personalului;</li><li>Fidelizarea clienților;</li><li>Accesul rapid la rapoarte și indicatori de performanță;</li><li>Facilitarea dezvoltării și extinderii afacerii.</li></ul><h2>Instalarea și mentenanța echipamentelor pentru cafenele</h2><p>Compania RTI oferă servicii complete de instalare, configurare și mentenanță a echipamentelor pentru cafenele în Chișinău și Republica Moldova.</p><p>Specialiștii noștri vă oferă:</p><ul><li>Consultanță profesională în alegerea soluțiilor de automatizare;</li><li>Selectarea echipamentelor POS și a perifericelor compatibile;</li><li>Instalarea și configurarea software-ului Syrve;</li><li>Integrarea cu echipamentele fiscale compatibile;</li><li>Instruirea personalului;</li><li>Asistență la lansarea proiectului;</li><li>Suport tehnic la distanță;</li><li>Diagnosticarea și remedierea defecțiunilor;</li><li>Servicii de garanție și postgaranție;</li><li>Mentenanță periodică a echipamentelor.</li></ul><p>Utilizarea echipamentelor profesionale și întreținerea periodică a sistemelor de automatizare contribuie la menținerea performanței acestora și la reducerea riscului de întrerupere a activității.</p><h2>Soluții complete pentru automatizarea cafenelelor în Chișinău și Republica Moldova</h2><p>Dacă doriți să cumpărați software și echipamente POS pentru cafenele în Moldova, compania RTI vă pune la dispoziție soluții profesionale, adaptate specificului afacerii, volumului de activitate și bugetului dumneavoastră.</p><p>Vă oferim echipamente de la producători de încredere, software specializat pentru domeniul HoReCa și servicii complete de implementare, instruire și suport tehnic.</p><p>Indiferent dacă urmează să deschideți o cafenea, să modernizați un local existent sau să dezvoltați o rețea de coffee shop-uri, specialiștii noștri vă ajută să identificați soluția potrivită pentru eficientizarea activității, optimizarea costurilor și îmbunătățirea experienței clienților.</p><h2>Produse și soluții complete pentru automatizarea afacerilor</h2><ul><li><a href=\"/category/echipamente-fiscale\">Echipamente fiscale</a></li><li><a href=\"/category/pospc-specializat\">Echipamente POS</a></li><li><a href=\"/category/scanere-coduri-de-bare\">Scanere de coduri de bare</a></li><li><a href=\"/category/cantare-comerciale\">Cântare comerciale</a></li><li><a href=\"/category/imprimante\">Imprimante</a></li><li><a href=\"/solutii-automatizare-horeca\">Automatizare HoReCa</a></li><li><a href=\"/automatizare-retail\">Automatizare retail</a></li><li><a href=\"/supraveghere-video\">Sisteme de supraveghere video</a></li><li><a href=\"/solutii-sisteme-parcare\">Sisteme de parcare</a></li><li><a href=\"/panouri-digitale\">Panouri digitale</a></li></ul><p><a href=\"/\">Compania RTI – Automatizarea proceselor de afaceri în Moldova</a></p>"
+  }
+ ]
+}

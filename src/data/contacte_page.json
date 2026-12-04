@@ -7,26 +7,28 @@
    "name": "Contact Meta RO - Selling",
    "type": "widget-contact-meta",
    "payload": {
-    "title": "Cum ne gasiti?",
-    "description": "Daca doriti sa aflati mai multe despre serviciile si produsele noastre, puteti contacta echipa suport relatii clienti pe numerele indicate mai jos sau sa completati formularul, iar noi vom raspunde solicitarilor dumneavoastra in cel mai scurt timp posibil.",
+    "title": "Cum ne găsiți?",
+    "description": "<p>Dacă doriți să aflați mai multe despre produsele și serviciile noastre, puteți contacta echipa RTI folosind datele de contact de mai jos sau completând formularul de contact.</p><p>Specialiștii noștri vă vor răspunde solicitărilor în cel mai scurt timp posibil și vă vor oferi informațiile necesare.</p>",
     "layout": "SELLING",
     "information": [
      {
-      "title": "Sediul principal",
+      "title": "Telefon – sediul principal",
       "description": {
-       "text": "+373 22 81-58-29"
+       "text": "+373 22 81 58 29",
+       "link": "tel:+37322815829"
       }
      },
      {
       "title": "E-mail",
       "description": {
-       "text": "office_rti@rti.md"
+       "text": "office_rti@rti.md",
+       "link": "mailto:office_rti@rti.md"
       }
      },
      {
-      "title": "Adresa",
+      "title": "Adresă",
       "description": {
-       "text": "str-la. Calatorilor 30, Chisinau, Moldova"
+       "text": "Stradela Călătorilor 30, Chișinău, Republica Moldova."
       }
      }
     ],

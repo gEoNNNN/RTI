@@ -1,0 +1,213 @@
+{
+ "blocks": [
+  {
+   "type": "hero",
+   "title": "Café",
+   "bgImage": {
+    "path": "public/widgets/files/62bbc3f7-a017-4b23-a3e9-21f6bd3f16ed.jpg"
+   },
+   "overlay": "linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 108.24%)",
+   "links": null
+  },
+  {
+   "type": "breadcrumbs",
+   "items": [
+    {
+     "title": "Home",
+     "link": "/"
+    },
+    {
+     "title": "Solutions"
+    },
+    {
+     "title": "HoReCa automation",
+     "link": "/solutii-automatizare-horeca"
+    },
+    {
+     "title": "Café"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "title": "<h1>POS systems for cafés</h1>",
+   "description": "<p>Increase your café's efficiency and improve the customer experience with a professional POS system designed specifically for cafés and coffee shops.</p><p>Whether you run an independent café or a nationwide chain, our POS solutions give you an integrated platform for efficient daily operations — from taking orders and processing payments to stock records and sales monitoring.</p>",
+   "video": {
+    "url": "https://youtu.be/watch?v=4-kCCG6cuVM",
+    "image": {
+     "path": "public/widgets/files/da35be07-11fa-476f-a474-9374e933d4c9.png"
+    }
+   }
+  },
+  {
+   "type": "offers",
+   "button": {
+    "text": "Send a request",
+    "link": "/contacte"
+   },
+   "information": [
+    {
+     "number": "−50%",
+     "title": "Special offer: 50% discount when switching from another software",
+     "description": "Switch to Syrve and get a 50% discount. Professional software and equipment for HoReCa that let you monitor product consumption, production costs, revenue and staff activity in real time."
+    },
+    {
+     "title": "Fewer losses, more profit",
+     "description": "Automation with Syrve helps reduce losses, optimise raw material consumption and improve the café's profitability. You get up-to-date information about your business every day, not only at the end of the month."
+    },
+    {
+     "title": "Everything you need to manage your café efficiently",
+     "description": "AI-based forecasting, detailed reports, supplier order management, delivery administration and 24/7 technical support, depending on your subscription and contracted services.<br>Subscriptions from €39/month."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "Syrve software",
+   "description": "Syrve is an integrated enterprise resource planning and management system (ERP) designed specifically to automate operational processes and management accounting in restaurants, cafés, bars and businesses specialising in food delivery.",
+   "disclaimer": "The subscription prices above are expressed in euros and do not include VAT.",
+   "packages": [
+    {
+     "title": "Basic",
+     "description": "Automation solution for small HoReCa businesses.",
+     "price": "€39/month",
+     "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+    },
+    {
+     "title": "Professional",
+     "description": "Advanced features for efficient management of HoReCa businesses.",
+     "price": "€59/month",
+     "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+    },
+    {
+     "title": "Enterprise",
+     "description": "Comprehensive solution for large restaurant and café chains.",
+     "price": "€89/month",
+     "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Implementation stages of the automation solution",
+   "cards": [
+    {
+     "image": {
+      "path": "public/widgets/files/b5f5a617-f874-4aee-96f2-e563b2a571aa.png"
+     },
+     "title": "We plan",
+     "description": "We plan the project according to your business specifics, identify automation needs, agree on implementation details and sign the contract."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/c9e89176-062d-4cfa-a2e2-c2255081b4c3.svg"
+     },
+     "title": "We implement",
+     "description": "We install and configure the professional equipment, implement Syrve software and train your staff to use the system efficiently."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/6574c7ce-b953-4dfa-bdfe-90cc2ce1ae96.svg"
+     },
+     "title": "We launch",
+     "description": "On the day your café opens, our specialists assist your staff, helping reduce operational errors and ensuring correct use of the system."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7b36ce37-e33b-4f00-ab2e-2d5c75f474ac.svg"
+     },
+     "title": "We provide ongoing support",
+     "description": "After the café opens, we provide maintenance, additional staff training, consulting and technical support for the implemented solutions."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "title": "Completed projects",
+   "slides": [
+    {
+     "title": "Steak Me",
+     "image": {
+      "path": "public/widgets/files/c5453a0a-4423-4510-a19c-fe0e7932beb2.png"
+     }
+    },
+    {
+     "title": "Fuior Gourmet",
+     "image": {
+      "path": "public/widgets/files/37669ff5-92d4-4806-be42-acf34e23c0fd.jpg"
+     }
+    },
+    {
+     "title": "Aproape",
+     "image": {
+      "path": "public/widgets/files/4282dc45-532a-42a2-ac63-79925bb8ede5.jpg"
+     }
+    },
+    {
+     "title": "Black Rabbit Gastro-Burrow",
+     "image": {
+      "path": "public/widgets/files/8c9d7adc-185c-49c1-9704-69bfc065e1c5.jpg"
+     }
+    },
+    {
+     "title": "Castel Mimi",
+     "image": {
+      "path": "public/widgets/files/92203f50-469d-4413-bf6a-9f0754e42187.jpg"
+     }
+    },
+    {
+     "title": "Chernomorka",
+     "image": {
+      "path": "public/widgets/files/81d33d9f-25c7-4955-aaae-4a93a6b5f936.jpg"
+     }
+    },
+    {
+     "title": "Draft",
+     "image": {
+      "path": "public/widgets/files/89409c28-8917-4672-83c7-b18c0c869181.jpg"
+     }
+    },
+    {
+     "title": "Esushi",
+     "image": {
+      "path": "public/widgets/files/6a62fc6e-b9f7-47d4-bfa2-b09411d2994e.jpg"
+     }
+    },
+    {
+     "title": "Gastrobar",
+     "image": {
+      "path": "public/widgets/files/931e4485-4320-4e7f-896a-fa2d370853ef.jpg"
+     }
+    },
+    {
+     "title": "Mangal",
+     "image": {
+      "path": "public/widgets/files/e5cf29c1-aac1-4977-b851-4929e254bd3a.jpg"
+     }
+    },
+    {
+     "title": "Motif",
+     "image": {
+      "path": "public/widgets/files/58f83cd7-ae73-43b0-871c-10bb8d40bdc0.jpg"
+     }
+    },
+    {
+     "title": "Sincer",
+     "image": {
+      "path": "public/widgets/files/29d9d2ed-4cb0-4292-824c-6c3f15f6abd2.jpg"
+     }
+    },
+    {
+     "title": "Teatrul Gastronomic",
+     "image": {
+      "path": "public/widgets/files/690a3bfb-722b-465a-974e-3a6beec483f2.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "type": "seo",
+   "description": "<h2>Software and equipment for café automation in Moldova</h2><p>Managing a café means coordinating many activities at once — from taking and processing orders to stock records, purchasing, staff management and revenue monitoring.</p><p>Café automation in Chișinău brings these processes together in a single information system, helping optimise operations, reduce operating costs and improve the quality of service offered to customers.</p><p>Modern technologies connect points of sale, the bar, the kitchen, the warehouse and administrative activities into one unified management platform.</p><p>Implementing café automation software in Moldova simplifies daily work for staff as well as for managers and business owners.</p><h2>Syrve – an integrated management system for cafés</h2><p>Syrve software for cafés in Chișinău is a modern management solution built for centralised control of operational, commercial and financial processes in the HoReCa sector.</p><p>Depending on the selected subscription and the implemented modules, the system can provide the following features:</p><ul><li>Fast order taking and processing;</li><li>Sales and payment management;</li><li>Menu and price management;</li><li>Customising orders to customer preferences;</li><li>Sending orders to the bar or kitchen;</li><li>Stock and raw material records;</li><li>Recipe and technical sheet management;</li><li>Calculating drink and dish production costs;</li><li>Monitoring ingredient consumption;</li><li>Purchasing and supplier relationship management;</li><li>Issuing fiscal receipts via compatible equipment;</li><li>Managing customer loyalty programmes;</li><li>Staff management and activity monitoring;</li><li>Financial and operational reporting;</li><li>Remote monitoring of café activity.</li></ul><h2>Efficient stock and ingredient consumption management</h2><p>One of the main challenges in running a café is managing raw materials correctly and monitoring ingredient consumption.</p><p>By implementing a café management system in Moldova, you can monitor the consumption of coffee, milk, syrups, sugar, tea, bakery products and other ingredients used in daily operations.</p><p>Configuring recipes and technical sheets makes it possible to track raw material consumption according to the products sold, helping to:</p><ul><li>Optimise ingredient consumption;</li><li>Reduce product losses;</li><li>Monitor production costs;</li><li>Maintain an optimal stock level;</li><li>Plan purchases efficiently;</li><li>Standardise recipes;</li><li>Improve business profitability.</li></ul><h2>POS systems for cafés and coffee shops</h2><p>POS systems for cafés in Chișinău are designed to simplify the sales process and make staff work more efficient, including during peak customer periods.</p><p>With POS equipment and specialised software, staff can take orders, select drink customisation options, process payments and send orders to preparation areas.</p><p>Automation solutions can be adapted to different types of business:</p><ul><li>Independent cafés;</li><li>Coffee shops;</li><li>Café chains;</li><li>Confectioneries and bakeries;</li><li>Cafés with table service;</li><li>Coffee-to-go units;</li><li>Cafés with delivery services;</li><li>Cafés located in shopping centres or office buildings.</li></ul><h2>The benefits of café automation</h2><p>Implementing a professional café automation solution in Moldova brings numerous benefits:</p><ul><li>Shorter order taking and processing time;</li><li>Faster customer service;</li><li>Fewer operational errors;</li><li>Real-time sales monitoring;</li><li>Efficient stock and purchasing management;</li><li>Optimised production costs;</li><li>Reduced raw material losses;</li><li>Improved financial control;</li><li>Higher staff productivity;</li><li>Increased customer loyalty;</li><li>Quick access to reports and performance indicators;</li><li>Easier business growth and expansion.</li></ul><h2>Café equipment installation and maintenance</h2><p>RTI provides complete installation, configuration and maintenance services for café equipment in Chișinău and the Republic of Moldova.</p><p>Our specialists offer:</p><ul><li>Professional advice on choosing automation solutions;</li><li>Selection of POS equipment and compatible peripherals;</li><li>Installation and configuration of Syrve software;</li><li>Integration with compatible fiscal equipment;</li><li>Staff training;</li><li>Support during project launch;</li><li>Remote technical support;</li><li>Fault diagnosis and repair;</li><li>Warranty and post-warranty services;</li><li>Periodic equipment maintenance.</li></ul><p>Using professional equipment and regularly servicing automation systems help maintain their performance and reduce the risk of downtime.</p><h2>Complete café automation solutions in Chișinău and the Republic of Moldova</h2><p>If you want to buy software and POS equipment for cafés in Moldova, RTI offers professional solutions tailored to your business specifics, activity volume and budget.</p><p>We provide equipment from trusted manufacturers, software specialised for HoReCa and complete implementation, training and technical support services.</p><p>Whether you are about to open a café, modernise an existing venue or grow a coffee shop chain, our specialists will help you find the right solution to streamline operations, optimise costs and improve the customer experience.</p><h2>Products and complete business automation solutions</h2><ul><li><a href=\"/category/echipamente-fiscale\">Fiscal equipment</a></li><li><a href=\"/category/pospc-specializat\">POS equipment</a></li><li><a href=\"/category/scanere-coduri-de-bare\">Barcode scanners</a></li><li><a href=\"/category/cantare-comerciale\">Commercial scales</a></li><li><a href=\"/category/imprimante\">Printers</a></li><li><a href=\"/solutii-automatizare-horeca\">HoReCa automation</a></li><li><a href=\"/automatizare-retail\">Retail automation</a></li><li><a href=\"/supraveghere-video\">Video surveillance systems</a></li><li><a href=\"/solutii-sisteme-parcare\">Parking systems</a></li><li><a href=\"/panouri-digitale\">Digital signage</a></li></ul><p><a href=\"/\">RTI company — business process automation in Moldova</a></p>"
+  }
+ ]
+}

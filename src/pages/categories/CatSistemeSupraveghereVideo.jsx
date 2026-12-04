@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemeSupraveghereVideo() {
@@ -720,111 +721,7 @@ export default function CatSistemeSupraveghereVideo() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <h2 className="ql-align-center">
-                    Sisteme de supraveghere video pentru afaceri in Moldova
-                  </h2>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Sisteme de supraveghere video pentru magazine in Chisinau va pot proteja afacerea de furt, intruziune, incendiu etc. Camerele de retea sau de exterior pot fi gasite in fiecare cladire publica, deoarece este cel mai eficient mod de a oferi securitate clientilor si angajatilor.
-                  </p>
-                  <p>
-                    Fie ca aveti nevoie de un sistem raspandit care poate acoperi mai multe locatii sau de mai multe camere pentru a va monitoriza magazinul, exista o solutie pentru orice exigente.
-                  </p>
-                  <p>
-                    Sisteme de supraveghere video de retea in Moldova sunt cele mai solicitate astazi. Aceste sisteme functioneaza impreuna cu camere IP pentru a inregistra si stoca videoclipuri digitale din retea, permitand transmiterea mai multor informatii. Va putem oferi registratoare video IP DVR, ceea ce inseamna supraveghere video de nivel profesional. Supraveghere video IP in Chisinau ofera o calitate video remarcabila si la un nivel ridicat de securitate a software-ului.
-                  </p>
-                  <p>
-                    Daca trebuie sa monitorizati o zona mica, va recomandam sa alegeti camere analogice. Inregistrarile de la camere sunt transmise instantaneu catre reportofon si puteti urmari filmarile in timp real. Cu ajutorul acestor camere, este cel mai usor sa efectuati supraveghere video pentru afaceri sau restaurante. Camere analogice pot fi de orice dimensiune si pot fi plasate oriunde.
-                  </p>
-                  <p>
-                    Va recomandam sa procurati sisteme de supraveghere video pentru restaurante in Chisinau, de a monitoriza munca angajatilor, de a respecta standardele sanitare si a procesului de preparare a bucatelor. Va vom ajuta sa alegeti solutia potrivita, sa proiectati si sa va configurati sistemul, astfel incat totul sa functioneze in mod fiabil si eficient.
-                  </p>
-                  <p>
-                    De asemenea, puteti alege din catalogul nostru turnicheti glisanti si sisteme de sunet. 
-                  </p>
-                  <p>
-                    Noi oferim produse si solutii complexe pentru automatizarea afacerilor:
-                  </p>
-                  <ul>
-                    <li>
-                      <a href="/category/echipamente-fiscale" target="_blank">
-                        Echipamente fiscale
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/pospc-specializat" target="_blank">
-                        Echipamente POS
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/scanere-coduri-de-bare" target="_blank">
-                        Scanere codurilor de bare
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/cantare-comerciale" target="_blank">
-                        Cantare comerciale
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/imprimante" target="_blank">
-                        Imprimante
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/solutii-automatizare-horeca" target="_blank">
-                        Automatizare HoReCa
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/automatizare-retail" target="_blank">
-                        Automatizare retail
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/supraveghere-video" target="_blank">
-                        Sisteme de supraveghere video
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/solutii-sisteme-parcare" target="_blank">
-                        Sisteme de parcare
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/panouri-digitale" target="_blank">
-                        Panouri digitale
-                      </a>
-                    </li>
-                  </ul>
-                  <p>
-                    <br />
-                  </p>
-                  <p className="ql-align-center">
-                    Compania RTI - 
-                    <a href="/" target="_blank">
-                      Automatizarea proceselor de afaceri in Moldova
-                    </a>
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Extinde 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sisteme-supraveghere-video" />
         </div>
       </app-product-category>
 

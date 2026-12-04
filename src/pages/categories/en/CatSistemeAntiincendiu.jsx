@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemeAntiincendiu() {
@@ -362,58 +363,7 @@ export default function CatSistemeAntiincendiu() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <p>
-                    <strong>
-                      Fire fighting systems and fire fighting equipment in Moldova
-                    </strong>
-                  </p>
-                  <p>
-                    Fire safety is one of the highest priorities in public places. The reliability of its compliance is ensured by fire-fighting equipment in Chisinau. To reliably protect your shop, warehouse, or restaurant, you must use a whole range of equipment.
-                  </p>
-                  <p>
-                    Before choosing fire-fighting devices in Moldova, it is necessary to accurately calculate all the necessary devices and to think about their installation places.
-                  </p>
-                  <p>
-                    The most popular are:
-                  </p>
-                  <p>
-                    Fire alarm in Chisinau - able to alert in case of signs of fire. Such devices are loud enough that they can be heard anywhere in the building.
-                  </p>
-                  <p>
-                    Fire alarm stations in Moldova are designed for installation in large and industrial installations. They are irreplaceable in places without 24/7 security. If signs of fire are detected, the information will immediately go directly to the computer or phone.
-                  </p>
-                  <p>
-                    Fire alarm buttons and sensors in Chisinau - you can find them on the walls of almost every building you enter. They are designed for manual warning in case of dangerous situations and are an important component of modern fire protection systems.
-                  </p>
-                  <p>
-                    Fire alarm detectors in Moldova. Automatic fire alarm systems are convenient and easy to use, they are small and almost invisible. This includes smoke detectors.
-                  </p>
-                  <p>
-                    The anti-fire perimeter in Moldova is a type of device, saving which can lead to big losses. Therefore, fire safety must meet all the necessary norms and standards, so that you can sleep peacefully.
-                  </p>
-                  <p>
-                    We offer to buy fire protection systems in Chisinau because we are distributors of reliable equipment and we can guarantee its operation. Also, do not forget that equipment of this type requires periodic checks and timely replacement.
-                  </p>
-                  <p>
-                    RTI Company - Automation of business processes in Moldova
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sisteme-antiincendiu" />
         </div>
       </app-product-category>
       </app-product-category>

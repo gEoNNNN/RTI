@@ -18,7 +18,7 @@
    "border": true,
    "breadcrumbs": [
     {
-     "title": "Principala",
+     "title": "Principală",
      "link": "/"
     },
     {
@@ -111,7 +111,7 @@
       "name": "Titlu - RTI este cel mai mare furnizor de soluții IT inteligente în Moldova - title-widget",
       "type": "title-widget",
       "payload": {
-       "title": "<h1>Cel mai marcant integrator de solutii IT din Moldova</h1>",
+       "title": "<h1>Cel mai marcant integrator de soluții IT din Moldova</h1>",
        "maxWidth": "470"
       }
      }
@@ -126,7 +126,7 @@
       "name": "Pagina Despre noi - Titlu descriere - RO - Description Widget",
       "type": "description-widget",
       "payload": {
-       "description": "<p>Compania RTI este specializata in implementarea solutiilor automatizate. Instalarea complexului de echipamente si softului de gestiune contribuie la cresterea cifrei de afaceri a companiilor comerciale si industriale, a sectorului HoReCa, a depozitelor si centrelor logistice.</p>"
+       "description": "<p>Compania RTI este specializată în furnizarea și implementarea soluțiilor integrate de automatizare a proceselor de afaceri.</p><p>Prin combinarea echipamentelor profesionale cu soluții software moderne de vânzare și gestiune, contribuim la optimizarea proceselor operaționale, reducerea costurilor și crearea condițiilor favorabile pentru creșterea profitabilității afacerilor.</p><p>Soluțiile noastre sunt destinate companiilor din diverse domenii de activitate: retail, industrie, HoReCa, depozitare și logistică.</p>"
       }
      }
     }
@@ -145,7 +145,7 @@
     "name": "Pagina Despre noi - RO - Description Widget",
     "type": "description-widget",
     "payload": {
-     "description": "<p>Experienta de 19 ani, reteaua de 600 clienti fideli garanteaza produse si servicii de prima clasa, suport tehnic si consultanta de expertiza, precum si servicii de mentenanta verificate in timp. Pina in prezent am deservit peste 400 de afaceri in toata Moldova. RTI livreaza echipamente potrivite pentru diverse dimensiuni si tipuri de companii prin gama sa cuprinzatoare de dispozitive fixe, mobile si sisteme de ultima generatie. Toate sistemele utilizeaza cele mai performante software si pot fi conectate dupa necesitati la alte programe. Configurarea individuala a software-ului faciliteaza ajustarea optima a echipamentului la cerintele specifice clientului. La fel toate echipamentele pot fi interconectate cu usurinta si sunt potrivite pentru utilizarea simultana a dispozitivelor fixe si mobile, precum si pentru extinderea retelei in viitor.</p><p><br></p><p>Noi oferim produse si solutii complexe pentru automatizarea afacerilor:</p><ul><li><a href=\"https://rti.md/category/echipamente-fiscale\" target=\"_blank\">Echipamente fiscale</a></li><li><a href=\"https://rti.md/category/pospc-specializat\" target=\"_blank\">Echipamente POS</a></li><li><a href=\"https://rti.md/ru/category/scanere-coduri-de-bare\" target=\"_blank\">Scanere codurilor de bare</a></li><li><a href=\"https://rti.md/category/cantare-comerciale\" target=\"_blank\">Cantare comerciale</a></li><li><a href=\"https://rti.md/category/imprimante\" target=\"_blank\">Imprimante</a></li><li><a href=\"https://rti.md/solutii-automatizare-horeca\" target=\"_blank\">Automatizare HoReCa</a></li><li><a href=\"https://rti.md/automatizare-retail\" target=\"_blank\">Automatizare retail</a></li><li><a href=\"https://rti.md/supraveghere-video\" target=\"_blank\">Sisteme de supraveghere video</a></li><li><a href=\"https://rti.md/sisteme-de-parcare\" target=\"_blank\">Sisteme de parcare</a></li><li><a href=\"https://rti.md/panouri-digitale\" target=\"_blank\">Panouri digitale</a></li></ul><p><br></p><p>Compania RTI - <a href=\"https://rti.md/\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(22, 22, 22);\">Automatizarea proceselor de afaceri in Moldova</a></p>",
+     "description": "<h2>Experiență, profesionalism și fiabilitate</h2><p>Experiența acumulată în peste 23 de ani de activitate și portofoliul extins de clienți reflectă profesionalismul echipei RTI și angajamentul nostru față de calitatea produselor și serviciilor oferite.</p><p>Punem la dispoziția clienților echipamente comerciale performante, soluții software specializate, consultanță de specialitate, asistență tehnică și servicii de mentenanță.</p><p>Compania RTI oferă soluții adaptate afacerilor de diferite dimensiuni, de la întreprinderi mici și mijlocii până la companii mari și rețele comerciale, printr-o gamă diversificată de echipamente staționare, dispozitive mobile și sisteme integrate de automatizare.</p><h2>Soluții personalizate pentru fiecare afacere</h2><p>Fiecare afacere are propriile particularități și necesități operaționale. Din acest motiv, soluțiile RTI sunt selectate și configurate în funcție de specificul activității, obiectivele și perspectivele de dezvoltare ale fiecărui client.</p><p>Configurarea individuală a software-ului și integrarea echipamentelor permit adaptarea sistemelor la cerințele specifice ale afacerii.</p><p>În funcție de compatibilitatea tehnică și de necesitățile clientului, soluțiile implementate pot fi integrate cu alte aplicații și sisteme informatice.</p><p>Arhitectura modulară a sistemelor permite utilizarea simultană a echipamentelor staționare și mobile, extinderea infrastructurii și adaptarea acesteia la dezvoltarea ulterioară a afacerii.</p><h2>Produse și soluții pentru automatizarea afacerilor</h2><p>Compania RTI pune la dispoziția clienților o gamă diversificată de echipamente profesionale și soluții integrate:</p><ul><li><a href=\"/category/echipamente-fiscale\">Echipamente fiscale</a> – echipamente destinate înregistrării și fiscalizării operațiunilor comerciale;</li><li><a href=\"/category/pospc-specializat\">Echipamente POS</a> – terminale și sisteme specializate pentru automatizarea punctelor de vânzare;</li><li><a href=\"/category/scanere-coduri-de-bare\">Scanere de coduri de bare</a> – dispozitive pentru identificarea rapidă și precisă a produselor;</li><li><a href=\"/category/cantare-comerciale\">Cântare comerciale</a> – echipamente electronice de cântărire pentru comerț și alte domenii de activitate;</li><li><a href=\"/category/imprimante\">Imprimante</a> – soluții pentru imprimarea etichetelor, notelor de plată și documentelor comerciale;</li><li><a href=\"/solutii-automatizare-horeca\">Automatizare HoReCa</a> – soluții integrate pentru restaurante, cafenele, hoteluri și unități fast-food;</li><li><a href=\"/automatizare-retail\">Automatizare retail</a> – sisteme de vânzare și gestiune pentru magazine, supermarketuri și rețele comerciale;</li><li><a href=\"/supraveghere-video\">Sisteme de supraveghere video</a> – soluții pentru monitorizarea și securizarea spațiilor comerciale și industriale;</li><li><a href=\"/solutii-sisteme-parcare\">Sisteme de parcare</a> – soluții pentru automatizarea accesului și gestionarea parcărilor;</li><li><a href=\"/panouri-digitale\">Panouri digitale</a> – soluții moderne pentru afișarea informațiilor, meniurilor electronice și conținutului publicitar.</li></ul><h2>De ce să alegeți compania RTI?</h2><ul><li>Experiență în implementarea soluțiilor IT și automatizarea proceselor de afaceri;</li><li>Gamă diversificată de echipamente comerciale și soluții software;</li><li>Abordare individuală pentru fiecare client;</li><li>Soluții adaptate specificului și dimensiunii afacerii;</li><li>Integrarea echipamentelor cu sistemele software de gestiune;</li><li>Consultanță profesională și asistență tehnică;</li><li>Servicii de instalare, configurare și mentenanță;</li><li>Posibilitatea extinderii și modernizării sistemelor implementate;</li><li>Deservirea clienților din întreaga Republică Moldova.</li></ul><h2>Partenerul dumneavoastră în digitalizarea și automatizarea afacerii</h2><p>Misiunea companiei RTI este de a sprijini dezvoltarea afacerilor prin implementarea unor soluții tehnologice eficiente, fiabile și adaptate cerințelor pieței.</p><p>De la consultanță și selectarea echipamentelor până la implementarea soluțiilor software și asigurarea suportului tehnic, echipa RTI vă oferă asistență pe parcursul procesului de automatizare.</p><p>Alegeți soluțiile RTI pentru a optimiza procesele de lucru, a îmbunătăți experiența clienților și a dezvolta o afacere modernă și competitivă.</p><p><a href=\"/\">Compania RTI – Automatizarea proceselor de afaceri în Republica Moldova</a>.</p>",
      "rows": 13
     }
    },
@@ -363,69 +363,6 @@
     }
    },
    {
-    "name": "DUAL RO - About us Video Section",
-    "type": "dual-widget",
-    "payload": {
-     "left": {
-      "widget_id": "5e6765a9f61dcd002ed86fc7",
-      "columns": 2
-     },
-     "right": {
-      "widget_id": "60deed0347ab4d002ef9ae73",
-      "columns": 1,
-      "padding": {
-       "desktop": "0 0px 0 0px",
-       "mobile": "30px 15px 0 15px"
-      }
-     }
-    },
-    "left": {
-     "padding": null,
-     "columns": 2,
-     "widget": {
-      "name": "VIDEO - About us ",
-      "type": "video-widget",
-      "payload": {
-       "video": {
-        "url": "https://www.youtube.com/watch?v=6hZerpOQGKw",
-        "image": {
-         "mimetype": "image/png",
-         "path": "public/widgets/files/137e22ed-30ca-4fa8-b151-42ee9d7b15be.png"
-        }
-       },
-       "layout": "BULLET",
-       "paddingZero": true
-      }
-     }
-    },
-    "right": {
-     "padding": {
-      "desktop": "0 0px 0 0px",
-      "mobile": "30px 15px 0 15px"
-     },
-     "columns": 1,
-     "widget": {
-      "name": "QUOTE  RO -  About us page",
-      "type": "widget-user-quote",
-      "payload": {
-       "quote": "Conlucram cu antreprenori din toata Moldova, oferindu-le solutii de automatizare reiesind din complexitatea proceselor de afaceri. Misiunea noastra este sa incurajam afacerile sa creasca, incepand cu deschiderea afacerii si finisand cu dezvoltarea unei retele de anvergura. ",
-       "author": {
-        "image": {
-         "mimetype": "image/png",
-         "path": "public/widgets/files/c11d48ea-9478-4fb7-ac2d-bc0d62692b54.png"
-        },
-        "name": "Ruslan Ivanov",
-        "bio": "Director general RTI",
-        "social": {
-         "text": "@ruslaniv_rti",
-         "link": "https://www.facebook.com/rticompanygroup/"
-        }
-       }
-      }
-     }
-    }
-   },
-   {
     "name": "Empty Space-42-20",
     "type": "widget-empty-space",
     "payload": {
@@ -439,13 +376,13 @@
     "name": "RED FEATURES RO - About us page",
     "type": "widget-red-features",
     "payload": {
-     "title": "Succesul nostru e in cifre",
+     "title": "Succesul nostru e în cifre",
      "backgroundColor": "linear-gradient(180deg, #A30D13 0%, #E72D35 100%), #E72D35",
      "information": [
       {
-       "number": "19",
-       "title": "Ani experienta",
-       "description": "Din 2003 compania RTI este cel mai mare integrator de echipamente si software pentru afacerilor.",
+       "number": "23",
+       "title": "Ani experiență",
+       "description": "Din 2003 compania RTI este cel mai mare integrator de echipamente și software pentru afaceri.",
        "icon": {
         "mimetype": "image/svg+xml",
         "path": "public/widgets/files/627bf69f-9e2d-47dc-81d8-ae341cc67eef.svg"
@@ -454,7 +391,7 @@
       {
        "number": "38",
        "title": "Diplome/Certificate",
-       "description": "RTI a fost apreciata cu diplome si certificate pentru calitatea serviciilor si echipamentelor instalate.",
+       "description": "RTI a fost apreciată cu diplome și certificate pentru calitatea serviciilor și echipamentelor instalate.",
        "icon": {
         "mimetype": "image/svg+xml",
         "path": "public/widgets/files/baf5e8d8-8371-4f9e-99cb-b5a033fdb893.svg"
@@ -462,8 +399,8 @@
       },
       {
        "number": "53",
-       "title": "Angajati profesionisti",
-       "description": "Suntem o echipa de profesionisti care are in spate cele mai mari proiecte de automatizare a afacerilor in Moldova.",
+       "title": "Angajați profesioniști",
+       "description": "Suntem o echipă de profesioniști care are în spate cele mai mari proiecte de automatizare a afacerilor în Moldova.",
        "icon": {
         "mimetype": "image/svg+xml",
         "path": "public/widgets/files/907a5489-e728-4250-9114-47982c742d26.svg"
@@ -472,7 +409,7 @@
       {
        "number": "1253",
        "title": "Proiecte realizate",
-       "description": "Proiecte dotate cu echipament si solutii software in domeniul vanzarilor, ospitalier si securitate.",
+       "description": "Proiecte dotate cu echipamente și soluții software în domeniul vânzărilor, ospitalității și securității.",
        "icon": {
         "mimetype": "image/svg+xml",
         "path": "public/widgets/files/95db8f45-ced5-48aa-b643-2fb2a0ca2346.svg"
@@ -480,8 +417,8 @@
       },
       {
        "number": "1621",
-       "title": "Clienti fideli",
-       "description": "Peste 1600 de companii, indiferent de marimea lor, au ales serviciile si echipamentele companiei RTI.",
+       "title": "Clienți fideli",
+       "description": "Peste 1600 de companii, indiferent de mărimea lor, au ales serviciile și echipamentele companiei RTI.",
        "icon": {
         "mimetype": "image/svg+xml",
         "path": "public/widgets/files/71d57bdd-3958-4e13-bfc7-f9ac5b940c8d.svg"
@@ -532,7 +469,7 @@
     "name": "TITLE PARTNERS RO - Landing Horeca",
     "type": "title-widget",
     "payload": {
-     "title": "<h1>Peste 600 de intreprinderi comerciale, magazine cu amanuntul si angrosisti</h1>",
+     "title": "<h1>Peste 600 de întreprinderi comerciale, magazine de retail și distribuitori angro</h1>",
      "maxWidth": "700"
     }
    }
@@ -544,7 +481,7 @@
     "name": "DESCRIPTION PARTNERS RO - Landing Horeca",
     "type": "description-widget",
     "payload": {
-     "description": "<p>Clientii RTI beneficiaza de conditii individuale de cooperare, asistenta tehnica si informationala.</p>",
+     "description": "<p>Clienții RTI beneficiază de condiții de colaborare personalizate, asistență tehnică și consultanță de specialitate.</p>",
      "rows": 3
     }
    }

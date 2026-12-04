@@ -1,0 +1,208 @@
+{
+ "blocks": [
+  {
+   "type": "hero",
+   "title": "Sala de evenimente",
+   "bgImage": {
+    "path": "public/widgets/files/7b106910-06d6-491a-8775-0dec8a6e044a.jpg"
+   },
+   "overlay": "linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 108.24%)",
+   "links": null
+  },
+  {
+   "type": "breadcrumbs",
+   "items": [
+    {
+     "title": "Principala",
+     "link": "/"
+    },
+    {
+     "title": "Solutii",
+     "link": "/"
+    },
+    {
+     "title": "Automatizare HoReCa",
+     "link": "/solutii-automatizare-horeca"
+    },
+    {
+     "title": "Sala de evenimente"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "title": "<h1>Soluții de automatizare pentru săli de evenimente</h1>",
+   "description": "<p>Oaspeții care participă la evenimente se așteaptă la o organizare impecabilă, servicii de calitate și atenție la fiecare detaliu. Fiecare moment contează.</p><p>Cu sistemul POS Syrve pentru săli de evenimente, puteți simplifica și eficientiza procesele de organizare și gestionare a evenimentelor, de la administrarea rezervărilor și organizarea meselor până la planificarea meniurilor, gestionarea serviciilor de catering și coordonarea personalului.</p><p>Rezultatul? O activitate mai bine organizată, servicii eficiente și experiențe memorabile pentru toți participanții.</p>",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4-kCCG6cuVM",
+    "image": {
+     "path": "public/widgets/files/da35be07-11fa-476f-a474-9374e933d4c9.png"
+    }
+   }
+  },
+  {
+   "type": "offers",
+   "button": {
+    "text": "Trimiteți o cerere",
+    "link": "/contacte"
+   },
+   "information": [
+    {
+     "number": "−50%",
+     "title": "Ofertă specială: reducere de 50% la trecerea de la un alt software",
+     "description": "Treceți la Syrve și beneficiați de o reducere de 50%. Software și echipamente profesionale pentru sectorul HoReCa, care vă permit să monitorizați în timp real consumul de produse, costurile de producție, veniturile și activitatea personalului."
+    },
+    {
+     "title": "Mai puține pierderi, mai mult profit",
+     "description": "Automatizarea cu Syrve contribuie la reducerea pierderilor, optimizarea consumului de materii prime și îmbunătățirea rentabilității afacerii. Aveți acces la informații actualizate despre situația afacerii în fiecare zi, nu doar la sfârșitul lunii."
+    },
+    {
+     "title": "Tot ce aveți nevoie pentru gestionarea eficientă a sălilor de evenimente",
+     "description": "Prognoze bazate pe inteligență artificială, rapoarte detaliate, gestionarea comenzilor către furnizori, administrarea livrărilor și asistență tehnică 24/7, în funcție de abonamentul și serviciile contractate. Abonamente începând de la 39 €/lună."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "Software-ul Syrve",
+   "description": "Syrve este un sistem integrat de management și planificare a resurselor întreprinderii (ERP), conceput special pentru automatizarea proceselor operaționale și a evidenței de gestiune în restaurante, baruri, cafenele, săli de evenimente și unități specializate în livrarea preparatelor culinare.",
+   "disclaimer": "Prețurile abonamentelor prezentate mai sus sunt exprimate în euro și nu includ TVA.",
+   "packages": [
+    {
+     "title": "Basic",
+     "description": "Soluție de automatizare pentru afacerile mici din domeniul HoReCa.",
+     "price": "39 EURO/lună",
+     "content": "<ul>\n<li>Asistență tehnică de nivel BASIC </li>\n<li>Preț pe punct de vânzare (POS)*</li>\n</ul>"
+    },
+    {
+     "title": "Professional",
+     "description": "Funcționalități avansate pentru gestionarea eficientă a afacerilor din domeniul HoReCa.",
+     "price": "59 EURO/lună",
+     "content": "<ul>\n<li>Asistență tehnică de nivel BASIC </li>\n<li>Preț pe punct de vânzare (POS)*</li>\n</ul>"
+    },
+    {
+     "title": "Enterprise",
+     "description": "Soluție complexă pentru întreprinderile mari și rețelele de locații din domeniul HoReCa.",
+     "price": "89 EURO/lună",
+     "content": "<ul>\n<li>Asistență tehnică de nivel BASIC</li>\n<li>Preț pe punct de vânzare (POS)*</li>\n</ul>"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Etapele de implementare a soluției de automatizare",
+   "cards": [
+    {
+     "image": {
+      "path": "public/widgets/files/b5f5a617-f874-4aee-96f2-e563b2a571aa.png"
+     },
+     "title": "Planificăm",
+     "description": "Planificăm proiectul în funcție de specificul afacerii dumneavoastră, identificăm necesitățile de automatizare, stabilim detaliile implementării și semnăm contractul."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/c9e89176-062d-4cfa-a2e2-c2255081b4c3.svg"
+     },
+     "title": "Implementăm",
+     "description": "Instalăm și configurăm echipamentele profesionale, implementăm software-ul Syrve și instruim personalul pentru utilizarea eficientă a sistemului."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/6574c7ce-b953-4dfa-bdfe-90cc2ce1ae96.svg"
+     },
+     "title": "Lansăm",
+     "description": "În ziua deschiderii sălii de evenimente, specialiștii noștri oferă asistență personalului, contribuind la reducerea erorilor operaționale și facilitând utilizarea corectă a sistemului."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7b36ce37-e33b-4f00-ab2e-2d5c75f474ac.svg"
+     },
+     "title": "Oferim suport continuu",
+     "description": "După deschiderea sălii de evenimente, vă oferim servicii de mentenanță, instruire suplimentară a personalului, consultanță și asistență tehnică pentru soluțiile implementate."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "title": "Proiecte realizate",
+   "slides": [
+    {
+     "title": "Fuior Gourmet",
+     "image": {
+      "path": "public/widgets/files/37669ff5-92d4-4806-be42-acf34e23c0fd.jpg"
+     }
+    },
+    {
+     "title": "Sincer",
+     "image": {
+      "path": "public/widgets/files/64744a86-aa5c-4f22-8997-0298d050c725.jpg"
+     }
+    },
+    {
+     "title": "Aproape",
+     "image": {
+      "path": "public/widgets/files/a3206ba6-e9e1-4413-bc4a-323e7f3054e2.jpg"
+     }
+    },
+    {
+     "title": "Black Rabbit Gastro-Burrow",
+     "image": {
+      "path": "public/widgets/files/453e4609-f21c-434c-9539-a8c2cbc86bad.jpg"
+     }
+    },
+    {
+     "title": "Castel Mimi",
+     "image": {
+      "path": "public/widgets/files/81fd7214-9b4c-4d3d-825b-6ac10bb8cb99.jpg"
+     }
+    },
+    {
+     "title": "Chernomorka",
+     "image": {
+      "path": "public/widgets/files/4b039216-6d8f-4656-a5a9-e77cf2dc729e.jpg"
+     }
+    },
+    {
+     "title": "Draft",
+     "image": {
+      "path": "public/widgets/files/7e09cb0b-fff3-406a-99b9-0cd6a9ff2acf.jpg"
+     }
+    },
+    {
+     "title": "Esushi",
+     "image": {
+      "path": "public/widgets/files/0b13ec28-d220-4299-b33d-65ec12168d1b.jpg"
+     }
+    },
+    {
+     "title": "Gastrobar",
+     "image": {
+      "path": "public/widgets/files/a99f6e6d-4739-4943-bad4-3f378e91422b.jpg"
+     }
+    },
+    {
+     "title": "Mangal",
+     "image": {
+      "path": "public/widgets/files/ee85b3b2-e279-45a7-8d2a-d8a8ba6c0e7c.jpg"
+     }
+    },
+    {
+     "title": "Motif",
+     "image": {
+      "path": "public/widgets/files/9ad63158-a276-42fb-af23-38336ae0af09.jpg"
+     }
+    },
+    {
+     "title": "Teatrul Gastronomic",
+     "image": {
+      "path": "public/widgets/files/b2e0197c-7341-4968-b897-c075262b4426.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "type": "seo",
+   "description": "\n<h2>Software și echipamente pentru automatizarea sălilor de evenimente în Moldova</h2>\n<p>Gestionarea unei săli de evenimente presupune coordonarea simultană a numeroase procese, de la organizarea rezervărilor și planificarea meniurilor până la aprovizionare, prepararea produselor, coordonarea personalului și monitorizarea costurilor.</p>\n<p>Automatizarea sălilor de evenimente în Chișinău permite centralizarea proceselor operaționale într-un singur sistem informațional, contribuind la optimizarea activității, reducerea costurilor și îmbunătățirea calității serviciilor oferite clienților.</p>\n<p>Tehnologiile moderne permit integrarea bucătăriei, barului, depozitului, sălii de servire, punctelor de vânzare și activităților administrative într-o platformă unitară de management.</p>\n<p>Implementarea unui software pentru automatizarea sălilor de evenimente în Moldova simplifică activitatea zilnică a personalului, administratorilor și proprietarilor afacerilor, facilitând organizarea evenimentelor și monitorizarea performanței financiare.</p>\n<h2>Syrve – sistem integrat de management pentru săli de evenimente</h2>\n<p>Software-ul Syrve pentru săli de evenimente în Chișinău reprezintă o soluție modernă de management, concepută pentru gestionarea centralizată a proceselor operaționale, comerciale și financiare din domeniul HoReCa.</p>\n<p>În funcție de abonamentul selectat, modulele implementate și integrările disponibile, sistemul poate oferi următoarele funcționalități:</p>\n<ul>\n  <li>Gestionarea rezervărilor;</li>\n  <li>Administrarea meselor și configurarea planului sălii;</li>\n  <li>Gestionarea meniurilor și a prețurilor;</li>\n  <li>Configurarea meniurilor pentru banchete și evenimente festive;</li>\n  <li>Preluarea și procesarea comenzilor;</li>\n  <li>Transmiterea comenzilor către bucătărie și bar;</li>\n  <li>Evidența stocurilor și a materiilor prime;</li>\n  <li>Gestionarea rețetelor și a fișelor tehnologice;</li>\n  <li>Calcularea costurilor de producție ale preparatelor;</li>\n  <li>Monitorizarea consumului de alimente și băuturi;</li>\n  <li>Gestionarea achizițiilor și a relațiilor cu furnizorii;</li>\n  <li>Gestionarea vânzărilor și a încasărilor;</li>\n  <li>Emiterea bonurilor fiscale prin intermediul echipamentelor compatibile;</li>\n  <li>Administrarea relațiilor cu clienții;</li>\n  <li>Gestionarea personalului și monitorizarea activității acestuia;</li>\n  <li>Generarea rapoartelor financiare și operaționale;</li>\n  <li>Monitorizarea activității de la distanță.</li>\n</ul>\n<h2>Planificarea meniurilor și gestionarea costurilor pentru evenimente</h2>\n<p>Una dintre principalele provocări în administrarea sălilor de evenimente este estimarea corectă a cantităților de produse necesare și monitorizarea costurilor aferente fiecărui eveniment.</p>\n<p>Prin implementarea unui sistem de gestiune pentru săli de evenimente în Moldova, puteți configura rețetele și fișele tehnologice, calcula costurile preparatelor și planifica necesarul de materii prime în funcție de meniurile selectate și numărul estimat de invitați.</p>\n<p>Utilizarea unui sistem integrat de management contribuie la:</p>\n<ul>\n  <li>Planificarea eficientă a meniurilor pentru evenimente;</li>\n  <li>Estimarea necesarului de alimente și băuturi;</li>\n  <li>Respectarea gramajelor prevăzute în rețete;</li>\n  <li>Monitorizarea costurilor de producție;</li>\n  <li>Optimizarea achizițiilor de materii prime;</li>\n  <li>Reducerea pierderilor și a surplusului de produse;</li>\n  <li>Standardizarea proceselor de preparare;</li>\n  <li>Îmbunătățirea controlului financiar și a rentabilității.</li>\n</ul>\n<p>Accesul la informații actualizate permite administratorilor să analizeze costurile și veniturile și să ia decizii privind organizarea eficientă a evenimentelor.</p>\n<h2>Sisteme POS pentru săli de evenimente, banchete și servicii de catering</h2>\n<p>Sistemele POS pentru săli de evenimente în Chișinău sunt concepute pentru simplificarea proceselor de servire, gestionarea comenzilor și coordonarea activității personalului.</p>\n<p>Prin utilizarea echipamentelor POS profesionale și a software-ului specializat, personalul poate prelua comenzile suplimentare, transmite informațiile către bucătărie și bar, monitoriza consumul de produse și procesa încasările.</p>\n<p>Soluțiile de automatizare pot fi adaptate diferitelor tipuri de locații și servicii:</p>\n<ul>\n  <li>Săli de nunți și banchete;</li>\n  <li>Săli de evenimente private;</li>\n  <li>Restaurante specializate în organizarea evenimentelor;</li>\n  <li>Centre de conferințe;</li>\n  <li>Complexuri hoteliere;</li>\n  <li>Centre de agrement și divertisment;</li>\n  <li>Locații pentru evenimente corporative;</li>\n  <li>Companii specializate în servicii de catering;</li>\n  <li>Complexuri cu mai multe săli de evenimente.</li>\n</ul>\n<h2>Echipamente profesionale pentru automatizarea sălilor de evenimente</h2>\n<p>Compania RTI oferă o gamă variată de echipamente profesionale necesare implementării unui sistem complet de automatizare a sălilor de evenimente.</p>\n<p>În funcție de specificul locației și necesitățile afacerii, soluția poate include:</p>\n<ul>\n  <li>Terminale POS cu ecrane tactile;</li>\n  <li>Imprimante fiscale;</li>\n  <li>Imprimante termice pentru comenzi;</li>\n  <li>Sertare de bani;</li>\n  <li>Scanere de coduri de bare;</li>\n  <li>Terminale mobile pentru preluarea comenzilor;</li>\n  <li>Ecrane pentru gestionarea comenzilor în bucătărie (KDS);</li>\n  <li>Cântare electronice de bucătărie;</li>\n  <li>Sisteme de supraveghere video;</li>\n  <li>Sisteme de control și gestionare a accesului;</li>\n  <li>Sisteme audio profesionale;</li>\n  <li>Panouri digitale pentru afișarea informațiilor și a mesajelor dedicate evenimentelor.</li>\n</ul>\n<p>Echipamentele profesionale destinate domeniului HoReCa sunt concepute pentru utilizare intensivă și, în funcție de model, pot oferi rezistență sporită la umiditate, vărsarea accidentală a lichidelor, praf, șocuri mecanice și temperaturi ridicate.</p>\n<h2>Avantajele automatizării sălilor de evenimente</h2>\n<p>Implementarea unei soluții profesionale de automatizare a sălilor de evenimente în Moldova oferă numeroase avantaje:</p>\n<ul>\n  <li>Centralizarea proceselor de management;</li>\n  <li>Simplificarea organizării și coordonării evenimentelor;</li>\n  <li>Gestionarea eficientă a rezervărilor și comenzilor;</li>\n  <li>Îmbunătățirea comunicării dintre bucătărie, bar și personalul de servire;</li>\n  <li>Optimizarea consumului de materii prime;</li>\n  <li>Reducerea pierderilor de alimente și băuturi;</li>\n  <li>Gestionarea eficientă a stocurilor și achizițiilor;</li>\n  <li>Monitorizarea costurilor de producție;</li>\n  <li>Reducerea erorilor operaționale;</li>\n  <li>Îmbunătățirea controlului financiar;</li>\n  <li>Creșterea productivității personalului;</li>\n  <li>Îmbunătățirea calității serviciilor oferite invitaților;</li>\n  <li>Accesul rapid la rapoarte și indicatori de performanță;</li>\n  <li>Facilitarea administrării mai multor locații.</li>\n</ul>\n<p>Configurarea corespunzătoare a software-ului și utilizarea echipamentelor profesionale contribuie la eficientizarea activității și la crearea unor condiții favorabile pentru organizarea evenimentelor de succes.</p>\n<h2>Instalarea și mentenanța echipamentelor pentru săli de evenimente</h2>\n<p>Compania RTI oferă servicii complete de instalare, configurare și mentenanță a echipamentelor pentru săli de evenimente în Chișinău și Republica Moldova.</p>\n<p>Specialiștii noștri vă oferă:</p>\n<ul>\n  <li>Consultanță profesională în alegerea soluțiilor de automatizare;</li>\n  <li>Selectarea echipamentelor POS și a perifericelor compatibile;</li>\n  <li>Instalarea și configurarea software-ului Syrve;</li>\n  <li>Integrarea cu echipamentele fiscale compatibile;</li>\n  <li>Configurarea funcționalităților în funcție de specificul locației;</li>\n  <li>Instruirea personalului și administratorilor;</li>\n  <li>Asistență la lansarea proiectului;</li>\n  <li>Suport tehnic la distanță;</li>\n  <li>Diagnosticarea și remedierea defecțiunilor;</li>\n  <li>Servicii de garanție și postgaranție;</li>\n  <li>Mentenanță periodică a echipamentelor.</li>\n</ul>\n<p>Întreținerea periodică a echipamentelor și actualizarea soluțiilor software contribuie la menținerea performanței sistemului și la reducerea riscului de întrerupere a activității în timpul evenimentelor.</p>\n<h2>Soluții complete pentru automatizarea sălilor de evenimente în Chișinău și Republica Moldova</h2>\n<p>Dacă doriți să cumpărați software și echipamente pentru automatizarea sălilor de evenimente în Moldova, compania RTI vă pune la dispoziție soluții profesionale, adaptate specificului locației, volumului de activitate și bugetului dumneavoastră.</p>\n<p>Vă oferim echipamente de la producători de încredere, software specializat pentru domeniul HoReCa și servicii complete de implementare, instruire și suport tehnic.</p>\n<p>Indiferent dacă urmează să deschideți o sală de evenimente, să modernizați o locație existentă sau să administrați un complex cu mai multe săli, specialiștii noștri vă ajută să identificați soluția potrivită pentru eficientizarea activității, optimizarea costurilor și îmbunătățirea experienței invitaților.</p>\n\n<h2>Produse și soluții complete pentru automatizarea afacerilor</h2>\n<ul>\n  <li><a href=\"/category/echipamente-fiscale\">Echipamente fiscale</a></li>\n  <li><a href=\"/category/pospc-specializat\">Echipamente POS</a></li>\n  <li><a href=\"/category/scanere-coduri-de-bare\">Scanere de coduri de bare</a></li>\n  <li><a href=\"/category/cantare-comerciale\">Cântare comerciale</a></li>\n  <li><a href=\"/category/imprimante\">Imprimante</a></li>\n  <li><a href=\"/solutii-automatizare-horeca\">Automatizare HoReCa</a></li>\n  <li><a href=\"/automatizare-retail\">Automatizare retail</a></li>\n  <li><a href=\"/supraveghere-video\">Sisteme de supraveghere video</a></li>\n  <li><a href=\"/solutii-sisteme-parcare\">Sisteme de parcare</a></li>\n  <li><a href=\"/panouri-digitale\">Panouri digitale</a></li>\n</ul>\n<p className=\"ql-align-center\">Compania RTI - <a href=\"/\">Automatizarea proceselor de afaceri în Moldova</a></p>"
+  }
+ ]
+}

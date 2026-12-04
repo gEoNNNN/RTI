@@ -1,4 +1,5 @@
 import React, { useRef, useState } from 'react';
+import { richText } from './HomePage';
 import pageRo from '../data/contacte_page.json';
 import pageRu from '../data/ru/contacte_page.json';
 import pageEn from '../data/en/contacte_page.json';
@@ -23,9 +24,7 @@ function ContactMeta({ payload }) {
     <div className="widgetContactMeta">
       <div className="header">
         <h2 className="title">{payload.title}</h2>
-        <div className="description">
-          <span>{payload.description}</span>
-        </div>
+        <div className="description" dangerouslySetInnerHTML={{ __html: richText(payload.description) }} />
       </div>
       <div className="body">
         <div className="items">

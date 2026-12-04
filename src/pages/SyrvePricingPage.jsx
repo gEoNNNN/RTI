@@ -150,7 +150,7 @@ export default function SyrvePricingPage() {
   const header = page['Widget Page Header-3 Romana'] || {};
   const breadcrumbs = (page['Breadcrumbs-Preturi Syrve - RO'] || {}).breadcrumbs || [];
   const pricing = page['Pachete soft Syrve - Landing software Syrve - Widget Pricing Box'] || {};
-  const solutions = page['Caracteristici pachete iiko - Landing software iiko - package-solutions English'] || {};
+  const solutions = page['Caracteristici pachete - Landing software - package-solutions English'] || {};
   return (
     <div className="site__body">
       {/* 1 — page header with scroll links */}

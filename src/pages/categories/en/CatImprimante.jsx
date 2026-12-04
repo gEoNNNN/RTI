@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatImprimante() {
@@ -727,52 +728,7 @@ export default function CatImprimante() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <p>
-                    <strong>
-                      Printers in Moldova for cash receipts, labels, and marking
-                    </strong>
-                  </p>
-                  <p>
-                    A receipt printer in Chisinau is an indispensable device for supermarkets, cafes, bars, or restaurants. They are used in various industries and warehouses.
-                  </p>
-                  <p>
-                    This printer is designed to print checks on tape, labels, or forms. One of the most popular is a thermal printer for cash receipts in Moldova. So you get an economical device that does not require additional consumables, such as cartridges or ink. Printing is carried out by heating the print head, which leaves marks on the tape with a special thermal layer.
-                  </p>
-                  <p>
-                    The desktop label printer in Chisinau is designed to be installed in the working area: behind the cash register or on the table. Such printers are connected to a computer using a cable or wi-fi. They can do a lot of work and print hundreds of receipts or labels a day. They are mainly used in stores that have self-service departments for customers. The presence of such devices will help reduce the burden on cash desk workers and speed up the service process.
-                  </p>
-                  <p>
-                    An industrial printer for barcodes in Moldova allows you to print large quantities of markings for goods. As a rule, such printers are equipped with a more durable housing and high performance. Among the presented models, we will help you choose the one that will suit your needs and tasks.
-                  </p>
-                  <p>
-                    A mobile receipt printer in Chisinau is much more modern and convenient to use. Such models are convenient and easy to carry with you at all times. They are very ergonomic, small in size, and comfortable to hold in your hand. You can also fasten it to your belt or even hide it in your pocket. These printers are connected to a computer via Bluetooth and work on battery power.
-                  </p>
-                  <p>
-                    For large businesses, banks, clinics, and other organizations, a printer for badges and passes will become indispensable. In Moldova, many organizations that care about their status and security are equipped with pass systems. Also, such a printer will also help organizations hold various events with a large number of participants. A card printer in Chisinau will allow you to easily and quickly print cards for regular customers.
-                  </p>
-                  <p>
-                    We invite you to choose and buy a production marking printer in Moldova or another type of printer that will help you realize your ideas and improve your business. You can also choose from our catalog laser scanners and data collection terminals.
-                  </p>
-                  <p>
-                    Company RTI - Automation of business processes in Moldova.
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="imprimante" />
         </div>
       </app-product-category>
       </app-product-category>

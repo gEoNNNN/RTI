@@ -1,0 +1,207 @@
+{
+ "blocks": [
+  {
+   "type": "hero",
+   "title": "Bar",
+   "bgImage": {
+    "path": "public/widgets/files/1ce7df74-82cb-4888-9303-3d1f6a409cce.jpg"
+   },
+   "overlay": "linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 108.24%)",
+   "links": null
+  },
+  {
+   "type": "breadcrumbs",
+   "items": [
+    {
+     "title": "Pagina principală",
+     "link": "/"
+    },
+    {
+     "title": "Soluții"
+    },
+    {
+     "title": "Automatizare HoReCa",
+     "link": "/solutii-automatizare-horeca"
+    },
+    {
+     "title": "Bar"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "title": "<h1>Soluții integrate All-in-One pentru baruri</h1>",
+   "description": "<p>Viteza și eficiența sunt esențiale pentru un sistem POS destinat barurilor și puburilor, în special în perioadele cu un flux ridicat de clienți.</p><p>Software-ul Syrve permite personalului să dedice mai mult timp interacțiunii cu clienții, simplifică procesele administrative (back-office), îmbunătățește calitatea serviciilor și contribuie la reducerea blocajelor operaționale care afectează rentabilitatea afacerii.</p>",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4-kCCG6cuVM",
+    "image": {
+     "path": "public/widgets/files/da35be07-11fa-476f-a474-9374e933d4c9.png"
+    }
+   }
+  },
+  {
+   "type": "offers",
+   "button": {
+    "text": "Trimiteți o cerere",
+    "link": "/contacte"
+   },
+   "information": [
+    {
+     "number": "−50%",
+     "title": "Ofertă specială: reducere de 50% la trecerea de la un alt software",
+     "description": "Treceți la Syrve și beneficiați de o reducere de 50%. Software și echipamente profesionale pentru sectorul HoReCa, care vă permit să monitorizați în timp real consumul de produse, costurile de producție, veniturile și activitatea personalului."
+    },
+    {
+     "title": "Mai puține pierderi, mai mult profit",
+     "description": "Automatizarea cu Syrve contribuie la reducerea pierderilor, optimizarea consumului de materii prime și îmbunătățirea rentabilității barului. Aveți acces la informații actualizate despre situația afacerii în fiecare zi, nu doar la sfârșitul lunii."
+    },
+    {
+     "title": "Tot ce aveți nevoie pentru gestionarea eficientă a barului",
+     "description": "Prognoze bazate pe inteligență artificială, rapoarte detaliate, gestionarea comenzilor către furnizori, administrarea livrărilor și asistență tehnică 24/7, în funcție de abonamentul și serviciile contractate.<br>Abonamente începând de la 39 €/lună."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "Software-ul Syrve",
+   "description": "Syrve este un sistem integrat de management și planificare a resurselor întreprinderii (ERP), conceput special pentru automatizarea proceselor operaționale și a evidenței de gestiune în restaurante, baruri, cafenele și unități specializate în livrarea preparatelor culinare.",
+   "disclaimer": "Prețurile abonamentelor prezentate mai sus sunt exprimate în euro și nu includ TVA.",
+   "packages": [
+    {
+     "title": "Basic",
+     "description": "Soluție de automatizare pentru afacerile mici din domeniul HoReCa.",
+     "price": "39 €/lună",
+     "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+    },
+    {
+     "title": "Professional",
+     "description": "Funcționalități avansate pentru gestionarea eficientă a afacerilor din domeniul HoReCa.",
+     "price": "59 €/lună",
+     "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+    },
+    {
+     "title": "Enterprise",
+     "description": "Soluție complexă pentru rețelele și lanțurile mari de restaurante și baruri.",
+     "price": "89 €/lună",
+     "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Etapele de implementare a soluției de automatizare",
+   "cards": [
+    {
+     "image": {
+      "path": "public/widgets/files/b5f5a617-f874-4aee-96f2-e563b2a571aa.png"
+     },
+     "title": "Planificăm",
+     "description": "Planificăm proiectul în funcție de specificul afacerii dumneavoastră, identificăm necesitățile de automatizare, stabilim detaliile implementării și semnăm contractul."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/c9e89176-062d-4cfa-a2e2-c2255081b4c3.svg"
+     },
+     "title": "Implementăm",
+     "description": "Instalăm și configurăm echipamentele profesionale, implementăm software-ul Syrve și instruim personalul pentru utilizarea eficientă a sistemului."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/6574c7ce-b953-4dfa-bdfe-90cc2ce1ae96.svg"
+     },
+     "title": "Lansăm",
+     "description": "În ziua deschiderii barului, specialiștii noștri oferă asistență personalului, contribuind la reducerea erorilor operaționale și facilitând utilizarea corectă a sistemului."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7b36ce37-e33b-4f00-ab2e-2d5c75f474ac.svg"
+     },
+     "title": "Oferim suport continuu",
+     "description": "După deschiderea barului, vă oferim servicii de mentenanță, instruire suplimentară a personalului, consultanță și asistență tehnică pentru soluțiile implementate."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "title": "Proiecte realizate",
+   "slides": [
+    {
+     "title": "Fuior Gourmet",
+     "image": {
+      "path": "public/widgets/files/37669ff5-92d4-4806-be42-acf34e23c0fd.jpg"
+     }
+    },
+    {
+     "title": "Sincer",
+     "image": {
+      "path": "public/widgets/files/64744a86-aa5c-4f22-8997-0298d050c725.jpg"
+     }
+    },
+    {
+     "title": "Aproape",
+     "image": {
+      "path": "public/widgets/files/a3206ba6-e9e1-4413-bc4a-323e7f3054e2.jpg"
+     }
+    },
+    {
+     "title": "Black Rabbit Gastro-Burrow",
+     "image": {
+      "path": "public/widgets/files/453e4609-f21c-434c-9539-a8c2cbc86bad.jpg"
+     }
+    },
+    {
+     "title": "Castel Mimi",
+     "image": {
+      "path": "public/widgets/files/81fd7214-9b4c-4d3d-825b-6ac10bb8cb99.jpg"
+     }
+    },
+    {
+     "title": "Chernomorka",
+     "image": {
+      "path": "public/widgets/files/4b039216-6d8f-4656-a5a9-e77cf2dc729e.jpg"
+     }
+    },
+    {
+     "title": "Draft",
+     "image": {
+      "path": "public/widgets/files/7e09cb0b-fff3-406a-99b9-0cd6a9ff2acf.jpg"
+     }
+    },
+    {
+     "title": "Esushi",
+     "image": {
+      "path": "public/widgets/files/0b13ec28-d220-4299-b33d-65ec12168d1b.jpg"
+     }
+    },
+    {
+     "title": "Gastrobar",
+     "image": {
+      "path": "public/widgets/files/a99f6e6d-4739-4943-bad4-3f378e91422b.jpg"
+     }
+    },
+    {
+     "title": "Mangal",
+     "image": {
+      "path": "public/widgets/files/ee85b3b2-e279-45a7-8d2a-d8a8ba6c0e7c.jpg"
+     }
+    },
+    {
+     "title": "Motif",
+     "image": {
+      "path": "public/widgets/files/9ad63158-a276-42fb-af23-38336ae0af09.jpg"
+     }
+    },
+    {
+     "title": "Teatrul Gastronomic",
+     "image": {
+      "path": "public/widgets/files/b2e0197c-7341-4968-b897-c075262b4426.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "type": "seo",
+   "description": "<h2>Software și echipamente pentru automatizarea barurilor în Moldova</h2><p>Gestionarea unui bar presupune coordonarea simultană a numeroase procese operaționale, de la preluarea comenzilor și prepararea băuturilor până la evidența stocurilor, aprovizionare, administrarea personalului și monitorizarea încasărilor.</p><p>Automatizarea barurilor în Chișinău permite centralizarea acestor procese într-un singur sistem informațional, contribuind la creșterea productivității personalului, optimizarea costurilor și îmbunătățirea experienței clienților.</p><p>Tehnologiile moderne permit integrarea punctelor de vânzare, zonelor de preparare a băuturilor, depozitului, sălii de servire și activităților administrative într-o platformă unitară de management.</p><p>Implementarea unui software pentru automatizarea barurilor în Moldova simplifică activitatea zilnică atât pentru barmani și ospătari, cât și pentru administratori și proprietarii afacerilor.</p><h2>Syrve – sistem integrat de management pentru baruri și puburi</h2><p>Software-ul Syrve pentru baruri în Chișinău reprezintă o soluție modernă de management, concepută pentru gestionarea centralizată a proceselor operaționale, comerciale și financiare din domeniul HoReCa.</p><p>În funcție de abonamentul selectat și modulele implementate, sistemul poate oferi următoarele funcționalități:</p><ul><li>Preluarea și procesarea rapidă a comenzilor;</li><li>Gestionarea vânzărilor și a încasărilor;</li><li>Administrarea meniurilor de băuturi și a prețurilor;</li><li>Gestionarea meselor și a comenzilor deschise;</li><li>Divizarea și achitarea notelor de plată;</li><li>Transmiterea comenzilor către bar sau bucătărie;</li><li>Evidența stocurilor de băuturi și ingrediente;</li><li>Gestionarea rețetelor și a fișelor tehnologice pentru cocktailuri;</li><li>Calcularea costurilor de producție ale băuturilor și preparatelor;</li><li>Monitorizarea consumului de materii prime;</li><li>Gestionarea achizițiilor și a relațiilor cu furnizorii;</li><li>Administrarea ofertelor speciale, reducerilor și promoțiilor de tip Happy Hour;</li><li>Emiterea bonurilor fiscale prin intermediul echipamentelor compatibile;</li><li>Administrarea programelor de fidelizare a clienților;</li><li>Gestionarea personalului și monitorizarea activității acestuia;</li><li>Generarea rapoartelor financiare și operaționale;</li><li>Monitorizarea activității barului de la distanță.</li></ul><h2>Gestionarea eficientă a stocurilor și reducerea pierderilor</h2><p>Evidența corectă a stocurilor și monitorizarea consumului de băuturi reprezintă aspecte esențiale pentru rentabilitatea unui bar.</p><p>Prin implementarea unui sistem de gestiune pentru baruri în Moldova, puteți monitoriza stocurile de băuturi alcoolice și nealcoolice, siropuri, sucuri, fructe și alte ingrediente utilizate în prepararea băuturilor și cocktailurilor.</p><p>Configurarea rețetelor și a fișelor tehnologice permite calcularea consumului teoretic de ingrediente în funcție de produsele comercializate și compararea acestuia cu stocurile reale.</p><p>Aceste funcționalități contribuie la:</p><ul><li>Respectarea gramajelor și volumelor prevăzute în rețete;</li><li>Standardizarea preparării cocktailurilor;</li><li>Identificarea diferențelor dintre consumul teoretic și cel real;</li><li>Reducerea pierderilor și a consumului nejustificat de produse;</li><li>Monitorizarea costurilor de producție;</li><li>Identificarea produselor cu rentabilitate ridicată;</li><li>Planificarea eficientă a achizițiilor;</li><li>Optimizarea nivelului stocurilor;</li><li>Îmbunătățirea rentabilității afacerii.</li></ul><h2>Sisteme POS pentru baruri, puburi și cluburi de noapte</h2><p>Sistemele POS pentru baruri în Chișinău sunt concepute pentru simplificarea procesului de vânzare și eficientizarea activității personalului, inclusiv în perioadele aglomerate.</p><p>Prin utilizarea echipamentelor POS profesionale și a software-ului specializat, personalul poate prelua rapid comenzile, gestiona notele de plată și procesa încasările, reducând timpul de așteptare al clienților.</p><p>Soluțiile de automatizare pot fi adaptate diferitelor tipuri de afaceri:</p><ul><li>Baruri și puburi;</li><li>Cocktail baruri;</li><li>Wine baruri;</li><li>Berării;</li><li>Baruri sportive;</li><li>Cluburi de noapte;</li><li>Lounge baruri;</li><li>Terase și baruri sezoniere;</li><li>Baruri din cadrul restaurantelor și hotelurilor;</li><li>Rețele de baruri și localuri de divertisment.</li></ul><h2>Echipamente profesionale pentru automatizarea barurilor</h2><p>Compania RTI oferă o gamă variată de echipamente profesionale necesare implementării unui sistem complet de automatizare a barurilor.</p><p>În funcție de specificul și necesitățile afacerii, soluția poate include:</p><ul><li>Terminale POS cu ecrane tactile;</li><li>Imprimante fiscale;</li><li>Imprimante termice pentru comenzi;</li><li>Sertare de bani;</li><li>Scanere de coduri de bare;</li><li>Afișaje pentru clienți;</li><li>Terminale mobile pentru preluarea comenzilor;</li><li>Ecrane pentru gestionarea comenzilor;</li><li>Cântare electronice;</li><li>Sisteme de supraveghere video;</li><li>Sisteme audio profesionale;</li><li>Panouri digitale pentru afișarea meniurilor și ofertelor promoționale.</li></ul><p>Echipamentele profesionale destinate domeniului HoReCa sunt concepute pentru utilizare intensivă și, în funcție de model, pot oferi rezistență sporită la umiditate, vărsarea accidentală a lichidelor, praf și șocuri mecanice.</p><h2>Avantajele automatizării barurilor</h2><p>Implementarea unei soluții profesionale de automatizare a barurilor în Moldova oferă numeroase avantaje:</p><ul><li>Reducerea timpului de preluare și procesare a comenzilor;</li><li>Creșterea vitezei de servire a clienților;</li><li>Reducerea erorilor operaționale;</li><li>Gestionarea eficientă a comenzilor și notelor de plată;</li><li>Monitorizarea vânzărilor și încasărilor în timp real;</li><li>Reducerea pierderilor de băuturi și ingrediente;</li><li>Optimizarea costurilor operaționale;</li><li>Gestionarea eficientă a stocurilor și achizițiilor;</li><li>Monitorizarea reducerilor și anulărilor de comenzi;</li><li>Îmbunătățirea controlului financiar;</li><li>Creșterea productivității personalului;</li><li>Fidelizarea clienților;</li><li>Accesul rapid la rapoarte și indicatori de performanță;</li><li>Facilitarea administrării mai multor locații dintr-un singur sistem.</li></ul><p>Configurarea corespunzătoare a software-ului și utilizarea echipamentelor profesionale contribuie la reducerea erorilor, eficientizarea activității zilnice și creșterea rentabilității barului.</p><h2>Instalarea și mentenanța echipamentelor pentru baruri</h2><p>Compania RTI oferă servicii complete de instalare, configurare și mentenanță a echipamentelor pentru baruri în Chișinău și Republica Moldova.</p><p>Specialiștii noștri vă oferă:</p><ul><li>Consultanță profesională în alegerea soluțiilor de automatizare;</li><li>Selectarea echipamentelor POS și a perifericelor compatibile;</li><li>Instalarea și configurarea software-ului Syrve;</li><li>Integrarea cu echipamentele fiscale compatibile;</li><li>Configurarea funcționalităților în funcție de specificul afacerii;</li><li>Instruirea barmanilor, ospătarilor și administratorilor;</li><li>Asistență la lansarea proiectului;</li><li>Suport tehnic la distanță;</li><li>Diagnosticarea și remedierea defecțiunilor;</li><li>Servicii de garanție și postgaranție;</li><li>Mentenanță periodică a echipamentelor.</li></ul><p>Utilizarea echipamentelor profesionale și întreținerea periodică a sistemelor de automatizare contribuie la menținerea performanței acestora și la reducerea riscului de întrerupere a activității, inclusiv în perioadele cu un număr ridicat de clienți.</p><h2>Soluții complete pentru automatizarea barurilor în Chișinău și Republica Moldova</h2><p>Dacă doriți să cumpărați software și echipamente POS pentru baruri în Moldova, compania RTI vă pune la dispoziție soluții profesionale, adaptate specificului afacerii, volumului de activitate și bugetului dumneavoastră.</p><p>Vă oferim echipamente de la producători de încredere, software specializat pentru domeniul HoReCa și servicii complete de implementare, instruire și suport tehnic.</p><p>Indiferent dacă urmează să deschideți un bar, să modernizați un local existent sau să dezvoltați o rețea de puburi, specialiștii noștri vă ajută să identificați soluția potrivită pentru eficientizarea activității, optimizarea costurilor și îmbunătățirea experienței clienților.</p><h2>Produse și soluții complete pentru automatizarea afacerilor</h2><ul><li><a href=\"/category/echipamente-fiscale\">Echipamente fiscale</a></li><li><a href=\"/category/pospc-specializat\">Echipamente POS</a></li><li><a href=\"/category/scanere-coduri-de-bare\">Scanere de coduri de bare</a></li><li><a href=\"/category/cantare-comerciale\">Cântare comerciale</a></li><li><a href=\"/category/imprimante\">Imprimante</a></li><li><a href=\"/solutii-automatizare-horeca\">Automatizare HoReCa</a></li><li><a href=\"/automatizare-retail\">Automatizare retail</a></li><li><a href=\"/supraveghere-video\">Sisteme de supraveghere video</a></li><li><a href=\"/solutii-sisteme-parcare\">Sisteme de parcare</a></li><li><a href=\"/panouri-digitale\">Panouri digitale</a></li></ul><p><a href=\"/\">Compania RTI – Automatizarea proceselor de afaceri în Moldova</a></p>"
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemAntifurt() {
@@ -727,113 +728,7 @@ export default function CatSistemAntifurt() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <h2 className="ql-align-center">
-                    Противокражное оборудование и антикражные системы в Молдове
-                  </h2>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    К сожалению, каждый день владельцы бизнеса и простые люди сталкивается с такими неприятными происшествиями как кражи. По статистике, на долю похищенных товаров выпадает от 1 до 3% от прибыли магазина.
-                  </p>
-                  <p>
-                    Антикражные системы в Кишиневе представляют собой целый комплекс различного оборудования: бирки, различные датчики, детекторы и многое другое. Противокражное оборудование в Молдове является одним из самых первых приобретений у владельцев бизнеса. Применение устройств, которые защищают от краж, также дают преимущества для персонала и покупателей. Например, установив противокражные бирки в Кишиневе на каждый товар вы можете смело открыть к ним полный доступ для покупателей, что позволит им лучше познакомится с представленным ассортиментом и облегчить выбор необходимой вещи.
-                  </p>
-                  <p>
-                    Необходимостью являются также антикражные деактиваторы в Молдове, которые позволяют быстро и бережно удалить датчик с любого товара. В случае неприятного выявления инцидента кражи, работу охранника могут облегчить детекторы против краж. Подобными датчиками пользуются не только в магазинах, они популярны у охранников баров, ночных клубов и игровых центров.
-                  </p>
-                  <p>
-                    Самой востребованной системой, которую можно встретить в каждом магазине являются противокражные рамки в Кишиневе. Они устанавливаются на выходе из магазина или прямо возле касс. У таких систем очень высокий показатель защиты, они обнаруживают более 95% бирок, которые могут быть пронесены сквозь них. 
-                  </p>
-                  <p>
-                    Купить противокражные системы в Молдове, такие как ворота, датчики, съемники и многое другое. Мы поможем вам с выбором, учтем все особенности вашего бизнеса и ответим на все вопросы. Мы поможем подобрать необходимые вам устройства различных размеров и конфигураций, а также обеспечим их установку. Вы также можете выбрать в нашем каталоге декоративные громкоговорители и противопожарные системы.
-                  </p>
-                  <p>
-                    Мы предлагаем вам
-                    <span>
-                       товары и комплексные решения для автоматизации бизнеса
-                    </span>
-                    :
-                  </p>
-                  <ul>
-                    <li>
-                      <a href="https://rti.md/ru/category/echipamente-fiscale" target="_blank">
-                        Фискальное оборудование
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/pospc-specializat" target="_blank">
-                        POS оборудование
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/scanere-coduri-de-bare" target="_blank">
-                        Сканеры штрих-кодов
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/cantare-comerciale" target="_blank">
-                        Торговые весы
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/imprimante" target="_blank">
-                        Принтеры
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/solutii-automatizare-horeca" target="_blank">
-                        Автоматизация HoReCa
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/automatizare-retail" target="_blank">
-                        Автоматизация розничной торговли
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/supraveghere-video" target="_blank">
-                        Системы видеонаблюдения
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/sisteme-de-parcare" target="_blank">
-                        Парковочные системы
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/panouri-digitale" target="_blank">
-                        Цифровые вывески
-                      </a>
-                    </li>
-                  </ul>
-                  <p>
-                    <br />
-                  </p>
-                  <p className="ql-align-center">
-                    Компания RTI - 
-                    <a href="https://rti.md/ru" target="_blank">
-                      Автоматизация бизнес процессов в Молдове
-                    </a>
-                    .
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Расширить 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sistem-antifurt" />
         </div>
       </app-product-category>
       </app-product-category>

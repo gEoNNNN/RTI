@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatTerminaleColectareDate() {
@@ -711,94 +712,7 @@ export default function CatTerminaleColectareDate() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <p>
-                    <strong>
-                      Data collection terminals in Moldova
-                    </strong>
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Data collection terminals are portable devices used to enter, read, and record data. Most data collection terminals can be transported by users, connected to larger devices, such as workstation consoles, or mounted on walls and inside vehicles. The 
-                    <strong>
-                      data collection terminal in Chisinau 
-                    </strong>
-                    is a mini-computer with a scanner, keyboard, and display.
-                  </p>
-                  <p>
-                    Such terminals are recommended to facilitate and improve the following types of works:
-                  </p>
-                  <ul>
-                    <li>
-                      Product acceptance. 
-                      <strong>
-                        A laser data collection terminal 
-                      </strong>
-                      will help you quickly determine if you have received the exact product you need and show you the quantity. If the terminal detects a mismatch, it will display a corresponding notification. We recommend buying a laser data collection terminal in Moldova for warehouses or spaces where the goods are located up or deep in the shelves. Due to its functions, the terminals can read codes from quite long distances, as well as wide codes.
-                    </li>
-                    <li>
-                      Inventory. A 
-                      <strong>
-                        mobile data collection terminal in Chisinau
-                      </strong>
-                       will significantly accelerate this process, compared to if the employees do it without the help of modern equipment. The manager will instantly see the inventory results, and the computer will accurately calculate all the important parameters. 
-                      <strong>
-                        Purchasing data collection terminals for the store 
-                      </strong>
-                      means providing accurate data on the availability of goods in a warehouse or on store shelves.
-                    </li>
-                    <li>
-                      Shipping or movement of goods. If you are the owner of a warehouse or a production. For this process to take place quickly and with high precision. These devices are also convenient for the companies that have several warehouses or a network of units, for a good record of all products and to avoid product losses.
-                    </li>
-                  </ul>
-                  <p>
-                    <strong>
-                      Mobile data collection computer in Moldova
-                    </strong>
-                     has proven to be effective even in vehicles. These terminals are designed for use in harsh environments. They are equipped with protected housing, resistant to vibration and mechanical stress. To increase the productivity of your team, we recommend that you purchase such a device. The results will not be long-awaited.
-                  </p>
-                  <p>
-                    All terminals, including 
-                    <strong>
-                      touch data collection computers,
-                    </strong>
-                     are very ergonomic and easy to use. In terms of interface, they look like a regular mobile phone and it doesn't take a long time for an employee to get familiar with this device. You can buy
-                    <strong>
-                       data terminals in Moldova,
-                    </strong>
-                     as well as other types of terminals in our store. Our experts will help you choose equipment or device of eminent quality and performance. You can also choose from our catalog 
-                    <strong>
-                      mobile printer
-                    </strong>
-                     and 
-                    <strong>
-                      electronic scales.
-                    </strong>
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    RTI company - Business process automation in Moldova
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="terminale-colectare-date" />
         </div>
       </app-product-category>
       </app-product-category>

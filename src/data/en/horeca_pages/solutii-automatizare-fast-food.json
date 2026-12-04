@@ -1,0 +1,287 @@
+{
+ "blocks": [
+  {
+   "type": "hero",
+   "title": "Fast-food unit automation: professional software and equipment",
+   "bgImage": {
+    "path": "public/widgets/files/db09acf3-6f17-4644-92b4-4bdea2441909.jpg"
+   },
+   "overlay": "linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 108.24%)",
+   "links": null
+  },
+  {
+   "type": "breadcrumbs",
+   "items": [
+    {
+     "title": "Home",
+     "link": "/"
+    },
+    {
+     "title": "Solutions"
+    },
+    {
+     "title": "HoReCa automation",
+     "link": "/solutii-automatizare-horeca"
+    },
+    {
+     "title": "Fast food"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "title": "<h1>POS systems for fast food</h1>",
+   "description": "<p>The Syrve POS system for fast food gives you the tools you need to process orders quickly, streamline daily operations and grow your business in the quick service restaurant (QSR) segment.</p><p>Reduce customer waiting time, optimise order taking and kitchen workflow, monitor takeaway and delivery orders, improve the customer experience and create the conditions for higher sales.</p>",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=hbPs-uHEezg",
+    "image": null
+   }
+  },
+  {
+   "type": "offers",
+   "button": {
+    "text": "Send a request",
+    "link": "/contacte"
+   },
+   "information": [
+    {
+     "number": "−50%",
+     "title": "Special offer: 50% discount when switching from another software",
+     "description": "Switch to Syrve and get a 50% discount. Professional software and equipment for HoReCa that let you monitor product consumption, production costs, revenue and staff activity in real time."
+    },
+    {
+     "title": "Fewer losses, more profit",
+     "description": "Automation with Syrve helps reduce losses, optimise raw material consumption and improve business profitability. You get up-to-date information about your business every day, not only at the end of the month."
+    },
+    {
+     "title": "Everything you need to manage a fast-food unit efficiently",
+     "description": "AI-based forecasting, detailed reports, supplier order management, delivery administration and 24/7 technical support, depending on your subscription and contracted services.<br>Subscriptions from €39/month."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "Syrve software",
+   "description": "Syrve is an integrated enterprise resource planning and management system (ERP) designed specifically to automate operational processes and management accounting in restaurants, bars, cafés, fast-food units and businesses specialising in food delivery.",
+   "disclaimer": "The subscription prices above are expressed in euros and do not include VAT.",
+   "packages": [
+    {
+     "title": "Basic",
+     "description": "Automation solution for small HoReCa businesses.",
+     "price": "€39/month",
+     "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+    },
+    {
+     "title": "Professional",
+     "description": "Advanced features for efficient management of HoReCa businesses.",
+     "price": "€59/month",
+     "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+    },
+    {
+     "title": "Enterprise",
+     "description": "Comprehensive solution for large restaurant and fast-food chains.",
+     "price": "€89/month",
+     "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Implementation stages of the automation solution",
+   "cards": [
+    {
+     "image": {
+      "path": "public/widgets/files/b5f5a617-f874-4aee-96f2-e563b2a571aa.png"
+     },
+     "title": "We plan",
+     "description": "We plan the project according to your business specifics, identify automation needs, agree on implementation details and sign the contract."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/c9e89176-062d-4cfa-a2e2-c2255081b4c3.svg"
+     },
+     "title": "We implement",
+     "description": "We install and configure the professional equipment, implement Syrve software and train your staff to use the system efficiently."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/6574c7ce-b953-4dfa-bdfe-90cc2ce1ae96.svg"
+     },
+     "title": "We launch",
+     "description": "On opening day, our specialists assist your staff, helping reduce operational errors and ensuring correct use of the system."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7b36ce37-e33b-4f00-ab2e-2d5c75f474ac.svg"
+     },
+     "title": "We provide ongoing support",
+     "description": "After opening, we provide maintenance, additional staff training, consulting and technical support for the implemented solutions."
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "title": "Automation starts with Syrve management software",
+   "description": "<p>The Syrve system brings together modules and tools that connect every department of a fast-food unit into one unified management platform.</p><p>Syrve provides centralised monitoring and management of operational processes, from order taking and stock records to financial performance analysis, purchase planning and operational optimisation.</p><p>Depending on the selected subscription and the implemented modules, the system can provide the following features:</p><ul><li>Fast order taking and processing;</li><li>Sales and payment management;</li><li>Menu and price management;</li><li>Combined meal and promotional offer configuration;</li><li>Automatic order dispatch to the kitchen;</li><li>Monitoring of order preparation stages;</li><li>Takeaway and delivery order management;</li><li>Integration with compatible self-service kiosks;</li><li>Stock and raw material consumption records;</li><li>Recipe and technical sheet management;</li><li>Calculating dish production costs;</li><li>Purchasing and supplier relationship management;</li><li>Profit and loss reporting (P&amp;L – Profit and Loss);</li><li>Cash flow monitoring;</li><li>Sales and supply requirement forecasting;</li><li>Remote activity monitoring.</li></ul><p>By implementing Syrve software, you can make staff work more efficient, reduce operational errors and make management decisions based on up-to-date data.</p>",
+   "image": {
+    "path": "public/widgets/files/2c75f040-0418-4cc9-9f99-a2736d94470b.jpg"
+   }
+  },
+  {
+   "type": "products",
+   "title": "Professional equipment for fast-food unit automation",
+   "description": "Below you can find the main equipment needed to automate a fast-food unit.<br>It is designed to meet the specific operating conditions of the HoReCa sector and, depending on the model, offers increased resistance to accidental liquid spills, mechanical shocks, dust, dirt and high temperatures.<br>We provide professional equipment with double warranty that has proven its reliability and efficiency over time.",
+   "products": [
+    {
+     "image": {
+      "path": "public/widgets/files/cda51cca-123e-4f88-bbf4-69aa3c4cc9a5.png"
+     },
+     "title": "POS terminals",
+     "description": "A wide range of professional POS terminals with touch screens or LED-backlit LCD monitors, designed for fast order processing and sales management, including during peak periods.",
+     "target": {
+      "text": "Learn more",
+      "url": "/category/sistem-pos"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/2da4615e-e655-437b-9ddd-6027b2272e82.jpg"
+     },
+     "title": "Thermal printers",
+     "description": "Thermal printers with 57 or 80 mm paper width, designed for printing orders in kitchens, bars and other preparation areas.",
+     "target": {
+      "text": "Learn more",
+      "url": "/category/imprimante-termice"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/af336c99-7791-4d3f-b533-02cc660dc484.jpg"
+     },
+     "title": "Fiscal printers",
+     "description": "Professional fiscal printers for registering commercial transactions and issuing fiscal receipts in line with applicable legal requirements.",
+     "target": {
+      "text": "Learn more",
+      "url": "/category/echipamente-fiscale"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/77a7a0d4-1774-443d-9e14-d077dcd9bf4f.jpg"
+     },
+     "title": "Cash drawers",
+     "description": "Professional cash drawers with configurable compartments for banknotes and coins and electronic opening mechanisms for efficient cash handling.",
+     "target": {
+      "text": "Learn more",
+      "url": "/product/sertar-de-bani-hs-410a"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/04b8755c-dd31-40bb-b1d9-7a467ea6a1cb.jpg"
+     },
+     "title": "Electronic displays for order management",
+     "description": "<p>Digital screens for displaying order numbers and their preparation status.</p><p>They let customers track order status in real time, helping organise the service flow and reduce crowding in the order pickup area.</p>",
+     "target": {
+      "text": "Learn more",
+      "url": "/category/display-client-pos"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/919fae54-d36a-4d60-a2a4-17da9e077fa0.jpg"
+     },
+     "title": "Self-service kiosks (Self-Order)",
+     "description": "<p>Self-service kiosks let customers browse the digital menu, select and customise products, place orders and, depending on configuration, make payments without direct staff involvement.</p><p>Implementing Self-Order systems helps reduce waiting time, optimise staff workload and improve the customer experience.</p>",
+     "target": {
+      "text": "Learn more",
+      "url": "/category/sistem-pos"
+     }
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "title": "Support and assistance during project launch and management",
+   "description": "<p>RTI specialists have the experience needed to deliver automation projects in the HoReCa sector, regardless of the size and complexity of the business.</p><p>We assist throughout the implementation stages, from equipment selection and Syrve software configuration to system launch and operation.</p><p>Our team organises staff training that includes both theoretical preparation and practical exercises, as well as consulting on the use of system features.</p>",
+   "image": {
+    "path": "public/widgets/files/e2201aea-e2e0-43d6-94b4-912dc3876628.jpg"
+   }
+  },
+  {
+   "type": "banner",
+   "title": "Technical support and maintenance",
+   "description": "<p>Both software solutions and professional equipment require periodic maintenance and technical assistance.</p><p>Qualified specialists from our service centre and technical support department provide the assistance needed to keep the automation system running properly after the project launch.</p><p>Our services include technical consulting, equipment and software configuration, fault diagnosis and repair, periodic maintenance and remote support.</p>",
+   "image": {
+    "path": "public/widgets/files/f5cc9cd4-7211-4b9c-b379-3728350d2a86.jpg"
+   }
+  },
+  {
+   "type": "logos",
+   "images": [
+    {
+     "path": "public/widgets/files/7eac0cea-58c0-4fa4-bfd9-e1d2890e0a4a.png"
+    },
+    {
+     "path": "public/widgets/files/cd0ea634-d886-479a-88b4-5d325c45bb46.png"
+    },
+    {
+     "path": "public/widgets/files/5a538171-bdb6-4980-81a9-ba76ef5ec3ef.png"
+    },
+    {
+     "path": "public/widgets/files/757fa8ea-35db-41d6-9c87-b853b1ac218b.png"
+    },
+    {
+     "path": "public/widgets/files/e5123641-6def-4b7e-87ba-bb74bceb0c4a.png"
+    },
+    {
+     "path": "public/widgets/files/4e6043bd-0b26-43ea-98db-f2423a7d8d94.png"
+    },
+    {
+     "path": "public/widgets/files/c2848d74-0ae9-4cd8-a0e1-87d84c30f0c9.png"
+    },
+    {
+     "path": "public/widgets/files/3606eb19-c9ee-40c1-a910-c7f782b0361e.png"
+    },
+    {
+     "path": "public/widgets/files/cb235d48-ecc5-4639-8c77-b4e4b652f80f.png"
+    },
+    {
+     "path": "public/widgets/files/4953588b-2fd7-4ce4-bba2-42a0c75616d6.png"
+    },
+    {
+     "path": "public/widgets/files/7bbd37da-2524-4a5e-8f5a-6582d1601cad.png"
+    },
+    {
+     "path": "public/widgets/files/3e0f190b-0350-459e-835f-3afafdd9fed2.png"
+    },
+    {
+     "path": "public/widgets/files/886942fe-c210-4a76-95e9-49977d804b45.png"
+    },
+    {
+     "path": "public/widgets/files/f9ce1baf-7750-4804-8203-304f5ab68813.png"
+    },
+    {
+     "path": "public/widgets/files/52ad84e8-9a25-4644-af60-b6fdc49c1530.png"
+    },
+    {
+     "path": "public/widgets/files/351baed9-c59d-48f3-8e64-b2ace3460131.png"
+    },
+    {
+     "path": "public/widgets/files/c7a79169-c112-4dc8-a076-b581687e20dd.png"
+    },
+    {
+     "path": "public/widgets/files/9f792f5f-af4c-4084-a432-3f3a5a39d062.png"
+    },
+    {
+     "path": "public/widgets/files/b664f544-5e56-4f0b-a0be-5c6eaeaec0e5.png"
+    }
+   ]
+  },
+  {
+   "type": "ctaText",
+   "title": "Over 300 completed projects",
+   "description": "Discover the experience of RTI clients and the benefits of using our automation solutions in the HoReCa sector.<br>We invite you to watch the video about the projects we have delivered and our clients' experience."
+  }
+ ]
+}

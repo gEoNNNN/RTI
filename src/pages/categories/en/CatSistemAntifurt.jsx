@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemAntifurt() {
@@ -727,46 +728,7 @@ export default function CatSistemAntifurt() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <p>
-                    <strong>
-                      Anti-theft equipment and systems in Moldova
-                    </strong>
-                  </p>
-                  <p>
-                    Unfortunately, everyday business owners and ordinary people are faced with such unpleasant incidents as theft. According to statistics, from 1 to 3% of the store's profit falls to the share of stolen goods.
-                  </p>
-                  <p>
-                    Anti-theft systems in Chisinau are a whole range of different equipment: tags, various sensors, detectors, and much more. Anti-theft equipment in Moldova is one of the very first acquisitions from business owners. The use of anti-theft devices also provides benefits for staff and customers. For example, by installing anti-theft tags in Chisinau for each product, you can safely open full access to them for buyers, which will allow them to get better acquainted with the presented assortment and facilitate the choice of the necessary item.
-                  </p>
-                  <p>
-                    Anti-theft deactivators in Moldova are also a necessity, which allows you to quickly and carefully remove the sensor from any product. In the event of an unpleasant detection of a theft incident, the work of a security guard can be facilitated by anti-theft detectors. Such sensors are used not only in shops, they are popular with security guards in bars, nightclubs, and game centers.
-                  </p>
-                  <p>
-                    The most popular system that can be found in every store is the anti-theft frames in Chisinau. They are installed at the exit from the store or right next to the cash registers. These systems have a very high-security rating, detecting more than 95% of the tags that can be passed through them.
-                  </p>
-                  <p>
-                    Buy anti-theft systems in Moldova, such as gates, sensors, pullers, and more. We will help you with the choice, consider all the features of your business and answer all questions. We will help you choose the devices you need in various sizes and configurations, as well as provide their installation. You can also choose from our catalog of decorative loudspeakers and fire protection systems.
-                  </p>
-                  <p>
-                    Company RTI - Automation of business processes in Moldova.
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sistem-antifurt" />
         </div>
       </app-product-category>
       </app-product-category>

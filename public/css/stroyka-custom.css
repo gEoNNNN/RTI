@@ -163,7 +163,7 @@
 .links-container .links a{color:#fff;font-size:14px;font-weight:500;letter-spacing:.4px;text-transform:uppercase;opacity:.85;transition:opacity .15s;cursor:pointer}
 .links-container .links a:hover{opacity:1;text-decoration:none}
 
-/* Accordion widget (iiko - Gestiunea bucatariei) */
+/* Accordion widget (Gestiunea bucatariei) */
 .widget-accordion,.widget-accordion .body{position:relative;height:100%}
 .widget-accordion .body{z-index:1}
 .widget-accordion .body .top .header .title{font-style:normal;font-weight:300;font-size:48px;line-height:56px;color:#161616;word-wrap:break-word}
@@ -183,7 +183,7 @@
 @media (max-width:767px){.widget-accordion .body{margin-bottom:40px}}
 @media (max-width:1199px){.widget-accordion .body .bottom{position:relative}}
 
-/* Slider images widget (iiko - ecran de bucatarie) */
+/* Slider images widget (ecran de bucatarie) */
 .slider-images .content .carousel img{max-width:100%;display:block}
 .slider-images .content .carousel .owl-dots{margin-top:31px;display:flex;align-items:center;justify-content:center}
 .slider-images .content .carousel .owl-dots .owl-dot{display:inline-flex;margin-right:10px;width:6px;height:6px;border-radius:50%;background:#acacac;cursor:pointer}
@@ -319,6 +319,8 @@
 .contact-page .widgetContactMeta .header .title h1,.contact-page .widgetContactMeta .header .title h2{margin:0;font:inherit}
 .contact-page .widgetContactMeta .header .description{margin-top:30px;font-family:Roboto;font-style:normal;font-weight:400;font-size:20px;line-height:30px}
 .contact-page .widgetContactMeta .header .description span{color:#737373}
+.contact-page .widgetContactMeta .header .description p{color:#737373;margin:0}
+.contact-page .widgetContactMeta .header .description p+p{margin-top:20px}
 .contact-page .widgetContactMeta .header .description span:hover{text-decoration:none}
 .contact-page .widgetContactMeta .header .description span a{color:#161616;text-decoration:none}
 .contact-page .widgetContactMeta .header .description span a:hover{font-weight:700}
@@ -451,3 +453,4 @@
 .priceBox .no-price .text span{text-decoration:none;color:#161616;cursor:pointer}
 .priceBox .no-price .text span:hover{text-decoration:underline}
 .priceBox.small .no-price h4{font-size:20px;line-height:20px}
+.seo-text .seo-content h2{font-size:14px;font-weight:700;color:inherit;margin:0;line-height:inherit}

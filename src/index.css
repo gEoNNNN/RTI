@@ -1,4 +1,6 @@
 /* Global reset to allow original site styles to take full effect */
+/* Motion token — every animation on the site uses this curve (strong ease-out). */
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
 /* NOTE: no padding reset here — styles.css sets body{padding-top:60px} on
    ≤991px to clear the fixed .mobile-header, and its own *{padding:0} reset.
    A later padding:0 here would override it (equal specificity, later wins). */
@@ -188,12 +190,46 @@ a:hover {
   object-fit: contain;
 }
 
-/* Dual widget — footer item fade on rotate */
-@keyframes footerSlideIn {
-  from { opacity: 0; transform: translateX(18px); }
+/* Shared content reveal for every auto-rotating block on the homepage
+   (testimonials, awards strip, logo+text row). Horizontal enter, left to right,
+   24px travel per better-motion ("travel only far enough to show direction"). */
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(-24px); }
   to { opacity: 1; transform: translateX(0); }
 }
-.footerSlide { animation: footerSlideIn 0.5s ease; }
+.footerSlide { animation: slideInRight 0.28s var(--ease-out); }
+.widgetEntrust .slideContent { animation: slideInRight 0.35s var(--ease-out); }
+.carouselMediaReveal { animation: slideInRight 0.35s var(--ease-out); }
+
+/* The dot pattern sat under the slider's white card and pointed at a missing
+   /assets/images/entrust-mask.svg (Vite answered with index.html), so it never
+   rendered; use the local file and lift it out of the card's shadow */
+.widgetEntrust {
+  background-image: url("/images/entrust-mask.e9efb.svg");
+  background-position: 100% 100%;
+}
+
+/* News dot pattern was painting over the card image — keep it behind */
+.widgetNews .news-block { isolation: isolate; }
+.widgetNews .news-block .bullet-mask { z-index: -1; }
+
+/* Footer logo item: the data carries hard <br>s tuned for another column width,
+   so a bare "de" ended up alone on a line. Breaks are stripped in the JSX.
+   The row must span the widget — it used to be sized by its own text. */
+.dualWidgetWrap .infoWidgetWrap .footer { width: 100%; }
+.dualWidgetWrap .footerSlide h4 { text-wrap: balance; }
+@media (max-width: 575px) {
+  /* keep the text column readable on phones — the fixed 140px logo box ate it */
+  .dualWidgetWrap .footerSlide img { width: 100px !important; height: 44px !important; margin-right: 14px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footerSlide,
+  .widgetEntrust .slideContent,
+  .carouselMediaReveal { animation-duration: 0.01ms; }
+  .partnersTrack,
+  .mediaTrack { transition-duration: 0.01ms !important; }
+}
 
 /* Solution pages — solutions grid must not inherit homepage hero-slide flex rules */
 .solutionsBranch .slides {
@@ -241,7 +277,240 @@ html { overflow-x: hidden; }
 .widget-accordion .accordions .items{display:block}
 .widget-accordion .accordions .items .item{display:flex}
 
+/* Footer menu columns had no gap between them: a heading is a few px wider than
+   its column (leaf 6 + 10px margin + text), so "Companie" ran into the next
+   column's leaf at ≤1100px */
+.footer .menu-container { column-gap: 40px; }
+.footer .links-component .header .title { white-space: nowrap; }
+
+/* News cards — the whole card is the link, so it needs the hand cursor everywhere.
+   Hover used to swap font-weight (400→500/600), which re-wrapped the clamped
+   title and made the text jump between lines. Keep the weight, lift the card. */
+.big-post, .small-post { cursor: pointer; }
+/* decorative SVG covers the left half of the news block and swallowed the
+   clicks, so only the title text seemed clickable */
+.widgetNews .news-block .bullet-mask { pointer-events: none; }
+.big-post, .small-post {
+  transition: transform 0.28s var(--ease-out),
+              box-shadow 0.28s var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .big-post:hover, .small-post:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.12);
+  }
+}
+.big-post:hover .background .title h4 { font-weight: 400; }
+.small-post:hover .body .content .title h4 { font-weight: 500; }
+.arrow-btn { transition: background-color 0.3s ease; }
+.big-post .arrow-btn svg path, .small-post .arrow-btn svg path { transition: stroke 0.3s ease; }
+
+/* Article page — title, hero image and body share one column, as on the old
+   site; the page header used to sit at container width while the body was
+   capped at 860px, so the two left edges did not line up */
+.article-page .page-header { background: #fff; }
+.article-page .page-header__breadcrumb { padding-top: 24px; }
+.article-page .page-header__title { padding-top: 0; }
+.article-page .page-header__title h1 {
+  margin: 10px 0 30px;
+  font-size: 40px;
+  line-height: 115%;
+  font-weight: 700;
+  color: #161616;
+}
+.article-page .typography h2 {
+  font-size: 28px;
+  line-height: 130%;
+  font-weight: 700;
+  color: #161616;
+  margin: 40px 0 16px;
+}
+.article-page .typography h3 {
+  font-size: 20px;
+  line-height: 135%;
+  font-weight: 700;
+  color: #161616;
+  margin: 30px 0 12px;
+}
+.article-page .typography p {
+  font-size: 16px;
+  line-height: 26px;
+  color: #464646;
+  margin: 0 0 18px;
+}
+.article-page .typography ul,
+.article-page .typography ol { margin: 0 0 18px; padding-left: 22px; }
+.article-page .typography li { font-size: 16px; line-height: 26px; color: #464646; margin-bottom: 8px; }
+.article-page .typography a { color: #d8242c; text-decoration: underline; }
+.article-page .typography figure { margin: 0 0 24px; }
+.article-page .typography figure img { display: block; width: 100%; height: auto; }
+.article-page .typography figcaption { margin-top: 8px; font-size: 13px; line-height: 20px; color: #8a8a8a; text-align: center; }
+@media (max-width: 767px) {
+  /* the global ".header h1{font-size:40px!important}" (≤425px) otherwise wins —
+     PageHeader's wrapper is a .header */
+  .article-page .header h1 { font-size: 28px !important; line-height: 120% !important; margin: 8px 0 22px; }
+  .article-page .typography h2 { font-size: 22px; margin: 32px 0 12px; }
+  .article-page .typography h3 { font-size: 18px; margin: 26px 0 10px; }
+  .article-page .typography p,
+  .article-page .typography li { line-height: 24px; }
+}
+
+/* About page — the company description now carries h2 sections and lists
+   (it used to be one flat block of paragraphs) */
+.about-page .sectionDescription h2 {
+  font-size: 26px;
+  line-height: 130%;
+  font-weight: 700;
+  color: #161616;
+  margin: 40px 0 16px;
+}
+.about-page .sectionDescription > h2:first-child { margin-top: 0; }
+.about-page .sectionDescription p { margin: 0 0 18px; }
+.about-page .sectionDescription ul { margin: 0 0 20px; padding-left: 22px; }
+.about-page .sectionDescription li { margin-bottom: 8px; }
+.about-page .sectionDescription a { color: #d8242c; text-decoration: underline; }
+
 /* Nested .left/.right inside dual-widget children must not inherit column widths */
 .dualWidgetWrap .widget-accordion .accordions .item .left{width:60px!important;padding-left:0!important}
 .dualWidgetWrap .widget-accordion .accordions .item .right{width:auto!important;flex:1;padding-left:0!important;padding-bottom:0!important;padding-top:0!important}
 .dualWidgetWrap .widget-accordion .accordions .item{padding:15px 0!important}
+
+/* HoReCa solution pages — the hero copy is longer than the other pages',
+   so on phones it overflows the fixed 471.6px hero height */
+@media (max-width: 575px) {
+  .horeca-solution-page .widgetBusinessBranch .background { height: auto; }
+  .horeca-solution-page .widgetBusinessBranch .background .meta {
+    position: relative;
+    left: auto;
+    transform: none;
+    padding: 70px 0 40px;
+  }
+}
+
+/* HoReCa solution tabs — black strip overlaying the hero bottom (old-site look).
+   Height 0 so the strip eats into the hero instead of adding a section. */
+.solution-tabs { position: relative; height: 0; z-index: 20; }
+.solution-tabs .container { position: relative; }
+.solution-tabs .tabs { position: absolute; bottom: 0; left: 0; right: 0; display: flex; gap: 10px; }
+/* BusinessBranch zeroes its negative .slides margin when there are no cards, so
+   the hero box must be as tall as the image for the tabs to sit on its edge */
+.widgetBusinessBranch .slides:empty { margin-top: 0; }
+.solution-tabs .subCategory-card {
+  flex: 1 1 0; min-width: 0; display: block; height: 70px;
+  background: #161616; border-top: 3px solid transparent;
+}
+.solution-tabs .subCategory-card:hover { background: #f2f2f2; border-top-color: #e72d35; }
+.solution-tabs .subCategory-title {
+  padding: 15px 15px 19px; color: #fff; font-size: 14px; font-weight: 400;
+  line-height: 20px; text-align: left; word-wrap: break-word;
+}
+.solution-tabs .subCategory-card:hover .subCategory-title { color: #e72d35; font-weight: 500; }
+@media (max-width: 1202px) {
+  .solution-tabs { height: auto; }
+  .solution-tabs .tabs { position: static; flex-wrap: wrap; padding-top: 20px; }
+  .solution-tabs .subCategory-card { flex: 1 1 calc(50% - 5px); }
+}
+
+/* Surveillance / digital-signage sub-pages: same overlay strip as the live site,
+   but the tabs are fixed 160px cards in a single horizontally scrollable row. */.solution-tabs--scroll .tabs { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; padding-bottom: 12px; }
+.solution-tabs--scroll .subCategory-card { flex: 0 0 160px; width: 160px; }
+.solution-tabs--scroll .subCategory-card.active { background: #f2f2f2; border-top-color: #e72d35; }
+.solution-tabs--scroll .subCategory-card.active .subCategory-title { color: #e72d35; font-weight: 500; }
+@media (max-width: 1202px) {
+  .solution-tabs--scroll { height: 0; }
+  .solution-tabs--scroll .tabs { position: absolute; bottom: 0; flex-wrap: nowrap; padding-top: 0; }
+  .solution-tabs--scroll .subCategory-card { flex: 0 0 160px; }
+}
+
+/* Image galleries: rows were left-packed, leaving the whole block off-centre */
+.horeca-solution-page .widgetImages .row.flex { justify-content: center; }
+
+/* Prices already read "39 €/lună" — the component's separate "/" would double it */
+.horeca-solution-page .widget-pricing-box .pricing .time { display: none; }
+
+/* --- HoReCa solution pages: blocks that had no styles yet (old-site look) --- */
+
+/* widget-dual-title-video — copy left, video thumbnail right */
+.dual-item { background: linear-gradient(90deg, #fff 80px, #f2f2f2 0); }
+.dual-item .flex-item { display: flex; gap: 40px; padding: 40px 15px; align-items: flex-start; }
+.dual-item .title-parent { flex: 0 0 38%; max-width: 38%; }
+.dual-item .title.container,
+.dual-item .content.container { padding: 0; width: auto; max-width: none; }
+.dual-item .title h1,
+.dual-item .title h2 { font-weight: 300; font-size: 48px; line-height: 120%; color: #161616; margin: 0 0 20px; }
+.dual-item .sectionDescription { font-size: 16px; line-height: 30px; color: #161616; }
+.dual-item .video-container { flex: 1 1 0; min-width: 0; }
+.dual-item .video-placeholder { display: block; position: relative; }
+.dual-item .video-placeholder img { display: block; width: 100%; height: auto; }
+
+/* widget-solution-item-description — steps with arrows */
+.item-box { padding: 60px 15px; }
+.item-box .title { font-weight: 300; font-size: 48px; line-height: 120%; color: #161616; margin-bottom: 45px; }
+.item-box .flex-item { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
+.item-box .item-card { flex: 0 1 200px; width: 200px; position: relative; }
+.item-box .item-image { height: 122px; display: flex; align-items: center; }
+.item-box .item-image img { max-width: 100px; max-height: 122px; }
+.item-box .arrow-next { position: absolute; top: 50%; right: -30px; }
+.item-box .title-card { font-weight: 500; font-size: 28px; line-height: 110%; color: #161616; margin-top: 35px; }
+.item-box .title-description { font-size: 16px; line-height: 24px; color: #464646; margin-top: 10px; }
+
+/* widget-news-slider — big project photo with caption and prev/next */
+.horeca-news { padding: 40px 0 50px; }
+.horeca-news .news-title { font-weight: 300; font-size: 48px; line-height: 120%; color: #161616; margin-bottom: 30px; }
+.horeca-news .news-photo { position: relative; height: 525px; overflow: hidden; background: #f2f2f2; }
+.horeca-news .news-photo > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.horeca-news .news-caption {
+  position: absolute; right: 0; bottom: 20px; display: flex; align-items: center; gap: 10px;
+  background: #fff; padding: 10px 18px; font-size: 14px; font-weight: 500; color: #161616;
+}
+.horeca-news .news-caption img { height: 24px; width: auto; }
+.horeca-news .news-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%); width: 46px; height: 46px;
+  display: flex; align-items: center; justify-content: center;
+  border: 0; background: rgba(255, 255, 255, 0.85); cursor: pointer;
+}
+.horeca-news .news-arrow:hover { background: #e72d35; }
+.horeca-news .news-arrow:hover svg path { stroke: #fff; }
+.horeca-news .news-arrow.prev { left: 0; }
+.horeca-news .news-arrow.next { right: 0; }
+
+/* client logos row (fast-food page) */
+.horeca-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 45px; padding: 40px 15px 60px; }
+.horeca-logos img { max-height: 60px; max-width: 150px; object-fit: contain; }
+.horeca-title { font-weight: 300; font-size: 48px; line-height: 120%; color: #161616; margin: 40px 0 0; }
+
+@media (max-width: 991px) {
+  .dual-item { background: #f2f2f2; }
+  .dual-item .flex-item { flex-direction: column; gap: 25px; }
+  .dual-item .title-parent { flex: 1 1 auto; max-width: 100%; }
+  .dual-item .title h1, .dual-item .title h2,
+  .item-box .title, .horeca-news .news-title, .horeca-title { font-size: 30px; }
+  .item-box .item-card { flex: 0 1 calc(50% - 24px); width: calc(50% - 24px); }
+  .item-box .arrow-next { display: none; }
+  .horeca-news .news-photo { height: 320px; }
+}
+
+@media (max-width: 767px) {
+  /* the 100px "-50 %" breaks in half on phones */
+  .horeca-solution-page .widget-red-features .info-block .body .number { font-size: 64px; }
+}
+
+/* Live sub-page intro: title sits above the copy in the left column, the
+   video block fills the right one (matches the rti.md widget). */
+.solution-subpage .dual-item .title h1,
+.solution-subpage .dual-item .title h2,
+.solution-subpage .dual-item .title h3 {
+  font-size: 32px; line-height: 38px; font-weight: 700; color: #161616; margin: 0;
+}
+.solution-subpage .dual-item .sectionDescription { line-height: 30px; font-size: 16px; }
+.solution-video-placeholder {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 340px; height: 100%; background: #161616; border-radius: 2px;
+}
+.solution-video-placeholder::after {
+  content: ''; width: 0; height: 0; border-style: solid;
+  border-width: 22px 0 22px 36px; border-color: transparent transparent transparent #fff;
+  opacity: .85;
+}
+
+.solution-video-placeholder { aspect-ratio: 16 / 9; min-height: 0; height: auto; }

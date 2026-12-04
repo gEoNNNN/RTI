@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemeAudio() {
@@ -713,98 +714,7 @@ export default function CatSistemeAudio() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <p>
-                    <strong>
-                      Sound systems for shops and restaurants in Moldova
-                    </strong>
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    The acoustic system in the store helps to create a special atmosphere, set the rhythm of shopping, and create a mood. Properly selected musical equipment will turn an ordinary shopping trip into a pleasant pastime.
-                  </p>
-                  <p>
-                    Store and retail sound systems can be configured for retail spaces of any size - from a simple background music system for a small store to a shopping mall.
-                  </p>
-                  <p>
-                    <strong>
-                      Speakers and ceiling speakers for stores in Moldova
-                    </strong>
-                     will not only diversify shopping for customers but also organize the work of the team, especially in large retail areas.
-                  </p>
-                  <p>
-                    Also, 
-                    <strong>
-                      audio systems for restaurants in Moldova
-                    </strong>
-                     should reproduce background music unobtrusively, but with high quality. Acoustic systems create musical accompaniment, which emphasizes the style of the institution. With the help of music, you can form a certain audience, mood, and way of spending time in a restaurant or bar.
-                  </p>
-                  <p>
-                    In such places, the appearance of every detail of the interior is extremely important, so we are happy to offer you, 
-                    <strong>
-                      decorative speakers for restaurants 
-                    </strong>
-                    in Chisinau, which will delicately fit into the design of the establishment.
-                  </p>
-                  <p>
-                    For verandas or terraces that provide their services all year round, all-weather speakers in Chisinau are ideal. They are more dense and resistant to various impacts of the body material. In addition to them, desktop microphones are also required.
-                  </p>
-                  <p>
-                    You can buy 
-                    <strong>
-                      hanging speakers for stores in Moldova
-                    </strong>
-                     for any space. Our experts will help you choose the required number of devices that will be needed to create the final audio touch in your institution.
-                  </p>
-                  <p>
-                    The main selection criterion for buying 
-                    <strong>
-                      speakers for shops in Chisinau
-                    </strong>
-                     is far from the loudness of the sound, but its frequency. After all, sounding music and advertising should not be intrusive and very noticeable. Therefore, to control the audio accompaniment, we offer various power 
-                    <strong>
-                      mixer amplifiers,
-                    </strong>
-                     which are designed to correct sound streams.
-                  </p>
-                  <p>
-                    Here you can buy 
-                    <strong>
-                      audio systems
-                    </strong>
-                     from well-known manufacturers, which are distinguished by their unique quality and attractive price. You can also choose from our catalog 
-                    <strong>
-                      IP video surveillance
-                    </strong>
-                     and 
-                    <strong>
-                      anti-theft equipment.
-                    </strong>
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Company RTI - Automation of business processes in Moldova
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sisteme-audio" />
         </div>
       </app-product-category>
       </app-product-category>

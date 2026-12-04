@@ -225,7 +225,7 @@ export default function AboutPage() {
 
         <EmptySpace />
 
-        <DualWidget left={nVideoDual.left} right={nVideoDual.right} grey />
+        {nVideoDual.left && <DualWidget left={nVideoDual.left} right={nVideoDual.right} grey />}
 
         <EmptySpace />
 

@@ -1,0 +1,213 @@
+{
+ "blocks": [
+  {
+   "type": "hero",
+   "title": "Event hall",
+   "bgImage": {
+    "path": "public/widgets/files/976a055f-9607-4d68-9fd2-29b9ce2d35ab.jpg"
+   },
+   "overlay": "linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 108.24%)",
+   "links": null
+  },
+  {
+   "type": "breadcrumbs",
+   "items": [
+    {
+     "title": "Main",
+     "link": "/"
+    },
+    {
+     "title": "Solutions"
+    },
+    {
+     "title": "HoReCa automation",
+     "link": "/solutii-automatizare-horeca"
+    },
+    {
+     "title": "Event hall"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "title": "<h1>Automation solutions for event venues</h1>",
+   "description": "<p>Guests attending events expect impeccable organization, quality service and attention to every detail. Every moment counts.</p><p>With the Syrve POS system for event venues, you can simplify and streamline event organization and management, from handling bookings and table arrangements to menu planning, catering management and staff coordination.</p><p>The result? A better organized operation, efficient service and memorable experiences for all participants.</p>",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4-kCCG6cuVM",
+    "image": {
+     "path": "public/widgets/files/da35be07-11fa-476f-a474-9374e933d4c9.png"
+    }
+   }
+  },
+  {
+   "type": "offers",
+   "button": {
+    "text": "Submit an enquiry",
+    "link": "/contacte"
+   },
+   "information": [
+    {
+     "number": "−50%",
+     "title": "Special offer: 50% off when switching from another software",
+     "description": "Switch to Syrve and get a 50% discount. Professional software and equipment for the HoReCa sector that let you monitor product consumption, production costs, revenue and staff activity in real time."
+    },
+    {
+     "title": "Fewer losses, more profit",
+     "description": "Automation with Syrve helps reduce losses, optimize raw material consumption and improve business profitability. You get up-to-date information about your business every day, not just at the end of the month."
+    },
+    {
+     "title": "Everything you need to manage event venues efficiently",
+     "description": "AI-based forecasts, detailed reports, supplier order management, delivery administration and 24/7 technical support, depending on the subscription and services contracted. Subscriptions from €39/month."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "Syrve software",
+   "description": "Syrve is an integrated enterprise resource planning (ERP) and management system designed specifically for automating operational processes and management accounting in restaurants, bars, cafes, event venues and businesses specializing in food delivery.",
+   "disclaimer": "The subscription prices shown above are expressed in euros and do not include VAT.",
+   "packages": [
+    {
+     "title": "Basic",
+     "description": "Automation solution for small HoReCa businesses.",
+     "price": "39 EURO/month",
+     "content": "<ul>\n<li>BASIC-level technical support </li>\n<li>Price at the point of sale (POS)*</li>\n</ul>"
+    },
+    {
+     "title": "Professional",
+     "description": "Advanced features for efficient management of HoReCa businesses.",
+     "price": "59 EURO/month",
+     "content": "<ul>\n<li>BASIC-level technical support </li>\n<li>Price at the point of sale (POS)*</li>\n</ul>"
+    },
+    {
+     "title": "Enterprise",
+     "description": "Comprehensive solution for large enterprises and multi-site HoReCa chains.",
+     "price": "89 EURO/month",
+     "content": "<ul>\n<li>BASIC-level technical support</li>\n<li>Price at the point of sale (POS)*</li>\n</ul>"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Implementation stages of the automation solution",
+   "cards": [
+    {
+     "image": {
+      "path": "public/widgets/files/b5f5a617-f874-4aee-96f2-e563b2a571aa.png"
+     },
+     "title": "We plan",
+     "description": "We plan the project according to the specifics of your business, identify automation needs, settle the implementation details and sign the contract."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/c9e89176-062d-4cfa-a2e2-c2255081b4c3.svg"
+     },
+     "title": "We implement",
+     "description": "We install and configure the professional equipment, implement the Syrve software and train the staff to use the system efficiently."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/6574c7ce-b953-4dfa-bdfe-90cc2ce1ae96.svg"
+     },
+     "title": "We launch",
+     "description": "On the opening day of the event venue, our specialists assist the staff, helping reduce operational errors and ensuring correct use of the system."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7b36ce37-e33b-4f00-ab2e-2d5c75f474ac.svg"
+     },
+     "title": "We provide ongoing support",
+     "description": "After the event venue opens, we provide maintenance services, additional staff training, consultancy and technical support for the implemented solutions."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "title": "Completed projects",
+   "slides": [
+    {
+     "title": "Steak Me",
+     "image": {
+      "path": "public/widgets/files/c5453a0a-4423-4510-a19c-fe0e7932beb2.png"
+     }
+    },
+    {
+     "title": "Fuior Gourmet",
+     "image": {
+      "path": "public/widgets/files/37669ff5-92d4-4806-be42-acf34e23c0fd.jpg"
+     }
+    },
+    {
+     "title": "Aproape",
+     "image": {
+      "path": "public/widgets/files/7acb4c20-2b26-4ac3-beab-00aba4b67af2.jpg"
+     }
+    },
+    {
+     "title": "Black Rabbit Gastro-Burrow",
+     "image": {
+      "path": "public/widgets/files/fc718889-8508-4fc1-9ec9-6ffa7808a25f.jpg"
+     }
+    },
+    {
+     "title": "Castel Mimi",
+     "image": {
+      "path": "public/widgets/files/ed69e4fc-cfdb-4baa-ad9e-9e33fecbc182.jpg"
+     }
+    },
+    {
+     "title": "Chernomorka",
+     "image": {
+      "path": "public/widgets/files/f78d1bc8-4679-4c9f-8479-2c7d33850fcf.jpg"
+     }
+    },
+    {
+     "title": "Draft",
+     "image": {
+      "path": "public/widgets/files/edfcb736-a688-4c20-806b-1804a2611a69.jpg"
+     }
+    },
+    {
+     "title": "Esushi",
+     "image": {
+      "path": "public/widgets/files/efa3e86f-1a88-442f-811c-4d0ccb7eb743.jpg"
+     }
+    },
+    {
+     "title": "Gastrobar",
+     "image": {
+      "path": "public/widgets/files/722eee5c-9b51-433e-a6af-c18c8772886e.jpg"
+     }
+    },
+    {
+     "title": "Mangal",
+     "image": {
+      "path": "public/widgets/files/8f7345d2-da48-42bc-a4a7-3d1335978e57.jpg"
+     }
+    },
+    {
+     "title": "Motif",
+     "image": {
+      "path": "public/widgets/files/17046359-4720-4c2b-a4db-67fc8be6be78.jpg"
+     }
+    },
+    {
+     "title": "Sincer",
+     "image": {
+      "path": "public/widgets/files/f3c9eae7-007b-4990-9c01-ff6002b6ba97.jpg"
+     }
+    },
+    {
+     "title": "Teatrul Gastronomic",
+     "image": {
+      "path": "public/widgets/files/f321a3d3-e4ab-484f-989f-5b5c8d441427.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "type": "seo",
+   "description": "\n<h2>Software and equipment for event venue automation in Moldova</h2>\n<p>Managing an event venue means coordinating many processes at once, from organizing bookings and planning menus to procurement, food preparation, staff coordination and cost monitoring.</p>\n<p>Automating event venues in Chisinau allows operational processes to be centralized in a single information system, helping optimize operations, reduce costs and improve the quality of services offered to clients.</p>\n<p>Modern technologies make it possible to integrate the kitchen, bar, warehouse, dining room, points of sale and administrative activities into a single management platform.</p>\n<p>Implementing event venue automation software in Moldova simplifies the daily work of staff, administrators and business owners, making event organization and financial performance monitoring easier.</p>\n<h2>Syrve – integrated management system for event venues</h2>\n<p>Syrve software for event venues in Chisinau is a modern management solution designed for centralized control of operational, commercial and financial processes in the HoReCa field.</p>\n<p>Depending on the selected subscription, the modules implemented and the available integrations, the system can provide the following features:</p>\n<ul>\n  <li>Booking management;</li>\n  <li>Table management and hall layout configuration;</li>\n  <li>Menu and price management;</li>\n  <li>Configuring menus for banquets and festive events;</li>\n  <li>Order taking and processing;</li>\n  <li>Sending orders to the kitchen and bar;</li>\n  <li>Stock and raw material records;</li>\n  <li>Recipe and technical sheet management;</li>\n  <li>Calculating dish production costs;</li>\n  <li>Monitoring food and beverage consumption;</li>\n  <li>Managing purchases and supplier relationships;</li>\n  <li>Managing sales and receipts;</li>\n  <li>Issuing fiscal receipts through compatible equipment;</li>\n  <li>Customer relationship management;</li>\n  <li>Staff management and activity monitoring;</li>\n  <li>Generating financial and operational reports;</li>\n  <li>Remote activity monitoring.</li>\n</ul>\n<h2>Menu planning and cost management for events</h2>\n<p>One of the main challenges in managing event venues is correctly estimating the quantities of products needed and monitoring the costs of each event.</p>\n<p>By implementing a management system for event venues in Moldova, you can configure recipes and technical sheets, calculate dish costs and plan raw material requirements based on the selected menus and the expected number of guests.</p>\n<p>Using an integrated management system helps:</p>\n<ul>\n  <li>Plan event menus efficiently;</li>\n  <li>Estimate food and beverage requirements;</li>\n  <li>Respect the quantities specified in recipes;</li>\n  <li>Monitor production costs;</li>\n  <li>Optimize raw material purchases;</li>\n  <li>Reduce losses and product surplus;</li>\n  <li>Standardize preparation processes;</li>\n  <li>Improve financial control and profitability.</li>\n</ul>\n<p>Access to up-to-date information allows administrators to analyze costs and revenue and make decisions about organizing events efficiently.</p>\n<h2>POS systems for event venues, banquets and catering services</h2>\n<p>POS systems for event venues in Chisinau are designed to simplify service processes, manage orders and coordinate staff activity.</p>\n<p>Using professional POS equipment and specialized software, staff can take additional orders, send information to the kitchen and bar, monitor product consumption and process payments.</p>\n<p>Automation solutions can be adapted to different types of venues and services:</p>\n<ul>\n  <li>Wedding and banquet halls;</li>\n  <li>Private event venues;</li>\n  <li>Restaurants specializing in event organization;</li>\n  <li>Conference centres;</li>\n  <li>Hotel complexes;</li>\n  <li>Leisure and entertainment centres;</li>\n  <li>Corporate event locations;</li>\n  <li>Companies specializing in catering services;</li>\n  <li>Complexes with multiple event halls.</li>\n</ul>\n<h2>Professional equipment for event venue automation</h2>\n<p>RTI offers a wide range of professional equipment needed to implement a complete event venue automation system.</p>\n<p>Depending on the specifics of the venue and the needs of the business, the solution may include:</p>\n<ul>\n  <li>POS terminals with touchscreens;</li>\n  <li>Fiscal printers;</li>\n  <li>Thermal printers for orders;</li>\n  <li>Cash drawers;</li>\n  <li>Barcode scanners;</li>\n  <li>Mobile terminals for taking orders;</li>\n  <li>Kitchen display systems (KDS);</li>\n  <li>Electronic kitchen scales;</li>\n  <li>CCTV systems;</li>\n  <li>Access control and management systems;</li>\n  <li>Professional audio systems;</li>\n  <li>Digital signage for displaying event-related information and messages.</li>\n</ul>\n<p>Professional equipment for the HoReCa sector is designed for intensive use and, depending on the model, can offer increased resistance to moisture, accidental liquid spills, dust, mechanical shocks and high temperatures.</p>\n<h2>Advantages of event venue automation</h2>\n<p>Implementing a professional event venue automation solution in Moldova offers many advantages:</p>\n<ul>\n  <li>Centralized management processes;</li>\n  <li>Simplified event organization and coordination;</li>\n  <li>Efficient management of bookings and orders;</li>\n  <li>Better communication between the kitchen, bar and service staff;</li>\n  <li>Optimized raw material consumption;</li>\n  <li>Reduced food and beverage losses;</li>\n  <li>Efficient stock and purchasing management;</li>\n  <li>Monitoring of production costs;</li>\n  <li>Fewer operational errors;</li>\n  <li>Improved financial control;</li>\n  <li>Higher staff productivity;</li>\n  <li>Better quality of services offered to guests;</li>\n  <li>Quick access to reports and performance indicators;</li>\n  <li>Easier management of multiple venues.</li>\n</ul>\n<p>Proper software configuration and the use of professional equipment help streamline operations and create favourable conditions for organizing successful events.</p>\n<h2>Installation and maintenance of event venue equipment</h2>\n<p>RTI offers complete installation, configuration and maintenance services for event venue equipment in Chisinau and the Republic of Moldova.</p>\n<p>Our specialists offer:</p>\n<ul>\n  <li>Professional advice on choosing automation solutions;</li>\n  <li>Selection of POS equipment and compatible peripherals;</li>\n  <li>Installation and configuration of the Syrve software;</li>\n  <li>Integration with compatible fiscal equipment;</li>\n  <li>Configuring functionality according to the specifics of the venue;</li>\n  <li>Training for staff and administrators;</li>\n  <li>Assistance during project launch;</li>\n  <li>Remote technical support;</li>\n  <li>Diagnosing and fixing faults;</li>\n  <li>Warranty and post-warranty services;</li>\n  <li>Periodic equipment maintenance.</li>\n</ul>\n<p>Periodic equipment maintenance and software updates help maintain system performance and reduce the risk of interruptions during events.</p>\n<h2>Complete event venue automation solutions in Chisinau and the Republic of Moldova</h2>\n<p>If you want to buy software and equipment for event venue automation in Moldova, RTI offers professional solutions adapted to the specifics of the venue, the workload and your budget.</p>\n<p>We offer equipment from trusted manufacturers, software specialized for the HoReCa field and complete implementation, training and technical support services.</p>\n<p>Whether you are about to open an event venue, modernize an existing location or manage a complex with several halls, our specialists help you identify the right solution to streamline operations, optimize costs and improve the guest experience.</p>\n\n<h2>Complete products and solutions for business automation</h2>\n<ul>\n  <li><a href=\"/category/echipamente-fiscale\">Fiscal equipment</a></li>\n  <li><a href=\"/category/pospc-specializat\">POS equipment</a></li>\n  <li><a href=\"/category/scanere-coduri-de-bare\">Barcode scanners</a></li>\n  <li><a href=\"/category/cantare-comerciale\">Commercial scales</a></li>\n  <li><a href=\"/category/imprimante\">Printers</a></li>\n  <li><a href=\"/solutii-automatizare-horeca\">HoReCa automation</a></li>\n  <li><a href=\"/automatizare-retail\">Retail automation</a></li>\n  <li><a href=\"/supraveghere-video\">CCTV systems</a></li>\n  <li><a href=\"/solutii-sisteme-parcare\">Parking systems</a></li>\n  <li><a href=\"/panouri-digitale\">Digital signage</a></li>\n</ul>\n<p className=\"ql-align-center\">RTI company - <a href=\"/\">Business process automation in Moldova</a></p>"
+  }
+ ]
+}

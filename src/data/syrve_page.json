@@ -1,18 +1,18 @@
 {
  "Widget Page Header-3 Romana": {
-  "title": "Preturi soft",
+  "title": "Prețuri soft",
   "bgImage": {
    "mimetype": "image/png",
    "path": "public/widgets/files/eff2cee8-3221-4a7d-b281-25e0a6579c6a.png"
   },
   "links": [
    {
-    "name": "Preturi",
+    "name": "Prețuri",
     "value": "2",
     "type": "SCROLL"
    },
    {
-    "name": "Functii pachete",
+    "name": "Funcții pachete",
     "value": "3",
     "type": "SCROLL"
    }
@@ -26,65 +26,65 @@
     "link": "/"
    },
    {
-    "title": " Preturi soft Syrve",
+    "title": " Prețuri soft Syrve",
     "link": "/"
    }
   ]
  },
  "Pachete soft Syrve - Landing software Syrve - Widget Pricing Box": {
   "title": "Software Syrve",
-  "description": "Un sistem special de planificare a resurselor intreprinderii, conceput pentru a automatiza contabilitatea intr-un restaurant, bar, cafenea si un serviciu de livrare de bucate gata preparate.",
-  "disclaimer": "* Preturile pachetelor de mai sus sunt afisate in Euro si fara TVA.",
+  "description": "Un sistem special de planificare a resurselor întreprinderii, conceput pentru a automatiza contabilitatea într-un restaurant, bar, cafenea și un serviciu de livrare de bucate gata preparate.",
+  "disclaimer": "* Prețurile pachetelor de mai sus sunt afișate în Euro și fără TVA.",
   "oneTimePayment": false,
   "packages": [
    {
     "title": "Basic",
-    "description": "Aplicatie pentru afaceri mici",
+    "description": "Aplicație pentru afaceri mici",
     "price": "39 EURO/lună",
-    "content": "<li>Suportul tehnic la nivel BASIC </li><li>Pret special la achitarea pentru 12 luni</li><li>Pret pe punct de vanzare POS *</li>"
+    "content": "<li>Suportul tehnic la nivel BASIC </li><li>Preț special la achitarea pentru 12 luni</li><li>Preț pe punct de vânzare POS *</li>"
    },
    {
     "title": "Professional",
     "description": "Caracteristici avansate pentru restaurante",
     "price": "59 EURO/lună",
-    "content": "<ul><li>Suportul tehnic la nivel BASIC</li><li>Pret special la achitarea pentru 12 luni</li><li>Pret pe punct de vanzare POS *</li></ul>"
+    "content": "<ul><li>Suportul tehnic la nivel BASIC</li><li>Preț special la achitarea pentru 12 luni</li><li>Preț pe punct de vânzare POS *</li></ul>"
    },
    {
     "title": "Entreprise",
-    "description": "Aplicatie pentru afaceri dezvoltate",
+    "description": "Aplicație pentru afaceri dezvoltate",
     "price": "89 EURO/lună",
-    "content": "<li>Suportul tehnic la nivel BASIC </li><li>Pret special la achitarea pentru 12 luni</li><li>Pret pe punct de vanzare POS *"
+    "content": "<li>Suportul tehnic la nivel BASIC </li><li>Preț special la achitarea pentru 12 luni</li><li>Preț pe punct de vânzare POS *</li>"
    }
   ]
  },
- "Caracteristici pachete iiko - Landing software iiko - package-solutions English": {
-  "title": "Descopera toate solutiile incluse",
-  "packageContent": "Continutul pachetelor",
+ "Caracteristici pachete - Landing software - package-solutions English": {
+  "title": "Descoperă toate soluțiile incluse",
+  "packageContent": "Conținutul pachetelor",
   "seeAll": "Extinde",
   "basic": "Basic",
   "pro": "Professional",
   "enterprise": "Enterprise",
   "solutions": [
    {
-    "title": "Functionalitati de baza ale sistemului",
+    "title": "Funcționalități de bază ale sistemului",
     "basic": "1",
     "pro": "1",
     "enterprise": "1",
     "additional_solutions": [
      {
-      "title": "Interfata POS intuitiva",
+      "title": "Interfață POS intuitivă",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Schema salilor",
+      "title": "Schema sălilor",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Separarea bonurilor de plata",
+      "title": "Separarea bonurilor de plată",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
@@ -96,7 +96,7 @@
       "enterprise": "1"
      },
      {
-      "title": "Imprimarea comenzilor si gestionarea rulajului la bucatarie.",
+      "title": "Imprimarea comenzilor și gestionarea rulajului la bucătărie.",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
@@ -110,37 +110,37 @@
     ]
    },
    {
-    "title": "Meniu si preturi",
+    "title": "Meniu și prețuri",
     "basic": "0",
     "pro": "1",
     "enterprise": "1",
     "additional_solutions": [
      {
-      "title": "Crearea meniului de baza",
+      "title": "Crearea meniului de bază",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Retetare",
+      "title": "Rețetare",
       "basic": "by RTI",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Configurarea avansata a meniului de baza",
+      "title": "Configurarea avansată a meniului de bază",
       "basic": "-1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Categorii de preturi",
+      "title": "Categorii de prețuri",
       "basic": "-1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Modificarea programata a meniului",
+      "title": "Modificarea programată a meniului",
       "basic": "-1",
       "pro": "1",
       "enterprise": "1"
@@ -148,19 +148,19 @@
     ]
    },
    {
-    "title": "Gestiunea lantului de restaurante",
+    "title": "Gestiunea lanțului de restaurante",
     "basic": "0",
     "pro": "1",
     "enterprise": "1",
     "additional_solutions": [
      {
-      "title": "Genereaza rapoarte în timp real",
+      "title": "Generează rapoarte în timp real",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Preturi personalizate pe fiecare restaurant",
+      "title": "Prețuri personalizate pe fiecare restaurant",
       "basic": "-1",
       "pro": "1",
       "enterprise": "1"
@@ -172,7 +172,7 @@
       "enterprise": "1"
      },
      {
-      "title": "Producere centralizata si transfer de produse intre ele",
+      "title": "Producere centralizată și transfer de produse între ele",
       "basic": "-1",
       "pro": "1",
       "enterprise": "1"
@@ -186,19 +186,19 @@
     "enterprise": "1",
     "additional_solutions": [
      {
-      "title": "Plata cu tichete de masa",
+      "title": "Plata cu tichete de masă",
       "basic": "-1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Display pentru bucatarie",
+      "title": "Display pentru bucătărie",
       "basic": "-1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Conectarea cantarului pentru calcul greutate",
+      "title": "Conectarea cântarului pentru calcul greutate",
       "basic": "-1",
       "pro": "1",
       "enterprise": "1"
@@ -206,13 +206,13 @@
     ]
    },
    {
-    "title": "Livrarea si takeaway",
+    "title": "Livrarea și takeaway",
     "basic": "0",
     "pro": "0",
     "enterprise": "1",
     "additional_solutions": [
      {
-      "title": "Colectarea centralizata a comenzilor",
+      "title": "Colectarea centralizată a comenzilor",
       "basic": "-1",
       "pro": "-1",
       "enterprise": "1"
@@ -236,7 +236,7 @@
       "enterprise": "1"
      },
      {
-      "title": "Creare traseu livrari si monitorizarea acestora",
+      "title": "Creare traseu livrări și monitorizarea acestora",
       "basic": "-1",
       "pro": "-1",
       "enterprise": "1"
@@ -268,7 +268,7 @@
       "enterprise": "1"
      },
      {
-      "title": "Program Punch Card pentru stocarea informatiilor",
+      "title": "Program Punch Card pentru stocarea informațiilor",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
@@ -300,7 +300,7 @@
     ]
    },
    {
-    "title": "Inventariere si achizitii",
+    "title": "Inventariere și achiziții",
     "basic": "0",
     "pro": "0",
     "enterprise": "1",
@@ -312,13 +312,13 @@
       "enterprise": "1"
      },
      {
-      "title": "Automatizare achizitii marfuri",
+      "title": "Automatizare achiziții mărfuri",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Functionalitati suplimentare, (contorizati-va saptamanal stocul cu inventarului mobil)",
+      "title": "Funcționalități suplimentare (contorizați-vă săptămânal stocul cu inventarul mobil)",
       "basic": "-1",
       "pro": "1",
       "enterprise": "1"
@@ -344,31 +344,31 @@
     "enterprise": "1",
     "additional_solutions": [
      {
-      "title": "Managementul angajatilor",
+      "title": "Managementul angajaților",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Creare program de lucru pentru angajati",
+      "title": "Creare program de lucru pentru angajați",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Pontaj angajati",
+      "title": "Pontaj angajați",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Pagina personala angajat",
+      "title": "Pagina personală angajat",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Tabloul de bord cu cele mai bune vanzari",
+      "title": "Tabloul de bord cu cele mai bune vânzări",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
@@ -394,19 +394,19 @@
     ]
    },
    {
-    "title": "Analize si rapoarte",
+    "title": "Analize și rapoarte",
     "basic": "0",
     "pro": "0",
     "enterprise": "1",
     "additional_solutions": [
      {
-      "title": "Prognozare vanzarilor",
+      "title": "Prognozare vânzărilor",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
      },
      {
-      "title": "Primire notificari despre performanta liderului de echipa",
+      "title": "Primire notificări despre performanța liderului de echipă",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"
@@ -418,7 +418,7 @@
       "enterprise": "1"
      },
      {
-      "title": "P&L si raporte simplificate",
+      "title": "P&L și rapoarte simplificate",
       "basic": "1",
       "pro": "1",
       "enterprise": "1"

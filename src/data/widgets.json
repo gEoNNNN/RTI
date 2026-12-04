@@ -4,8 +4,8 @@
   "name": "Business Branch Ro",
   "type": "business-branch-widget",
   "payload": {
-   "title": "Echipamente profesionale si solutii software pentru afaceri",
-   "description": "Optimizam munca, marim viteza proceselor si reducem cheltuielile",
+   "title": "Echipamente profesionale și soluții software pentru afaceri",
+   "description": "Optimizăm munca, mărim viteza proceselor și reducem cheltuielile",
    "bgImage": {
     "mimetype": "image/webp",
     "path": "public/widgets/files/d0563e04-9c3b-499b-9a0c-89ef5cc210ce.webp"
@@ -96,16 +96,16 @@
   "type": "entrust-widget",
   "payload": {
    "title": "Peste 19 ani&l;br&g;de cooperare de succes",
-   "description": "Procesele lungi si complexe le facem de zeci de ori mai simple. Afla cum serviciile si echipamentele companiei RTI contribuie la buna functionare si dezvoltare a afacerilor din Moldova. ",
+   "description": "Procesele lungi și complexe le facem de zeci de ori mai simple. Află cum serviciile și echipamentele companiei RTI contribuie la bună funcționare și dezvoltare a afacerilor din Moldova. ",
    "slides": [
     {
      "image": {
       "mimetype": "image/png",
       "path": "public/widgets/files/cf143596-9e35-46f5-8e71-2a99ee0947c8.png"
      },
-     "description": "De 11 ani impreuna cu compania RTI avem o colaborare frumoasa. In aceasta perioada, am lansat multe proiecte, dintre care ultimul a fost Gourmet Fourchette. Cooperarea noastra consta in furnizarea si instalarea echipamentelor fiscale, cantare si retele IT. Recomand RTI cu incredere tuturor.",
+     "description": "De 11 ani împreună cu compania RTI avem o colaborare frumoasă. În această perioadă, am lansat multe proiecte, dintre care ultimul a fost Gourmet Fourchette. Cooperarea noastră constă în furnizarea și instalarea echipamentelor fiscale, cântare și rețele IT. Recomand RTI cu încredere tuturor.",
      "author": "Adrian Lazarenco",
-     "job": "Director general al retelei de magazine ",
+     "job": "Director general al rețelei de magazine ",
      "company": "Fourchette",
      "video": {
       "url": "https://www.youtube.com/watch?v=uSTHbXbwI2I",
@@ -120,7 +120,7 @@
       "mimetype": "image/png",
       "path": "public/widgets/files/750454b5-1aee-4a9b-a5d9-dba1b215985d.png"
      },
-     "description": "Lucram cu compania RTI inca de la lansarea afacerii. Suntem foarte multumiti de colaborarea noastra. Cu incredere recomand tuturor companiilor care activeaza in domeniul HoReCA sa foloseasca serviciile RTI.",
+     "description": "Lucrăm cu compania RTI încă de la lansarea afacerii. Suntem foarte mulțumiți de colaborarea noastră. Cu încredere recomand tuturor companiilor care activează în domeniul HoReCA să folosească serviciile RTI.",
      "author": "Mihai Tanase",
      "job": "Director general ",
      "company": "BERD&s;S Hotel",
@@ -137,9 +137,9 @@
       "mimetype": "image/png",
       "path": "public/widgets/files/4f6bf283-c608-426d-be9f-fbb72c2fd419.png"
      },
-     "description": "Datorita sistemului de gestiune a proceselor de business implementat de compania RTI, care include echipamente si software, patiseria noastra obtine cele mai calitative rezultate in finante si management.",
+     "description": "Datorită sistemului de gestiune a proceselor de business implementat de compania RTI, care include echipamente și software, patiseria noastră obține cele mai calitative rezultate în finanțe și management.",
      "author": "Dmitrii Bucicov",
-     "job": "Co-fondator al retelei de patiserii",
+     "job": "Co-fondator al rețelei de patiserii",
      "company": "Covrigo",
      "video": {
       "url": "https://www.youtube.com/watch?v=M3LiHbD9uI4",
@@ -154,7 +154,7 @@
       "mimetype": "image/webp",
       "path": "public/widgets/files/adc3f1c5-4785-48ab-a944-1ebc8b5a57a2.webp"
      },
-     "description": "Restaurantul Black Rabbit Gastro-Burrow a ales solutia de gestiune iiko, deoarece este un program all-in-one, care integreaza vanzarile, achizitiile si toate rapoartele intr-un singur sistem. Toate operatiunile financiare si contabilitatea sunt centralizate.",
+     "description": "Restaurantul Black Rabbit Gastro-Burrow a ales o soluție de gestiune integrată, deoarece este un program all-in-one, care integrează vânzările, achizițiile și toate rapoartele într-un singur sistem. Toate operațiunile financiare și contabilitatea sunt centralizate.",
      "author": "Ecaterina Zidu",
      "job": "Manager restaurantului",
      "company": "Black Rabbit Gastro-Burrow",
@@ -171,9 +171,9 @@
       "mimetype": "image/webp",
       "path": "public/widgets/files/9c83f04d-7b3a-473b-92ec-db1003ba8680.webp"
      },
-     "description": "Compania RTI ne-a furnizat solutii complete pentru facilitarea proceselor de gestiune si control al retelei de berarii DRAFT. Acest lucru ne permite sa fim pregatiti sa reactionam la toate schimbarile si sa gestionam eficient reteaua de la distanta. Recomand tuturor serviciile companiei RTI.",
+     "description": "Compania RTI ne-a furnizat soluții complete pentru facilitarea proceselor de gestiune și control al rețelei de berarii DRAFT. Acest lucru ne permite să fim pregătiți să reacționăm la toate schimbările și să gestionăm eficient rețeaua de la distanță. Recomand tuturor serviciile companiei RTI.",
      "author": "Zaitev Roman",
-     "job": "Director comercial al retelei de berarii",
+     "job": "Director comercial al rețelei de berarii",
      "company": "Draft",
      "video": {
       "url": "https://www.youtube.com/watch?v=6hZerpOQGKw",
@@ -192,7 +192,7 @@
   "type": "partners-widget",
   "payload": {
    "label": "2000 &#1090;&#1086;&#1088;&#1075;&#1086;&#1074;&#1099;&#1093; &#1087;&#1088;&#1077;&#1076;&#1087;&#1088;&#1080;&#1103;&#1090;&#1080;&#1081;, &#1084;&#1072;&#1075;&#1072;&#1079;&#1080;&#1085;&#1086;&#1074; &#1088;&#1086;&#1079;&#1085;&#1080;&#1095;&#1085;&#1086;&#1081; &#1090;&#1086;&#1088;&#1075;&#1086;&#1074;&#1083;&#1080; &#1080; &#1086;&#1087;&#1090;&#1086;&#1074;&#1086;&#1081; &#1087;&#1088;&#1086;&#1076;&#1072;&#1078;&#1080;",
-   "title": "Peste 600 de companii de succes &l;br&g; care au devenit clienti fideli",
+   "title": "Peste 600 de companii de succes &l;br&g; care au devenit clienți fideli",
    "target": {
     "text": "Vezi toate",
     "url": "/clienti"
@@ -826,23 +826,23 @@
      },
      "payload": {
       "title": "Avantajele companiei",
-      "label": "Suntem deschisi la colaborare cu retele de retail, fashion, restaurante, cafenele, benzinarii.",
+      "label": "Suntem deschiși la colaborare cu rețele de retail, fashion, restaurante, cafenele, benzinării.",
       "advantages": [
        {
-        "title": "Solutii&l;br&g;individuale",
-        "description": "Gestionam personalizat fiecare proiect in concordanta cu specificul afacerii si in colaborare cu clientii."
+        "title": "Soluții&l;br&g;individuale",
+        "description": "Gestionăm personalizat fiecare proiect în concordanță cu specificul afacerii și în colaborare cu clienții."
        },
        {
-        "title": "Calitate&l;br&g;superioara",
-        "description": "Suntem distribuitor oficial al echipamentelor furnizate prin livrari directe de la producatori mondiali."
+        "title": "Calitate&l;br&g;superioară",
+        "description": "Suntem distribuitor oficial al echipamentelor furnizate prin livrări directe de la producători mondiali."
        },
        {
-        "title": "Garantie&l;br&g;dubla",
-        "description": "Oferim suport tehnic si garantie dubla pentru echipamente si solutiile software furnizate de noi si producatori."
+        "title": "Garanție&l;br&g;dublă",
+        "description": "Oferim suport tehnic și garanție dublă pentru echipamente și soluțiile software furnizate de noi și producători."
        },
        {
-        "title": "Serviciu&l;br&g;mentenanta",
-        "description": "Centrul tehnic autorizat va ofera serviciu de mentenanta pentru toata gama de produse furnizate.\n"
+        "title": "Serviciu&l;br&g;mentenanță",
+        "description": "Centrul tehnic autorizat vă oferă serviciu de mentenanță pentru toată gama de produse furnizate.\n"
        }
       ]
      },
@@ -957,8 +957,8 @@
       "icon": "public/widget-templates/icons/aacc6047-a22c-4cee-a508-1498874c2eae.png"
      },
      "payload": {
-      "title": "Oferim solutii complexe pentru automatizarea afacerilor",
-      "description": "Compania RTI este furnizor de servicii si echipamente pentru afaceri din domeniul comertului, producere, industria usoara si a serviciilor alimentare. Timp de 19 ani de activitate, compania a furnizat peste 200.000 de echipamente si a deservit peste 600 clienti &icirc;n toata Moldova.",
+      "title": "Oferim soluții complexe pentru automatizarea afacerilor",
+      "description": "Compania RTI este furnizor de servicii și echipamente pentru afaceri din domeniul comerțului, producere, industria ușoară și a serviciilor alimentare. Timp de 19 ani de activitate, compania a furnizat peste 200.000 de echipamente și a deservit peste 600 clienți în toată Moldova.",
       "media": [
        {
         "image": {
@@ -997,35 +997,35 @@
          "mimetype": "image/png",
          "path": "public/widgets/files/2d6f368d-6c1b-4111-9798-97177291250e.png"
         },
-        "image_description": "Lider in productia de&l;br&g;sisteme de supraveghere&l;br&g;video"
+        "image_description": "Lider în producția de&l;br&g;sisteme de supraveghere&l;br&g;video"
        },
        {
         "image": {
          "mimetype": "image/png",
          "path": "public/widgets/files/4ba10a1c-bf29-41b0-8862-615b1d109aac.png"
         },
-        "image_description": "Software modern pentru automatizarea afacerilor in domeniul Retail"
+        "image_description": "Software modern pentru automatizarea afacerilor în domeniul Retail"
        },
        {
         "image": {
          "mimetype": "image/png",
          "path": "public/widgets/files/f02c6e66-9b62-4210-a647-cd864720a9b8.png"
         },
-        "image_description": "Scanare performanta&l;br&g;intr-un design modern&l;br&g;si elegant"
+        "image_description": "Scanare performanță&l;br&g;într-un design modern&l;br&g;și elegant"
        },
        {
         "image": {
          "mimetype": "image/png",
          "path": "public/widgets/files/09368272-7698-422c-ac6d-9e4071afdf23.png"
         },
-        "image_description": "Sunet de calitate&l;br&g;oricand si oriunde"
+        "image_description": "Sunet de calitate&l;br&g;oricând și oriunde"
        },
        {
         "image": {
          "mimetype": "image/png",
          "path": "public/widgets/files/8ac57bd8-9f2b-4389-88d6-ff61c803944f.png"
         },
-        "image_description": "Solutii inovatoare&l;br&g;pentru supraveghere&l;br&g;si securitate"
+        "image_description": "Soluții inovatoare&l;br&g;pentru supraveghere&l;br&g;și securitate"
        },
        {
         "image": {
@@ -1039,7 +1039,7 @@
          "mimetype": "image/png",
          "path": "public/widgets/files/c4dcb3b7-4073-4c18-84d7-96b1aea87b18.png"
         },
-        "image_description": "Instrument de numararea&l;br&g;vizitatorilor cu o precizie&l;br&g;remarcabila"
+        "image_description": "Instrument de numărarea&l;br&g;vizitatorilor cu o precizie&l;br&g;remarcabilă"
        }
       ]
      },
@@ -1055,8 +1055,8 @@
   "name": "Noutati - News widget",
   "type": "news-widget",
   "payload": {
-   "title": "Proiecte si noutati",
-   "description": "Noutati, recenzii si articole din industrii precum retail, ospitaliera, productie si securitate."
+   "title": "Proiecte și noutăți",
+   "description": "Noutăți, recenzii și articole din industrii precum retail, ospitaliera, producție și securitate."
   }
  },
  {
@@ -1064,7 +1064,7 @@
   "name": "SEO-text Widget-5",
   "type": "seo-text-widget",
   "payload": {
-   "description": "&l;p&g;&l;strong&g;Organizarea si automatizarea afacerilor in Moldova.&l;/strong&g;&l;/p&g;&l;p&g;Odata cu avansarea tehnologiei, din ce in ce mai multe companii decid sa-si automatizeze afacerea. Gama de oportunitati din acest domeniu se extinde dinamic si apar solutii moderne si complexe pe piata. In fiecare an, numarul antreprenorilor cu interprinderi mari sau mici creste si acestia apeleaza la noi cu cereri despre automatizare. Daca doriti sa aveti o lista tot mai mare de clienti multumiti, atunci trebuie sa va concentrati asupra schimbarilor in munca personalului dvs si sa le imbunatatiti periodic. Automatizarea proceselor de afaceri este o metoda rapida si eficienta care va permite sa accelerati dezvoltarea companiei si sa sporiti profiturile acesteia. Este un mod foarte eficient de a va ghida pe drumul spre extinderea interprinderii. Mai mult, automatizarea afacerii simplifica si accelereaza contactul cu clientii si va permite sa gasiti clienti noi intr-un mod mai usor si mai rapid.&l;/p&g;&l;p&g;&l;strong&g;Noi oferim produse si solutii complexe pentru automatizarea afacerilor:&l;/strong&g;&l;/p&g;&l;ul&g;&l;li&g;&l;a href=\"https://rti.md/category/echipamente-fiscale\" target=\"_blank\"&g;Echipamente fiscale&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"https://rti.md/category/pospc-specializat\" target=\"_blank\"&g;Echipamente POS&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"https://rti.md/ru/category/scanere-coduri-de-bare\" target=\"_blank\"&g;Scanere codurilor de bare&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"https://rti.md/category/cantare-comerciale\" target=\"_blank\"&g;Cantare comerciale&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"https://rti.md/category/imprimante\" target=\"_blank\"&g;Imprimante&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"https://rti.md/solutii-automatizare-horeca\" target=\"_blank\"&g;Automatizare HoReCa&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"https://rti.md/automatizare-retail\" target=\"_blank\"&g;Automatizare retail&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"https://rti.md/supraveghere-video\" target=\"_blank\"&g;Sisteme de supraveghere video&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"https://rti.md/solutii-sisteme-parcare\" target=\"_blank\"&g;Sisteme de parcare&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"https://rti.md/panouri-digitale\" target=\"_blank\"&g;Panouri digitale&l;/a&g;&l;/li&g;&l;/ul&g;&l;p&g;&l;br&g;&l;/p&g;&l;p&g;Cu noi, puteti imbunatati in mod semnificativ activitatea companiei dvs. si puteti facilita implementarea unui spectru vast de procese. Peste 600 de companii au avut incredere in noi si se dezvolta acum cu succes pe piata moldoveneasca, precum si in afara tarii. Suntem un distribuitor exclusiv de echipamente pentru automatizarea proceselor de afaceri in Moldova si oferim o gama completa de servicii pentru dezvoltarea acestora.&l;/p&g;&l;p&g;Compania RTI - &l;a href=\"https://rti.md/\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(22, 22, 22);\"&g;Automatizarea proceselor de afaceri in Moldova&l;/a&g;&l;/p&g;",
+   "description": "&l;p&g;&l;strong&g;Organizarea și automatizarea afacerilor în Moldova&l;/strong&g;&l;/p&g;&l;p&g;Odată cu evoluția tehnologiei, tot mai multe companii aleg să își automatizeze procesele de afaceri. Oportunitățile din acest domeniu sunt în continuă creștere, iar pe piață apar constant soluții moderne, complexe și eficiente.&l;/p&g;&l;p&g;În fiecare an, tot mai mulți antreprenori, indiferent de dimensiunea întreprinderii, apelează la noi pentru implementarea soluțiilor de automatizare. Dacă doriți să vă extindeți portofoliul de clienți mulțumiți, este esențial să optimizați procesele interne și să îmbunătățiți constant eficiența activității personalului.&l;/p&g;&l;p&g;Automatizarea proceselor de afaceri reprezintă o metodă rapidă și eficientă de a accelera dezvoltarea companiei, de a optimiza costurile operaționale și de a crește profitabilitatea. Aceasta contribuie la extinderea afacerii, simplifică interacțiunea cu clienții și facilitează atragerea de noi clienți.&l;/p&g;&l;p&g;Oferim echipamente și soluții complete pentru automatizarea afacerilor:&l;/p&g;&l;ul&g;&l;li&g;&l;a href=\"/category/echipamente-fiscale\"&g;Echipamente fiscale&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"/category/pospc-specializat\"&g;Echipamente POS&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"/category/scanere-coduri-de-bare\"&g;Scanere de coduri de bare&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"/category/cantare-comerciale\"&g;Cântare comerciale&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"/category/imprimante\"&g;Imprimante&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"/solutii-automatizare-horeca\"&g;Automatizare HoReCa&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"/automatizare-retail\"&g;Automatizare retail&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"/supraveghere-video\"&g;Sisteme de supraveghere video&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"/solutii-sisteme-parcare\"&g;Sisteme de parcare&l;/a&g;&l;/li&g;&l;li&g;&l;a href=\"/panouri-digitale\"&g;Panouri digitale&l;/a&g;&l;/li&g;&l;/ul&g;&l;p&g;Cu ajutorul soluțiilor noastre, puteți îmbunătăți semnificativ activitatea companiei, automatiza o gamă largă de procese operaționale și crește productivitatea.&l;/p&g;&l;p&g;Peste 600 de companii ne-au acordat încrederea lor și se dezvoltă cu succes atât pe piața din Republica Moldova, cât și peste hotarele țării.&l;/p&g;&l;p&g;Suntem un distribuitor exclusiv de echipamente destinate automatizării proceselor de afaceri în Republica Moldova și oferim o gamă completă de servicii pentru implementarea soluțiilor de automatizare și dezvoltarea afacerilor.&l;/p&g;",
    "rows": 14
   }
  },

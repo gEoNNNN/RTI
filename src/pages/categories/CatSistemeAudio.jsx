@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemeAudio() {
@@ -713,123 +714,7 @@ export default function CatSistemeAudio() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <h2 className="ql-align-center">
-                    Sisteme audio pentru magazine si restaurante in Moldova 
-                  </h2>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Sistemul acustic in magazin ajuta la crearea unei atmosfere speciale, la stabilirea ritmului pentru cumparaturi si la crearea unei dispozitii. Echipamentul muzical potrivit va va transforma calatoria obisnuita de cumparaturi intr-o distractie placuta.
-                  </p>
-                  <p>
-                    Sisteme audio pentru magazine in Chisinau si pentru comertul cu amanuntul pot fi configurate pentru spatii comerciale de orice dimensiune - de la un sistem simplu cu muzica de fundal pentru un magazin mic pina la un sistem de notificare a sunetului pentru un centru comercial.
-                  </p>
-                  <p>
-                    Difuzoare simple si difuzoare de tavan pentru magazine in Moldova nu doar vor diversifica cumparaturile pentru clienti, ci vor organiza si munca echipei, in special in zonele comerciale mari.
-                  </p>
-                  <p>
-                    De asemenea, sisteme audio pentru restaurante in Moldova ar trebui sa reproduca discret, dar sa reproduca cu precizie muzica de fundal. Sisteme acustice creeaza un cadru muzical care accentueaza stilul institutiei. Cu ajutorul muzicii, puteti modela un anumit public, starea de spirit si imaginea petrecerii timpului intr-un restaurant sau bar.
-                  </p>
-                  <p>
-                    In astfel de locuri, aspectul fiecarui detaliu al interiorului este extrem de important, asa ca suntem bucurosi sa va oferim difuzoare decorative pentru restaurante in Chisinau, care se vor incadra delicat in designul localului.
-                  </p>
-                  <p>
-                    Pentru verandele sau terasele care isi ofera serviciile pe tot parcursul anului, difuzoare de gradina in Chisinau sunt ideale. Sunt mai fiabile si rezistente la diferite conditii de anturaj. 
-                  </p>
-                  <p>
-                    Puteti cumpara difuzoare de exterior pentru magazine in Moldova pentru orice spatiu. Expertii nostri va vor ajuta sa alegeti numarul necesar de dispozitive de care aveti nevoie pentru a crea atingerea audio finala in localul dvs.
-                  </p>
-                  <p>
-                    Principalul criteriu pentru a alege si cumpara difuzoare pentru magazine in Chisinau nu este volumul sunetului, ci frecventa acestuia. Sunetul muzical si publicitatea nu ar trebui sa fie intruzive si extrem de audibile. Prin urmare, pentru a regla acompaniamentul audio, oferim diverse amplificatoare mixer care sunt proiectate pentru a corecta fluxurile de sunet.
-                  </p>
-                  <p>
-                    Aici puteti procura sisteme audio de la producatori cunoscuti, ce se disting prin calitatea lor unica si pret atractiv. 
-                  </p>
-                  <p>
-                    De asemenea, puteti alege din catalogul nostru supraveghere video IP si echipamente antifurt
-                  </p>
-                  <p>
-                    Noi oferim produse si solutii complexe pentru automatizarea afacerilor:
-                  </p>
-                  <ul>
-                    <li>
-                      <a href="/category/echipamente-fiscale" target="_blank">
-                        Echipamente fiscale
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/pospc-specializat" target="_blank">
-                        Echipamente POS
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/scanere-coduri-de-bare" target="_blank">
-                        Scanere codurilor de bare
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/cantare-comerciale" target="_blank">
-                        Cantare comerciale
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/imprimante" target="_blank">
-                        Imprimante
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/solutii-automatizare-horeca" target="_blank">
-                        Automatizare HoReCa
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/automatizare-retail" target="_blank">
-                        Automatizare retail
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/supraveghere-video" target="_blank">
-                        Sisteme de supraveghere video
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/solutii-sisteme-parcare" target="_blank">
-                        Sisteme de parcare
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/panouri-digitale" target="_blank">
-                        Panouri digitale
-                      </a>
-                    </li>
-                  </ul>
-                  <p>
-                    <br />
-                  </p>
-                  <p className="ql-align-center">
-                    Compania RTI - 
-                    <a href="/" target="_blank">
-                      Automatizarea proceselor de afaceri in Moldova
-                    </a>
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Extinde 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sisteme-audio" />
         </div>
       </app-product-category>
 

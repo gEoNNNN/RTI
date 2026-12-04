@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatEchipamenteIndustrialeAlimentare() {
@@ -672,82 +673,7 @@ export default function CatEchipamenteIndustrialeAlimentare() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <p>
-                    <strong>
-                      Industrial equipment for business automation in Moldova
-                    </strong>
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Industrial equipment for automation in Chisinau is modern digital and analog devices that are designed to improve the efficiency of the enterprise. The main purpose of such industrial equipment is to optimize the costs of managing business processes.
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Our company offers metal detectors for the food industry in Moldova, for plastic production and non-food liquids. Therefore, competent automation allows you to effectively control, operate and monitor the operation of equipment, and also increases cost and production efficiency.
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Industrial metal detectors in Chisinau are designed to detect metal parts in various environments or products. Therefore food metal detectors can be used for more than just food production. Despite their name, they are actively used in:
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    the pharmaceutical industry and the production of medicines;
-                  </p>
-                  <p>
-                    mining industry;
-                  </p>
-                  <p>
-                    woodworking industry;
-                  </p>
-                  <p>
-                    textile industry.
-                  </p>
-                  <p>
-                    Also, our company offers industrial equipment for labels in Moldova - these are professional printers that can work at large industrial facilities - warehouses, and logistics centers, as well as at manufacturing, industrial, trade, and transport enterprises. Production equipment for label printing in Chisinau is characterized by reliability, durability, high printing speed, and high image clarity.
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    The final type of model should be chosen based on your goals, objectives, required productivity, print settings, consumables used - print format, roll diameters, resolution, and so on. Therefore, our company also presents automatic equipment for labels in Moldova.
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    For more than 18 years, we have been helping small and large business owners achieve their most ambitious goals. We are waiting for you so that you can buy production equipment for store automation in Chisinau, as well as other equipment for your business from the best manufacturers. You can also choose from our catalog of wireless and fiscal equipment.
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Company RTI - Automation of business processes in Moldova
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="echipamente-industriale-alimentare" />
         </div>
       </app-product-category>
       </app-product-category>

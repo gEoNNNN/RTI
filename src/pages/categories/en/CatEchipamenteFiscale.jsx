@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatEchipamenteFiscale() {
@@ -192,80 +193,7 @@ export default function CatEchipamenteFiscale() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <h2 className="ql-align-center">
-                    Fiscal equipment for receipts in Moldova
-                  </h2>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Fiscal equipment in Chisinau is a special specific type of equipment for trading. It does not work independently as it is a link in the chain of a complex shopping complex.
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    A fiscal registrar in Moldova is a device with a cash register having a receipt printer and fiscal memory inside. To manage fiscal registrars, a regular computer is required. It is applied in the following areas:
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    retail;
-                  </p>
-                  <p>
-                    services sector;
-                  </p>
-                  <p>
-                    catering;
-                  </p>
-                  <p>
-                    hotel business;
-                  </p>
-                  <p>
-                    trade in gas fuel and oil products.
-                  </p>
-                  <p>
-                    In simpler words, this device can be called a fiscal printer. In Chisinau, only with us, you can find a huge amount of this product. Our experts will help you choose a model that suits your goals and objectives.
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    The printer for fiscal receipts (checks) in Moldova differs from simple cash desks. This device allows you to visualize the data before you knock out a check for the client. They have no memory limits, which allows you to enter a large amount of data. In the course of work, an error is excluded when entering data. The registrar for fiscal checks does not require manual data entry; when scanning a barcode, it independently analyzes information about the cost. This allows you to control the turnover at a distance.
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    You can buy fiscal equipment from us in Chisinau. We offer equipment from the best manufacturers, which is designed for entrepreneurs who want to have control over their income. To make it easier to keep track of turnover and income, all you need to do is purchase a fiscal printer and you can use more of your time on bringing new ideas to life! You can also choose POS computers and production equipment from our catalog.
-                  </p>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Company RTI - Automation of business processes in Moldova!
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="echipamente-fiscale" />
         </div>
       </app-product-category>
       </app-product-category>

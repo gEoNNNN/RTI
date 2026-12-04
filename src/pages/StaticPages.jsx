@@ -3,13 +3,13 @@ import { Link } from 'react-router-dom';
 import { useT, useTo } from '../lang';
 
 // Shared page header matching the original site's page-header/breadcrumb design
-export function PageHeader({ title, crumbs = [] }) {
+export function PageHeader({ title, crumbs = [], containerStyle }) {
   const t = useT();
   const to = useTo();
   return (
     <div className="header">
       <div className="page-header">
-        <div className="page-header__container container">
+        <div className="page-header__container container" style={containerStyle}>
           <div className="page-header__breadcrumb">
             <nav aria-label="breadcrumb">
               <ul className="breadcrumb">

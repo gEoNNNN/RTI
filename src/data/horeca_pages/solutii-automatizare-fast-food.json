@@ -1,0 +1,305 @@
+{
+ "blocks": [
+  {
+   "type": "hero",
+   "title": "Automatizarea unităților de tip fast-food: software și echipamente profesionale",
+   "bgImage": {
+    "path": "public/widgets/files/a367b711-f764-45d2-b528-f5b2a93c03d7.jpg"
+   },
+   "overlay": "linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 108.24%)",
+   "links": [
+    {
+     "name": "Program de gestiune",
+     "value": "2",
+     "type": "SCROLL"
+    },
+    {
+     "name": "Echipamente",
+     "value": "4",
+     "type": "SCROLL"
+    },
+    {
+     "name": "Mentenanță și suport tehnic",
+     "value": "6",
+     "type": "SCROLL"
+    }
+   ]
+  },
+  {
+   "type": "breadcrumbs",
+   "items": [
+    {
+     "title": "Pagina principală",
+     "link": "/"
+    },
+    {
+     "title": "Soluții"
+    },
+    {
+     "title": "Automatizare HoReCa",
+     "link": "/solutii-automatizare-horeca"
+    },
+    {
+     "title": "Fast-food"
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "title": "<h1>Sisteme POS pentru fast-food</h1>",
+   "description": "<p>Sistemul POS Syrve pentru fast-food vă oferă instrumentele necesare pentru procesarea rapidă a comenzilor, eficientizarea activității zilnice și dezvoltarea afacerii dumneavoastră în domeniul restaurantelor cu servire rapidă (Quick Service Restaurants – QSR).</p><p>Reduceți timpul de așteptare al clienților, optimizați procesul de preluare a comenzilor și gestionarea activității din bucătărie, monitorizați comenzile la pachet și cele pentru livrare, îmbunătățiți experiența clienților și creați condiții favorabile pentru creșterea vânzărilor.</p>",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=hbPs-uHEezg",
+    "image": {
+     "path": "public/widgets/files/2bd8c319-2f78-402a-b732-b3692e05d099.png"
+    }
+   }
+  },
+  {
+   "type": "offers",
+   "button": {
+    "text": "Trimiteți o cerere",
+    "link": "/contacte"
+   },
+   "information": [
+    {
+     "number": "−50%",
+     "title": "Ofertă specială: reducere de 50% la trecerea de la un alt software",
+     "description": "Treceți la Syrve și beneficiați de o reducere de 50%. Software și echipamente profesionale pentru sectorul HoReCa, care vă permit să monitorizați în timp real consumul de produse, costurile de producție, veniturile și activitatea personalului."
+    },
+    {
+     "title": "Mai puține pierderi, mai mult profit",
+     "description": "Automatizarea cu Syrve contribuie la reducerea pierderilor, optimizarea consumului de materii prime și îmbunătățirea rentabilității afacerii. Aveți acces la informații actualizate despre situația afacerii în fiecare zi, nu doar la sfârșitul lunii."
+    },
+    {
+     "title": "Tot ce aveți nevoie pentru gestionarea eficientă a unei unități de tip fast-food",
+     "description": "Prognoze bazate pe inteligență artificială, rapoarte detaliate, gestionarea comenzilor către furnizori, administrarea livrărilor și asistență tehnică 24/7, în funcție de abonamentul și serviciile contractate.<br>Abonamente începând de la 39 €/lună."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "Software-ul Syrve",
+   "description": "Syrve este un sistem integrat de management și planificare a resurselor întreprinderii (ERP), conceput special pentru automatizarea proceselor operaționale și a evidenței de gestiune în restaurante, baruri, cafenele, unități de tip fast-food și unități specializate în livrarea preparatelor culinare.",
+   "disclaimer": "Prețurile abonamentelor prezentate mai sus sunt exprimate în euro și nu includ TVA.",
+   "packages": [
+    {
+     "title": "Basic",
+     "description": "Soluție de automatizare pentru afacerile mici din domeniul HoReCa.",
+     "price": "39 €/lună",
+     "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+    },
+    {
+     "title": "Professional",
+     "description": "Funcționalități avansate pentru gestionarea eficientă a afacerilor din domeniul HoReCa.",
+     "price": "59 €/lună",
+     "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+    },
+    {
+     "title": "Enterprise",
+     "description": "Soluție complexă pentru rețelele și lanțurile mari de restaurante și unități de tip fast-food.",
+     "price": "89 €/lună",
+     "content": "<ul><li>Asistență tehnică de nivel BASIC;</li><li>Preț per punct de vânzare (POS)*.</li></ul>"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Etapele de implementare a soluției de automatizare",
+   "cards": [
+    {
+     "image": {
+      "path": "public/widgets/files/b5f5a617-f874-4aee-96f2-e563b2a571aa.png"
+     },
+     "title": "Planificăm",
+     "description": "Planificăm proiectul în funcție de specificul afacerii dumneavoastră, identificăm necesitățile de automatizare, stabilim detaliile implementării și semnăm contractul."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/c9e89176-062d-4cfa-a2e2-c2255081b4c3.svg"
+     },
+     "title": "Implementăm",
+     "description": "Instalăm și configurăm echipamentele profesionale, implementăm software-ul Syrve și instruim personalul pentru utilizarea eficientă a sistemului."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/6574c7ce-b953-4dfa-bdfe-90cc2ce1ae96.svg"
+     },
+     "title": "Lansăm",
+     "description": "În ziua deschiderii, specialiștii noștri oferă asistență personalului, contribuind la reducerea erorilor operaționale și facilitând utilizarea corectă a sistemului."
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/7b36ce37-e33b-4f00-ab2e-2d5c75f474ac.svg"
+     },
+     "title": "Oferim suport continuu",
+     "description": "După deschidere, vă oferim servicii de mentenanță, instruire suplimentară a personalului, consultanță și asistență tehnică pentru soluțiile implementate."
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "title": "Automatizarea începe cu software-ul de gestiune Syrve",
+   "description": "<p>Sistemul Syrve integrează module și instrumente care conectează toate departamentele unei unități de tip fast-food într-o platformă unitară de management.</p><p>Syrve permite monitorizarea și gestionarea centralizată a proceselor operaționale, de la preluarea comenzilor și evidența stocurilor până la analiza performanței financiare, planificarea achizițiilor și optimizarea activității.</p><p>În funcție de abonamentul selectat și modulele implementate, sistemul poate oferi următoarele funcționalități:</p><ul><li>Preluarea și procesarea rapidă a comenzilor;</li><li>Gestionarea vânzărilor și a încasărilor;</li><li>Administrarea meniurilor și a prețurilor;</li><li>Configurarea meniurilor combinate și a ofertelor promoționale;</li><li>Transmiterea automată a comenzilor către bucătărie;</li><li>Monitorizarea etapelor de preparare a comenzilor;</li><li>Gestionarea comenzilor la pachet și pentru livrare;</li><li>Integrarea cu chioșcurile de autoservire compatibile;</li><li>Evidența stocurilor și a consumului de materii prime;</li><li>Gestionarea rețetelor și a fișelor tehnologice;</li><li>Calcularea costurilor de producție ale preparatelor;</li><li>Gestionarea achizițiilor și a relațiilor cu furnizorii;</li><li>Generarea rapoartelor privind profitul și pierderile (P&amp;L – Profit and Loss);</li><li>Monitorizarea fluxului de numerar (Cash Flow);</li><li>Prognozarea vânzărilor și a necesarului de aprovizionare;</li><li>Monitorizarea activității de la distanță.</li></ul><p>Prin implementarea software-ului Syrve, puteți eficientiza activitatea personalului, reduce erorile operaționale și lua decizii de management pe baza datelor actualizate.</p>",
+   "image": {
+    "path": "public/widgets/files/2c75f040-0418-4cc9-9f99-a2736d94470b.jpg"
+   }
+  },
+  {
+   "type": "products",
+   "title": "Echipamente profesionale pentru automatizarea unităților de tip fast-food",
+   "description": "Mai jos puteți consulta principalele echipamente necesare automatizării unei unități de tip fast-food.<br>Acestea sunt concepute pentru a răspunde cerințelor specifice de exploatare din domeniul HoReCa și, în funcție de model, pot oferi rezistență sporită la vărsarea accidentală a lichidelor, șocuri mecanice, praf, murdărie și temperaturi ridicate.<br>Vă punem la dispoziție echipamente profesionale cu garanție dublă, care și-au demonstrat fiabilitatea și eficiența în timp.",
+   "products": [
+    {
+     "image": {
+      "path": "public/widgets/files/cda51cca-123e-4f88-bbf4-69aa3c4cc9a5.png"
+     },
+     "title": "Terminale POS",
+     "description": "Gamă variată de terminale POS profesionale, echipate cu ecrane tactile sau monitoare LCD cu iluminare LED, destinate procesării rapide a comenzilor și gestionării vânzărilor, inclusiv în perioadele aglomerate.",
+     "target": {
+      "text": "Mai multe",
+      "url": "/category/sistem-pos"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/2da4615e-e655-437b-9ddd-6027b2272e82.jpg"
+     },
+     "title": "Imprimante termice",
+     "description": "Imprimante termice cu lățimea hârtiei de 57 sau 80 mm, destinate imprimării comenzilor în bucătării, baruri și alte zone de preparare.",
+     "target": {
+      "text": "Mai multe",
+      "url": "/category/imprimante-termice"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/af336c99-7791-4d3f-b533-02cc660dc484.jpg"
+     },
+     "title": "Imprimante fiscale",
+     "description": "Imprimante fiscale profesionale pentru înregistrarea operațiunilor comerciale și emiterea bonurilor fiscale, în conformitate cu cerințele legale aplicabile.",
+     "target": {
+      "text": "Mai multe",
+      "url": "/category/echipamente-fiscale"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/77a7a0d4-1774-443d-9e14-d077dcd9bf4f.jpg"
+     },
+     "title": "Sertare de bani",
+     "description": "Sertare de bani profesionale, cu compartimente configurabile pentru bancnote și monede și mecanisme de deschidere electronică, destinate gestionării eficiente a încasărilor în numerar.",
+     "target": {
+      "text": "Mai multe",
+      "url": "/product/sertar-de-bani-hs-410a"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/04b8755c-dd31-40bb-b1d9-7a467ea6a1cb.jpg"
+     },
+     "title": "Afișaje electronice pentru gestionarea comenzilor",
+     "description": "<p>Ecrane digitale destinate afișării numerelor comenzilor și a stadiului de pregătire a acestora.</p><p>Acestea permit clienților să urmărească stadiul comenzilor în timp real, contribuind la organizarea fluxului de servire și reducerea aglomerației în zona de ridicare a comenzilor.</p>",
+     "target": {
+      "text": "Mai multe",
+      "url": "/category/display-client-pos"
+     }
+    },
+    {
+     "image": {
+      "path": "public/widgets/files/919fae54-d36a-4d60-a2a4-17da9e077fa0.jpg"
+     },
+     "title": "Chioșcuri de autoservire (Self-Order)",
+     "description": "<p>Chioșcurile de autoservire permit clienților să consulte meniul digital, să selecteze și să personalizeze produsele, să plaseze comenzile și, în funcție de configurație, să efectueze plățile fără intervenția directă a personalului.</p><p>Implementarea sistemelor Self-Order contribuie la reducerea timpului de așteptare, optimizarea volumului de muncă al personalului și îmbunătățirea experienței clienților.</p>",
+     "target": {
+      "text": "Mai multe",
+      "url": "/category/sistem-pos"
+     }
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "title": "Suport și asistență la lansarea și gestionarea proiectului",
+   "description": "<p>Specialiștii companiei RTI dispun de experiența necesară pentru implementarea proiectelor de automatizare în domeniul HoReCa, indiferent de dimensiunea și complexitatea afacerii.</p><p>Vă oferim asistență pe parcursul etapelor de implementare, de la selectarea echipamentelor și configurarea software-ului Syrve până la lansarea și utilizarea sistemului.</p><p>Echipa noastră organizează cursuri de instruire a personalului, care includ atât pregătire teoretică, cât și exerciții practice, precum și consultanță privind utilizarea funcționalităților sistemului.</p>",
+   "image": {
+    "path": "public/widgets/files/e2201aea-e2e0-43d6-94b4-912dc3876628.jpg"
+   }
+  },
+  {
+   "type": "banner",
+   "title": "Suport tehnic și mentenanță",
+   "description": "<p>Atât soluțiile software, cât și echipamentele profesionale necesită întreținere și asistență tehnică periodică.</p><p>Specialiștii calificați ai centrului nostru de service și ai departamentului de suport tehnic vă oferă asistența necesară pentru menținerea funcționării corespunzătoare a sistemului de automatizare după lansarea proiectului.</p><p>Serviciile noastre includ consultanță tehnică, configurarea echipamentelor și a software-ului, diagnosticarea și remedierea defecțiunilor, mentenanță periodică și suport la distanță.</p>",
+   "image": {
+    "path": "public/widgets/files/f5cc9cd4-7211-4b9c-b379-3728350d2a86.jpg"
+   }
+  },
+  {
+   "type": "logos",
+   "images": [
+    {
+     "path": "public/widgets/files/7eac0cea-58c0-4fa4-bfd9-e1d2890e0a4a.png"
+    },
+    {
+     "path": "public/widgets/files/cd0ea634-d886-479a-88b4-5d325c45bb46.png"
+    },
+    {
+     "path": "public/widgets/files/5a538171-bdb6-4980-81a9-ba76ef5ec3ef.png"
+    },
+    {
+     "path": "public/widgets/files/757fa8ea-35db-41d6-9c87-b853b1ac218b.png"
+    },
+    {
+     "path": "public/widgets/files/e5123641-6def-4b7e-87ba-bb74bceb0c4a.png"
+    },
+    {
+     "path": "public/widgets/files/4e6043bd-0b26-43ea-98db-f2423a7d8d94.png"
+    },
+    {
+     "path": "public/widgets/files/c2848d74-0ae9-4cd8-a0e1-87d84c30f0c9.png"
+    },
+    {
+     "path": "public/widgets/files/3606eb19-c9ee-40c1-a910-c7f782b0361e.png"
+    },
+    {
+     "path": "public/widgets/files/cb235d48-ecc5-4639-8c77-b4e4b652f80f.png"
+    },
+    {
+     "path": "public/widgets/files/4953588b-2fd7-4ce4-bba2-42a0c75616d6.png"
+    },
+    {
+     "path": "public/widgets/files/7bbd37da-2524-4a5e-8f5a-6582d1601cad.png"
+    },
+    {
+     "path": "public/widgets/files/3e0f190b-0350-459e-835f-3afafdd9fed2.png"
+    },
+    {
+     "path": "public/widgets/files/886942fe-c210-4a76-95e9-49977d804b45.png"
+    },
+    {
+     "path": "public/widgets/files/f9ce1baf-7750-4804-8203-304f5ab68813.png"
+    },
+    {
+     "path": "public/widgets/files/52ad84e8-9a25-4644-af60-b6fdc49c1530.png"
+    },
+    {
+     "path": "public/widgets/files/351baed9-c59d-48f3-8e64-b2ace3460131.png"
+    },
+    {
+     "path": "public/widgets/files/c7a79169-c112-4dc8-a076-b581687e20dd.png"
+    },
+    {
+     "path": "public/widgets/files/9f792f5f-af4c-4084-a432-3f3a5a39d062.png"
+    },
+    {
+     "path": "public/widgets/files/b664f544-5e56-4f0b-a0be-5c6eaeaec0e5.png"
+    }
+   ]
+  },
+  {
+   "type": "ctaText",
+   "title": "300 de proiecte realizate",
+   "description": "Descoperiți experiența clienților RTI și beneficiile utilizării soluțiilor noastre de automatizare în domeniul HoReCa.<br>Vă invităm să urmăriți materialul video dedicat proiectelor implementate și experienței clienților noștri."
+  }
+ ]
+}

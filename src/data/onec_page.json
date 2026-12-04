@@ -1,6 +1,6 @@
 {
  "Page header widget 1C Soft": {
-  "title": "Preturi soft",
+  "title": "Prețuri soft",
   "bgImage": {
    "mimetype": "image/png",
    "path": "public/widgets/files/181e45e9-f758-4c3d-917b-c909b25b0ea4.png"
@@ -14,36 +14,36 @@
     "link": "/"
    },
    {
-    "title": "Preturi soft 1C",
+    "title": "Prețuri soft 1C",
     "link": "/"
    }
   ]
  },
  "1C price box widget": {
   "title": "Software 1C",
-  "description": "O combinatie intre platforma 1C si o solutie de aplicatie (Configuratie), un produs conceput pentru automatizarea intreprinderilor.",
-  "disclaimer": "* Preturile pachetelor de mai sus sunt afisate în MDL si cu TVA inclus.",
+  "description": "O combinație între platforma 1C și o soluție de aplicație (Configurație), un produs conceput pentru automatizarea întreprinderilor.",
+  "disclaimer": "* Prețurile pachetelor de mai sus sunt afișate în MDL și cu TVA inclus.",
   "oneTimePayment": true,
   "packages": [
    {
     "title": "1C:Contabilitate",
     "price": "7800 MDL",
-    "content": "<p>Destinata pentru automatizarea evidentei contabile, inclusiv pentru pregatirea darilor de seama obligatorii."
+    "content": "<p>Destinată pentru automatizarea evidenței contabile, inclusiv pentru pregătirea dărilor de seamă obligatorii."
    },
    {
     "title": "1C:Gestiune comert",
     "price": "11800 MDL",
-    "content": "<p>Solutioneaza in mod complex si eficient sarcinile evidentei de gestiune si operativa, analizei si planificarii.</p>"
+    "content": "<p>Soluționează în mod complex și eficient sarcinile evidenței de gestiune și operative, ale analizei și planificării.</p>"
    },
    {
     "title": "1C:Comert cu amanuntul",
     "price": "7800 MDL",
-    "content": "<p>Asigura inregistrarea operatiunilor cu marfurile in sectiunea grupurilor de marfuri, magazinelor, depozitelor, etc.</p>"
+    "content": "<p>Asigură înregistrarea operațiunilor cu mărfurile în secțiunea grupurilor de mărfuri, magazinelor, depozitelor etc.</p>"
    },
    {
     "title": "1C:Gestiune companie",
     "price": "10500 MDL",
-    "content": "<p> Mareste eficienta activitatii companiei, datorita unui spectru vast  de instrumente pentru o administrare eminenta. </p>"
+    "content": "<p> Mărește eficiența activității companiei, datorită unui spectru vast de instrumente pentru o administrare eminentă. </p>"
    }
   ]
  },
@@ -54,7 +54,7 @@
   }
  },
  "Title container 1C before feature items": {
-  "title": "Descopera toate licentele incluse"
+  "title": "Descoperă toate licențele incluse"
  },
  "Empty Space 1C after Title": {
   "height": {
@@ -66,31 +66,31 @@
   "features": [
    {
     "numbers": "1",
-    "text": "Licenta client pentru <br>1 loc de munca"
+    "text": "Licență client pentru <br>1 loc de muncă"
    },
    {
     "numbers": "5",
-    "text": "Licenta client pentru<br>5 locuri de munca"
+    "text": "Licență client pentru<br>5 locuri de muncă"
    },
    {
     "numbers": "10",
-    "text": "Licenta client pentru<br>10 locuri de munca"
+    "text": "Licență client pentru<br>10 locuri de muncă"
    },
    {
     "numbers": "50",
-    "text": "Licenta client pentru<br>50 locuri de munca"
+    "text": "Licență client pentru<br>50 locuri de muncă"
    },
    {
     "numbers": "100",
-    "text": "Licenta client pentru<br>100 locuri de munca"
+    "text": "Licență client pentru<br>100 locuri de muncă"
    },
    {
     "numbers": "x32",
-    "text": "Licenta server"
+    "text": "Licență server"
    },
    {
     "numbers": "x64 x84",
-    "text": "Licenta server"
+    "text": "Licență server"
    },
    {
     "numbers": "5",
@@ -105,7 +105,7 @@
   }
  },
  "Paragraph container 1C page after Title": {
-  "paragraph": "<p>Licentele client sunt folosite pentru a extinde numarul de locuri de munca. Acestea acorda utilizatorului posibilitatea de a lucra cu orice numar de solutii de aplicatie si ofera acces la platforma 1C:Enterprise 8, care este aceeasi pentru toate solutiile.</p>"
+  "paragraph": "<p>Licențele client sunt folosite pentru a extinde numărul de locuri de muncă. Acestea acordă utilizatorului posibilitatea de a lucra cu orice număr de soluții de aplicație și oferă acces la platforma 1C:Enterprise 8, care este aceeași pentru toate soluțiile.</p>"
  },
  "Empty Space bottom": {
   "height": {

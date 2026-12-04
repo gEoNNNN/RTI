@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemAntifurt() {
@@ -727,112 +728,7 @@ export default function CatSistemAntifurt() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <h2 className="ql-align-center">
-                    Echipamente antifurt si sisteme EAS in Moldova
-                  </h2>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Din pacate, in fiecare zi proprietarii de afaceri si oamenii obisnuiti se confrunta cu astfel de incidente neplacute precum furtul. Conform statisticilor, ponderea bunurilor furate scade de la 1 la 3% din profiturile magazinului.
-                  </p>
-                  <p>
-                    Sisteme EAS in Chisinau sunt o gama intreaga de echipamente: etichete, senzori diferiti, detectoare si multe altele.
-                  </p>
-                  <p>
-                    Echipamente antifurt in Moldova este una dintre primele achizitii de la proprietarii de afaceri. Utilizarea dispozitivelor antifurt aduce, de asemenea, beneficii personalului si clientilor. De exemplu, instalind etichete antifurt in Chisinau pentru fiecare produs, puteti deschide in siguranta accesul complet la acestea pentru cumparatori, ceea ce le va permite sa se familiarizeze mai bine cu sortimentul prezentat si sa faciliteze alegerea lucrului necesar.
-                  </p>
-                  <p>
-                    Exista de asemenea, o nevoie de dezactivatoare EAS in Moldova, care va permit sa indepartati rapid si cu atentie senzorul de pe orice produs. In cazul detectarii neplacute a unui incident de furt, detectoare impotriva furtului pot facilita munca unui agent de paza. Astfel de senzori sunt folositi nu numai in magazine, ci sunt populari printre agentii de paza din baruri, cluburi de noapte si centre de jocuri.
-                  </p>
-                  <p>
-                    Cel mai popular sistem care poate fi gasit in fiecare magazin este cadru antifurt in Chisinau. Acestea sunt instalate la iesirea din magazin sau chiar langa case de marcat. Aceste sisteme au un nivel foarte ridicat de protectie, detecteaza mai mult de 95% din etichete care pot fi transportate prin ele.
-                  </p>
-                  <p>
-                    Puteti cumpara sisteme antifurt in Moldova - senzori, decapanti si multe altele de la RTI. Va vom ajuta cu alegerea voastra, vom lua in considerare toate caracteristicile afacerii dvs. si va vom raspunde la toate intrebarile. Va vom ajuta sa selectati dispozitivele de diferite dimensiuni si configuratii de care aveti nevoie, precum si sa va oferim instalarea. De asemenea, puteti alege din catalogul nostru difuzoare decorative si sisteme anti-incendiu.
-                  </p>
-                  <p>
-                    Noi oferim produse si solutii complexe pentru automatizarea afacerilor:
-                  </p>
-                  <ul>
-                    <li>
-                      <a href="/category/echipamente-fiscale" target="_blank">
-                        Echipamente fiscale
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/pospc-specializat" target="_blank">
-                        Echipamente POS
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/scanere-coduri-de-bare" target="_blank">
-                        Scanere codurilor de bare
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/cantare-comerciale" target="_blank">
-                        Cantare comerciale
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/imprimante" target="_blank">
-                        Imprimante
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/solutii-automatizare-horeca" target="_blank">
-                        Automatizare HoReCa
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/automatizare-retail" target="_blank">
-                        Automatizare retail
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/supraveghere-video" target="_blank">
-                        Sisteme de supraveghere video
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/solutii-sisteme-parcare" target="_blank">
-                        Sisteme de parcare
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/panouri-digitale" target="_blank">
-                        Panouri digitale
-                      </a>
-                    </li>
-                  </ul>
-                  <p>
-                    <br />
-                  </p>
-                  <p className="ql-align-center">
-                    Compania RTI - 
-                    <a href="/" target="_blank">
-                      Automatizarea proceselor de afaceri in Moldova
-                    </a>
-                    .
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Extinde 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sistem-antifurt" />
         </div>
       </app-product-category>
 

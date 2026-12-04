@@ -34,12 +34,6 @@
     "link": "/panouri-digitale",
     "icon": "public/menu/icons/20f5a33f-2ea3-4c38-b207-ff1180bae47b.svg",
     "activeIcon": "public/menu/icons/94fb9b42-bb0f-4443-96b1-3cf88d49be89.svg"
-   },
-   {
-    "title": "iiko - soft",
-    "link": "iiko-soft-de-gestiune-horeca",
-    "icon": "public/menu/icons/274b49c8-636e-4c5e-a8aa-d57f7aeaecbc.svg",
-    "activeIcon": "public/menu/icons/e61f3952-9cc6-44f5-add8-9613871ea2de.svg"
    }
   ]
  },

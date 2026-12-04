@@ -177,7 +177,7 @@ export function Entrust({ data = entrust }) {
             <div className="icon-decorator">
               <img alt="Icon decorator" src="/images/red-leave.e9efb.svg" />
             </div>
-            <div className="slideContent">
+            <div className="slideContent" key={idx}>
               <div className="row">
                 <div className="col-lg-5">
                   <div className="left-side">
@@ -375,7 +375,7 @@ export function Partners({ data = partners }) {
                   className="partnersTrack"
                   style={{
                     transform: `translateX(-${start * itemW}px)`,
-                    transition: animate ? 'transform 0.5s ease' : 'none',
+                    transition: animate ? 'transform 0.45s var(--ease-out)' : 'none',
                   }}
                 >
                   {[...list, ...list].map((p, i) => (
@@ -400,7 +400,6 @@ function DualWidget({ left = dualLeft, right = dualRight }) {
   const media = (right && right.media) || [];
   const footer = (right && right.footer_item) || [];
   const [mi, setMi] = useState(0);
-  const [mAnim, setMAnim] = useState(true);
   const [fi, setFi] = useState(0);
   const mWrapRef = useRef(null);
   const [mW, setMW] = useState(560);
@@ -428,12 +427,9 @@ function DualWidget({ left = dualLeft, right = dualRight }) {
   }, [footer.length]);
 
   useEffect(() => {
-    if (mi >= media.length && media.length > 0) {
-      setMAnim(false);
-      setMi(0);
-      const raf = requestAnimationFrame(() => requestAnimationFrame(() => setMAnim(true)));
-      return () => cancelAnimationFrame(raf);
-    }
+    // the media list is doubled, so offset media.length shows the same logos
+    // as offset 0 — wrap back there for a seamless loop
+    if (mi >= media.length && media.length > 0) setMi(0);
   }, [mi, media.length]);
 
   const f = footer[fi];
@@ -477,6 +473,7 @@ function DualWidget({ left = dualLeft, right = dualRight }) {
                   <div className="body">
                     <div className="carousel-media">
                       <div className="mediaTrackWrap" ref={mWrapRef} style={{ overflow: 'hidden' }}>
+                        <div className="carouselMediaReveal" key={mi}>
                         <div
                           className="mediaTrack"
                           style={{
@@ -484,7 +481,6 @@ function DualWidget({ left = dualLeft, right = dualRight }) {
                             flexWrap: 'nowrap',
                             width: 'max-content',
                             transform: `translateX(-${mi * mItemW}px)`,
-                            transition: mAnim ? 'transform 0.5s ease' : 'none',
                           }}
                         >
                           {[...media, ...media].map((m, i) => (
@@ -501,14 +497,21 @@ function DualWidget({ left = dualLeft, right = dualRight }) {
                             </div>
                           ))}
                         </div>
+                        </div>
                       </div>
                     </div>
                   </div>
                   <div className="footer">
                     {f && (
                       <div className="meta footerSlide" key={fi} style={{ display: 'flex', alignItems: 'center', width: '100%' }}>
-                        {f.image && <img alt="" src={imgUrl(f.image.path)} style={{ marginRight: 27, maxHeight: 60, width: 'auto' }} />}
-                        <h4 style={{ margin: 0, flex: 1, fontSize: 14, lineHeight: '22px', color: '#464646', fontWeight: 400 }} dangerouslySetInnerHTML={{ __html: richText(f.image_description) }} />
+                        {f.image && (
+                          <img
+                            alt=""
+                            src={imgUrl(f.image.path)}
+                            style={{ flex: 'none', width: 118, height: 50, marginRight: 18, objectFit: 'contain', objectPosition: 'left center' }}
+                          />
+                        )}
+                        <h4 style={{ margin: 0, flex: 1, minWidth: 0, fontSize: 15, lineHeight: '24px', color: '#464646', fontWeight: 400 }} dangerouslySetInnerHTML={{ __html: richText(f.image_description).replace(/<br\s*\/?>/gi, ' ') }} />
                         <div className="carousel-arrow" onClick={() => setFi((fi + 1) % footer.length)} role="button" tabIndex="0" style={{ flex: 'none', cursor: 'pointer', opacity: 0.4 }}>
                           <Chevron dir="right" />
                         </div>

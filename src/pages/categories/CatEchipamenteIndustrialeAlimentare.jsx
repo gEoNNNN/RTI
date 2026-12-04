@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatEchipamenteIndustrialeAlimentare() {
@@ -672,125 +673,7 @@ export default function CatEchipamenteIndustrialeAlimentare() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <h2 className="ql-align-center">
-                    Echipamente industriale pentru automatizarea afacerilor in Moldova
-                  </h2>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Echipamente industriale pentru automatizare in Chisinau sunt dispozitive digitale si analogice moderne care sunt concepute pentru a imbunatati eficienta intreprinderilor. Scopul principal al unor astfel de echipamente industriale este optimizarea costurilor de gestionare a proceselor de afaceri.
-                  </p>
-                  <p>
-                    Compania noastra ofera detectoare de metal pentru industria alimentara in Moldova, pentru industria plasticului si lichide nealimentare. Prin urmare, automatizarea competenta va permite sa controlati eficient, sa operati si sa monitorizati functionarea echipamentelor si, de asemenea, creste costul si eficienta productiei.
-                  </p>
-                  <p>
-                    Detectoare de metal pentru producere in Chisinau sunt concepute pentru a detecta piese metalice in diverse medii sau produse. Acestea sunt utilizate in mod activ si in altele domenii precum ar fi:
-                  </p>
-                  <ul>
-                    <li>
-                      Industria farmaceutica si productia de medicamente
-                    </li>
-                    <li>
-                      Industria miniera
-                    </li>
-                    <li>
-                      Productia de prelucrare a lemnului
-                    </li>
-                    <li>
-                      Industria textila
-                    </li>
-                  </ul>
-                  <p>
-                    De asemenea, compania noastra ofera echipamente industriale pentru etichete in Moldova - acestea sunt imprimante profesionale capabile sa lucreze la mari instalatii industriale - depozite si centre logistice, precum si intreprinderi de productie, industriale, comerciale si de transport. Echipamentele de producere pentru imprimarea etichetelor in Chisinau se distinge prin fiabilitate, durabilitate, viteza mare de imprimare si definitie ridicata a imaginii.
-                  </p>
-                  <p>
-                    Tipul final de model trebuie ales in functie de obiectivele, sarcinile, performanta necesara, parametrii de imprimare, consumabilele utilizate - formatul de imprimare, diametrul rolelor, rezolutia si asa mai departe. Prin urmare, compania noastra prezinta si echipamente automate pentru etichete in Moldova.
-                  </p>
-                  <p>
-                    De mai bine de 18 ani ajutam proprietarii de afaceri mici si mari in implementarea celor mai ambitioase sarcini. Va asteptam pentru a putea cumpara echipamente de producere pentru automatizare de magazine, precum si alte echipamente pentru afacerea dvs. de la cei mai buni producatori! De asemenea, puteti alege din catalogul nostru echipamente wireless si fiscale.
-                  </p>
-                  <p>
-                    Noi oferim produse si solutii complexe pentru automatizarea afacerilor:
-                  </p>
-                  <ul>
-                    <li>
-                      <a href="https://rti.md/category/echipamente-fiscale" target="_blank">
-                        Echipamente fiscale
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/category/pospc-specializat" target="_blank">
-                        Echipamente POS
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/scanere-coduri-de-bare" target="_blank">
-                        Scanere codurilor de bare
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/category/cantare-comerciale" target="_blank">
-                        Cantare comerciale
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/category/imprimante" target="_blank">
-                        Imprimante
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/solutii-automatizare-horeca" target="_blank">
-                        Automatizare HoReCa
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/automatizare-retail" target="_blank">
-                        Automatizare retail
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/supraveghere-video" target="_blank">
-                        Sisteme de supraveghere video
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/sisteme-de-parcare" target="_blank">
-                        Sisteme de parcare
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/panouri-digitale" target="_blank">
-                        Panouri digitale
-                      </a>
-                    </li>
-                  </ul>
-                  <p>
-                    <br />
-                  </p>
-                  <p className="ql-align-center">
-                    Compania RTI - 
-                    <a href="https://rti.md/" target="_blank">
-                      Automatizarea proceselor de afaceri in Moldova
-                    </a>
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Extinde 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="echipamente-industriale-alimentare" />
         </div>
       </app-product-category>
       </app-product-category>

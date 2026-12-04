@@ -1,0 +1,437 @@
+{
+ "hero": {
+  "title": "Software and equipment for restaurant automation",
+  "description": "Professional solutions for automating restaurants, cafés, bars, canteens and fast-food units.<br>We provide complete business automation services for HoReCa — from preparing the venue for opening and implementing software and hardware solutions to technical assistance and maintenance.",
+  "bgImage": {
+   "path": "public/images/Modern Restaurant POS Device Display.png"
+  }
+ },
+ "solutions": {
+  "slides": [
+   {
+    "image": {
+     "path": "public/widgets/files/4f97ce99-f445-4289-8c70-919addc9996e.jpg"
+    },
+    "label": "Restaurant",
+    "target": {
+     "url": "/solutii-horeca-restaurant"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/75085013-09ae-4862-befe-5c2859c10445.jpg"
+    },
+    "label": "Café",
+    "target": {
+     "url": "/solutii-horeca-cafenea"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/4adf268d-0fa1-4a10-bafb-565843da591e.jpg"
+    },
+    "label": "Bar",
+    "target": {
+     "url": "/solutii-horeca-bar"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/1086b844-1794-41aa-83fb-569fb5d4f49a.jpg"
+    },
+    "label": "Fast Food",
+    "target": {
+     "url": "/solutii-automatizare-fast-food"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/b4c05c20-e7e8-4ed3-a2a9-7d11e5be68f9.jpg"
+    },
+    "label": "Event hall",
+    "target": {
+     "url": "/solutii-horeca-sala-de-evenimente"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/3e22183c-567d-4a90-9637-5138b3bda1ef.jpg"
+    },
+    "label": "Delivery",
+    "target": {
+     "url": "/solutii-horeca-livrare"
+    }
+   }
+  ]
+ },
+ "entrust": {
+  "title": "Over 300 completed projects",
+  "description": "Discover the experience of RTI clients and the benefits of using our automation solutions in the HoReCa sector.",
+  "slides": [
+   {
+    "image": {
+     "path": "public/widgets/files/0442f173-02ea-4383-a37e-f5a30cebdc92.png"
+    },
+    "description": "RTI provided us with complete solutions to streamline the management and control processes of the DRAFT beer chain. Today it is very important to be able to track all business activities online. This allows us to be ready to react to any changes and to manage the chain efficiently from a distance. I recommend RTI's services to everyone...",
+    "author": "Zaitev Roman",
+    "job": "Commercial Director",
+    "company": "DRAFT beer chain",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=6hZerpOQGKw",
+     "image": {
+      "path": "public/widgets/files/03703f30-f89c-4e7d-9f5d-0d5766c5216d.png"
+     }
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/3d2f136d-4302-40de-9093-b49f08e117e9.png"
+    },
+    "description": "Thanks to the business process management system implemented by RTI, which includes equipment and software, our pastry chain achieves the best results in finance and management.",
+    "author": "Dmitrii Bucicov",
+    "job": "Co-founder of the Covrigo pastry chain",
+    "company": "Covrigo",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=M3LiHbD9uI4",
+     "image": {
+      "path": "public/widgets/files/1e8169fb-26f5-4550-b487-2bb9892943fb.png"
+     }
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/b5166e4e-03c0-4083-ac71-0ac361431211.png"
+    },
+    "description": "We have been working with RTI since the launch of the business. We are very pleased with our collaboration. I confidently recommend RTI's services to all companies active in the restaurant and hotel industry.",
+    "author": "Mihai Tanase",
+    "job": "General Director",
+    "company": "BERD'S Hotel",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=DOvqtWMoZ_U",
+     "image": {
+      "path": "public/widgets/files/61fe16f8-d4b6-4ff3-838f-b701c1271f9d.png"
+     }
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/cb5a097d-89ad-461c-b71f-05d0052c9c36.png"
+    },
+    "description": "For 10 years we have had a beautiful collaboration with RTI. During this period we launched many projects, the latest being Gourmet Fourchette. Our cooperation consists in the supply and installation of fiscal equipment, scales and IT networks. I confidently recommend RTI to all economic agents in the Republic of Moldova.",
+    "author": "Adrian Lazarencu",
+    "job": "General Director of the store chain",
+    "company": "Fourchette",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=uSTHbXbwI2I",
+     "image": {
+      "path": "public/widgets/files/23fe3bc7-0bff-465d-8e8b-0638f1dd6d3e.jpg"
+     }
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/239879b5-3e1b-41a1-b321-dc6fd4cc3bf8.jpg"
+    },
+    "description": "Black Rabbit restaurant chose an integrated management solution because it is an all-in-one program that brings sales, purchases and all reports into a single system. All financial operations and accounting are centralised.",
+    "author": "Ecaterina Zidu",
+    "job": "Manager",
+    "company": "Black Rabbit Gastro-Burrow",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=iUUP_nweJ5k",
+     "image": {
+      "path": "public/widgets/files/5a4beb38-5b90-4f2c-b91c-202c90d778e4.jpg"
+     }
+    }
+   }
+  ]
+ },
+ "offers": {
+  "button": {
+   "text": "Send a request",
+   "link": "/contacte"
+  },
+  "information": [
+   {
+    "number": "−50%",
+    "title": "Special offer: 50% discount when switching from another software",
+    "description": "Switch to Syrve and get a 50% discount. Professional software and equipment for HoReCa that let you monitor product consumption, production costs, revenue and staff activity in real time."
+   },
+   {
+    "title": "Fewer losses, more profit",
+    "description": "Automation with Syrve helps reduce losses, optimise raw material consumption and improve the restaurant's profitability. You get up-to-date information about your business every day, not only at the end of the month."
+   },
+   {
+    "title": "Everything you need to manage your restaurant efficiently",
+    "description": "AI-based forecasting, detailed reports, supplier order management, delivery administration and 24/7 technical support, depending on your subscription and contracted services.<br>Subscriptions from €39/month."
+   }
+  ]
+ },
+ "pricing": {
+  "title": "Syrve software",
+  "description": "Syrve is an integrated enterprise resource planning and management system (ERP) designed specifically to automate operational processes and management accounting in restaurants, bars, cafés and businesses specialising in food delivery.",
+  "disclaimer": "The subscription prices above are expressed in euros and do not include VAT.",
+  "packages": [
+   {
+    "title": "Basic",
+    "description": "Automation solution for small HoReCa businesses.",
+    "price": "€39/month",
+    "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+   },
+   {
+    "title": "Professional",
+    "description": "Advanced features for efficient restaurant management.",
+    "price": "€59/month",
+    "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+   },
+   {
+    "title": "Enterprise",
+    "description": "Comprehensive solution for large restaurant chains.",
+    "price": "€89/month",
+    "content": "<ul><li>BASIC level technical support;</li><li>Price per point of sale (POS)*.</li></ul>"
+   }
+  ]
+ },
+ "gallery": {
+  "images": [
+   {
+    "image": {
+     "path": "public/widgets/files/2b69cada-0797-4a53-adf7-02da134a7bec.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/04309cb4-1629-4770-a4da-6d3b14145d40.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/0ba7e4c5-1c59-469a-9999-72f14c382e4b.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/d810aa97-6ffc-4a3a-8856-35940d2bf9bc.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/032530bd-26bb-4b4e-8c2d-8586ffdceb6e.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/842ff1ef-1bbd-4298-aac8-1779ef4faac6.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/5b8c53f1-893d-4a54-8285-49bd44fdbb60.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/d395932b-3bd1-484f-b2ec-f28ac3df164b.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/c0c7daee-3883-4a9a-ba67-c4f29cef8e62.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/ca7b6467-d173-4054-a735-d90c74e5024b.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/b4ff3def-80fb-446a-a8ab-0d3e34a0ab93.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/e82ac5cb-406b-4483-8c4e-cad4a6fc75d3.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/a7442ee5-3312-4532-b12a-0ace9b59ec71.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/159eea5e-a8ec-4a15-9282-81654591fcf2.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/ce088db6-2a23-4823-8081-681a327a17d2.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/2a2d677d-b918-49ea-bfc3-411208912c8d.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/345aee17-bbe9-40c0-b21c-37d822fac1fd.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/87cf36d3-c95c-4dc7-9089-a46fa57b750c.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/5de61e0d-4fe6-4d5e-becb-55c7f0df4731.jpg"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/adb92f59-49be-47ec-88b4-8cda8aeb0d2c.jpg"
+    }
+   }
+  ]
+ },
+ "equipment": {
+  "title": "Professional equipment and accessories for restaurants",
+  "description": "Professional HoReCa equipment is designed to meet the specific operating conditions of restaurants, cafés, bars and professional kitchens.<br>Depending on the model, it offers increased resistance to accidental liquid spills, humidity, mechanical shocks and high temperatures.<br>We provide professional equipment with a warranty of up to 5 years, depending on the model and the manufacturer's conditions, which has proven its reliability and efficiency over time.",
+  "products": [
+   {
+    "image": {
+     "path": "public/widgets/files/cda51cca-123e-4f88-bbf4-69aa3c4cc9a5.png"
+    },
+    "title": "POS terminals",
+    "description": "A wide range of professional POS terminals with touch screens or LED-backlit LCD monitors, designed to automate sales and order management.",
+    "target": {
+     "text": "Learn more",
+     "url": "/category/sistem-pos"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/af336c99-7791-4d3f-b533-02cc660dc484.jpg"
+    },
+    "title": "Fiscal printers",
+    "description": "Professional fiscal printers for registering commercial transactions and issuing fiscal receipts in line with applicable legal requirements.",
+    "target": {
+     "text": "Learn more",
+     "url": "/category/echipamente-fiscale"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/630990c3-36ae-4248-8ba0-9f65b9bcd0eb.jpg"
+    },
+    "title": "Thermal printers",
+    "description": "Thermal printers with 57 or 80 mm paper width, designed for printing orders in kitchens, bars and other work areas.",
+    "target": {
+     "text": "Learn more",
+     "url": "/category/imprimante-termice"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/77a7a0d4-1774-443d-9e14-d077dcd9bf4f.jpg"
+    },
+    "title": "Cash drawers",
+    "description": "Professional cash drawers with configurable compartments for banknotes and coins and electronic opening mechanisms.",
+    "target": {
+     "text": "Learn more",
+     "url": "/product/sertar-de-bani-hs-410a"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/bd7b3847-1c32-4cc9-b342-5d5011553548.jpg"
+    },
+    "title": "Barcode scanners",
+    "description": "Devices for quick product identification, used together with POS equipment, cash registers or compatible mobile terminals.",
+    "target": {
+     "text": "Learn more",
+     "url": "/category/scanere-manuale"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/a837411a-5f58-4880-99fa-09d44b3c5a1f.jpg"
+    },
+    "title": "Customer displays",
+    "description": "Compact displays with a modern, elegant design, used to show product information, prices, order value and amounts due.",
+    "target": {
+     "text": "Learn more",
+     "url": "/category/display-client-pos"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/b8e53a25-ca97-4201-9b7f-857a637f8957.jpg"
+    },
+    "title": "Kitchen screens",
+    "description": "Touch screens for kitchen order management (KDS – Kitchen Display System) that simplify receiving, displaying and tracking orders during preparation.",
+    "target": {
+     "text": "Learn more",
+     "url": "/category/imprimante-termice"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/e92a7c53-c9c1-4aa2-8a44-1009f4075194.jpg"
+    },
+    "title": "Kitchen scales",
+    "description": "Professional electronic scales for precise ingredient dosing, compliance with recipe weights and standardisation of preparation processes.",
+    "target": {
+     "text": "Learn more",
+     "url": "/category/cantare-comerciale"
+    }
+   },
+   {
+    "image": {
+     "path": "public/widgets/files/1c9694d4-23a0-4416-8619-e8a1e041ae6f.jpg"
+    },
+    "title": "Video surveillance systems",
+    "description": "Professional cameras and video surveillance systems designed to improve security and monitor activity in HoReCa premises.",
+    "target": {
+     "text": "Learn more",
+     "url": "/category/sisteme-supraveghere-video"
+    }
+   }
+  ]
+ },
+ "advantages": {
+  "title": "Turnkey project in 4 steps",
+  "advantages": [
+   {
+    "title": "Selection, configuration and programming of equipment",
+    "description": "We select individual solutions tailored to your business specifics and provide a complete package of equipment and software, configured and tested before implementation."
+   },
+   {
+    "title": "Installation and commissioning",
+    "description": "We install and configure the equipment and software solutions required to automate your business. We provide a warranty for the equipment supplied, in accordance with the conditions applicable to each product."
+   },
+   {
+    "title": "Professional staff training",
+    "description": "We train your staff free of charge in the efficient use of the system and assist with configuring software features according to your business needs."
+   },
+   {
+    "title": "Technical support and consulting",
+    "description": "RTI's authorised technical department provides consulting, technical assistance and remote support for using and configuring the implemented solutions."
+   }
+  ],
+  "image": {
+   "path": "public/widgets/files/61bd6427-e8a2-47e4-bf57-a907cefd842f.jpg"
+  }
+ },
+ "cta": {
+  "title": "Discover the right solution to streamline and grow your business!",
+  "button": {
+   "text": "Contact us now",
+   "link": "/contacte"
+  }
+ },
+ "seo": {
+  "description": "<h2>Software and equipment for restaurant automation in Moldova</h2><p>Running a HoReCa business means coordinating many operational processes at once — from taking orders and preparing food to managing stock, purchasing, staff and financial resources.</p><p>Restaurant automation in Chișinău brings these processes together in a single information system, making day-to-day management more efficient and enabling decisions based on up-to-date data.</p><p>Modern technologies connect the kitchen, the warehouse, the dining room and the points of sale into one unified management system.</p><p>Implementing café automation software in Moldova simplifies staff work, optimises operational processes and improves the customer experience.</p><h2>Syrve – an integrated management system for restaurants</h2><p>Syrve software for restaurant automation in Chișinău is a comprehensive management solution built for centralised control of HoReCa businesses.</p><p>The system manages operational, commercial and financial activities through a single integrated platform.</p><p>Depending on the selected subscription and the implemented modules, the main features may include:</p><ul><li>Sales management and order taking;</li><li>Menu and price management;</li><li>Sending orders to the kitchen and the bar;</li><li>Table and reservation management;</li><li>Stock and raw material records;</li><li>Purchasing and supplier relationship management;</li><li>Recipe and technical sheet configuration;</li><li>Calculating dish production costs;</li><li>Monitoring ingredient consumption;</li><li>Payment management and fiscal receipt issuing via compatible equipment;</li><li>Customer relationship management and loyalty programmes;</li><li>Staff management and activity monitoring;</li><li>Delivery order management;</li><li>Financial and operational reporting;</li><li>Remote activity monitoring.</li></ul><h2>Automation for cafés, bars and fast-food units</h2><p>Automation systems for bars and cafés in Moldova increase staff productivity, reduce order processing time and improve the quality of service offered to customers.</p><p>With an integrated management system, managers can monitor venue activity, analyse sales performance and identify opportunities to optimise costs.</p><p>Automation solutions can be adapted to different types of business:</p><ul><li>Restaurants and restaurant chains;</li><li>Cafés and confectioneries;</li><li>Bars and pubs;</li><li>Pizzerias;</li><li>Canteens;</li><li>Fast-food units;</li><li>Catering services;</li><li>Kitchens specialised in preparing delivery orders (dark kitchens);</li><li>HoReCa units within hotels.</li></ul><h2>The benefits of restaurant automation</h2><p>Implementing a professional HoReCa automation system in Chișinău brings numerous benefits:</p><ul><li>Centralised management processes;</li><li>Fewer errors when taking and processing orders;</li><li>Optimised operating costs;</li><li>Monitoring of stock and raw material consumption;</li><li>Reduced product losses;</li><li>Improved financial control;</li><li>Faster customer service;</li><li>Higher staff productivity;</li><li>Improved service quality;</li><li>Quick access to reports and performance indicators;</li><li>Support for decision-making;</li><li>Easier business growth and expansion.</li></ul><p>Proper software configuration and the use of professional equipment help reduce operational errors and optimise the restaurant's daily activity.</p><h2>Equipment installation and maintenance for HoReCa</h2><p>RTI provides complete installation, configuration and maintenance services for restaurant equipment in Moldova.</p><p>Our specialists offer:</p><ul><li>Professional advice on choosing solutions;</li><li>Selection of equipment and software modules;</li><li>Installation and configuration of automation systems;</li><li>Integration with fiscal equipment and compatible peripherals;</li><li>Staff training;</li><li>Remote technical support;</li><li>Fault diagnosis and repair;</li><li>Warranty and post-warranty services;</li><li>Maintenance and technical support.</li></ul><p>Regular equipment maintenance and software updates help keep the system performing and reduce the risk of downtime.</p><h2>Complete restaurant automation solutions in Chișinău and the Republic of Moldova</h2><p>If you want to buy software and equipment for restaurant automation in Moldova, RTI offers professional solutions tailored to your business specifics, activity volume and budget.</p><p>We provide equipment from trusted manufacturers, software specialised for HoReCa and complete implementation, training and technical support services.</p><p>Whether you are about to open a restaurant, modernise an existing venue or grow a restaurant chain, our specialists will help you find the right solution to streamline operations and develop your business.</p><h2>Products and complete business automation solutions</h2><ul><li><a href=\"/category/echipamente-fiscale\">Fiscal equipment</a></li><li><a href=\"/category/pospc-specializat\">POS equipment</a></li><li><a href=\"/category/scanere-coduri-de-bare\">Barcode scanners</a></li><li><a href=\"/category/cantare-comerciale\">Commercial scales</a></li><li><a href=\"/category/imprimante\">Printers</a></li><li><a href=\"/solutii-automatizare-horeca\">HoReCa automation</a></li><li><a href=\"/automatizare-retail\">Retail automation</a></li><li><a href=\"/supraveghere-video\">Video surveillance systems</a></li><li><a href=\"/solutii-sisteme-parcare\">Parking systems</a></li><li><a href=\"/panouri-digitale\">Digital signage</a></li></ul><p><a href=\"/\">RTI company — business process automation in Moldova</a></p>"
+ }
+}

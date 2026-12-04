@@ -3,7 +3,7 @@
  "published": true,
  "isMain": false,
  "title": "/consultation-free",
- "metaTitle": "Consultatie gratuita",
+ "metaTitle": "Consultanță gratuită",
  "metaDescription": "",
  "description": "<p>test</p>",
  "widgets": [
@@ -122,7 +122,7 @@
     "icon": "public/widget-templates/icons/d228912b-4557-4d82-900b-235b35d8b7a2.png"
    },
    "payload": {
-    "title": "Consultatie Gratuita si Prezentare in Showroom",
+    "title": "Consultanță gratuită și demonstrații în showroom",
     "bgImage": {
      "mimetype": "image/jpeg",
      "path": "public/widgets/files/c51d3bc7-e208-4b7e-89a0-001606fccf52.jpg"
@@ -226,7 +226,7 @@
     "__v": 0
    },
    "payload": {
-    "paragraph": "<h2><strong style=\"color: rgb(68, 68, 68);\">Oferim consultatie gratuita si organizam prezentarea echipamentelor si a software-ului in showroom-ul nostru.</strong></h2><p><span style=\"color: rgb(68, 68, 68);\">Specialistii nostri:</span></p><ul><li><span style=\"color: rgb(68, 68, 68);\">Va explica in detaliu caracteristicile produselor</span></li><li><span style=\"color: rgb(68, 68, 68);\">Fac demonstratii practice</span></li><li><span style=\"color: rgb(68, 68, 68);\">Raspund la toate intrebarile</span></li><li><span style=\"color: rgb(68, 68, 68);\">Va ajuta sa alegeti solutia potrivita pentru afacerea dumneavoastra</span></li></ul><p><span style=\"color: rgb(68, 68, 68);\">Selectam echipamente sau solutii software adaptate nevoilor si obiectivelor companiei dumneavoastra.</span></p><h3><span style=\"color: rgb(68, 68, 68);\">Pentru informatii suplimentare, sunati la</span> <a href=\"tel:+373 69 116121\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(115, 115, 115);\"><strong>+373 69 116121</strong></a></h3><p><br></p>"
+    "paragraph": "<h2><strong style=\"color: rgb(68, 68, 68);\">Vă oferim consultanță gratuită și demonstrații practice ale echipamentelor și soluțiilor software în showroom-ul nostru.</strong></h2><p><span style=\"color: rgb(68, 68, 68);\">Specialiștii noștri:</span></p><ul><li><span style=\"color: rgb(68, 68, 68);\">Vă prezintă în detaliu caracteristicile și funcționalitățile produselor;</span></li><li><span style=\"color: rgb(68, 68, 68);\">Realizează demonstrații practice ale echipamentelor și soluțiilor software;</span></li><li><span style=\"color: rgb(68, 68, 68);\">Răspund la întrebările dumneavoastră;</span></li><li><span style=\"color: rgb(68, 68, 68);\">Vă ajută să alegeți soluția optimă pentru afacerea dumneavoastră.</span></li></ul><p><span style=\"color: rgb(68, 68, 68);\">Selectăm echipamente și soluții software adaptate necesităților, bugetului și obiectivelor de dezvoltare ale companiei dumneavoastră.</span></p><p><span style=\"color: rgb(68, 68, 68);\">Vă invităm în showroom-ul RTI pentru a descoperi avantajele soluțiilor moderne de automatizare și pentru a beneficia de consultanță personalizată.</span></p><h3><span style=\"color: rgb(68, 68, 68);\">Pentru informații suplimentare și programarea unei vizite, contactați-ne la numărul de telefon:</span> <a href=\"tel:+37369116121\"><strong>+373 69 116 121</strong></a></h3>"
    },
    "createdAt": "2026-02-13T13:30:07.845Z",
    "updatedAt": "2026-03-18T11:26:14.026Z",

@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemeSupraveghereVideo() {
@@ -720,28 +721,7 @@ export default function CatSistemeSupraveghereVideo() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <p>
-                    <span>
-                      RTI has complete IP video surveillance product lines including IP cameras, NVR, Encoder, Decoder, Storage, Client Software and app, covering diverse vertical markets including retail, building, industry, education, commercial, city surveillance etc.
-                    </span>
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Expand 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sisteme-supraveghere-video" />
         </div>
       </app-product-category>
       </app-product-category>

@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatSistemeAntiincendiu() {
@@ -362,126 +363,7 @@ export default function CatSistemeAntiincendiu() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <h2 className="ql-align-center">
-                    Противопожарные системы и антипожарное оборудование в Молдове
-                  </h2>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Пожарная безопасность является одной из самых приоритетных задач в общественных местах. Надежность ее соблюдения обеспечивает антипожарное оборудование в Кишиневе. Для надежной защиты вашего магазина, склада или ресторана необходимо применить целый комплекс оборудования. 
-                  </p>
-                  <p>
-                    Перед тем, как выбрать противопожарные устройства в Молдове необходимо точно рассчитать все необходимые приборы и продумать места их установки.
-                  </p>
-                  <p>
-                    Наиболее популярными из них являются:
-                  </p>
-                  <ul>
-                    <li>
-                      Пожарная сигнализация в Кишиневе - способна осуществить оповещение в случае признаков пожара. Такие приборы являются достаточно шумными, что позволяет услышать их в любом уголке здания. 
-                    </li>
-                    <li>
-                      Станции пожарной сигнализации в Молдове предназначены для установки на крупных и промышленных объектах. Они незаменимы в местах, не имеющих круглосуточной охраны. В случае выявления признаков пожара, информация немедленно поступит прямо вам на компьютер или телефон.
-                    </li>
-                    <li>
-                      Кнопки и датчики пожарной сигнализации в Кишиневе — вы можете найти на стенах почти каждого здания, в которое входите. Они предназначены для ручного оповещения в случаях возникновения опасных ситуаций и являются важным компонентом современных систем противопожарной защиты. 
-                    </li>
-                    <li>
-                      Извещатели пожарной сигнализации в Молдове. Автоматические системы пожарной сигнализации удобны и понятны в использовании, они имеют небольшие размеры и практически незаметны. Сюда же относятся и дымовые извещатели в Кишиневе – эти устройства получили наиболее широкое распространение, так как реагируют на основной признак пожара.
-                    </li>
-                  </ul>
-                  <p>
-                    Антипожарная периферия в Молдове – это тот тип устройств, экономия на которых может привести к большим потерям. Именно поэтому пожарная безопасность должна отвечать всем требуемым нормам и стандартам, чтобы вы могли спать спокойно.
-                  </p>
-                  <p>
-                    Купить противопожарные системы в Кишиневе мы предлагаем именно у нас, так как являемся дистрибьюторами надежного оборудования и можем гарантировать его исправность.
-                  </p>
-                  <p>
-                    Мы предлагаем вам
-                    <span>
-                       товары и комплексные решения для автоматизации бизнеса
-                    </span>
-                    :
-                  </p>
-                  <ul>
-                    <li>
-                      <a href="https://rti.md/ru/category/echipamente-fiscale" target="_blank">
-                        Фискальное оборудование
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/pospc-specializat" target="_blank">
-                        POS оборудование
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/scanere-coduri-de-bare" target="_blank">
-                        Сканеры штрих-кодов
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/cantare-comerciale" target="_blank">
-                        Торговые весы
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/category/imprimante" target="_blank">
-                        Принтеры
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/solutii-automatizare-horeca" target="_blank">
-                        Автоматизация HoReCa
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/automatizare-retail" target="_blank">
-                        Автоматизация розничной торговли
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/supraveghere-video" target="_blank">
-                        Системы видеонаблюдения
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/sisteme-de-parcare" target="_blank">
-                        Парковочные системы
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://rti.md/ru/panouri-digitale" target="_blank">
-                        Цифровые вывески
-                      </a>
-                    </li>
-                  </ul>
-                  <p>
-                    <br />
-                  </p>
-                  <p className="ql-align-center">
-                    Компания RTI - 
-                    <a href="https://rti.md/ru" target="_blank">
-                      Автоматизация бизнес процессов в Молдове
-                    </a>
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Расширить 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="sisteme-antiincendiu" />
         </div>
       </app-product-category>
       </app-product-category>

@@ -1,4 +1,5 @@
 import React from 'react';
+import SeoText from '../../components/SeoText';
 import { Link } from 'react-router-dom';
 
 export default function CatImprimante() {
@@ -727,115 +728,7 @@ export default function CatImprimante() {
           </div>
         </div>
         <div className="container">
-          <app-seo-text>
-            <div className="seo-text" style={{ borderTop: 'none' }}>
-              <div className="seo-content expand">
-                <div className="bg-gradient"></div>
-                <div>
-                  <h2 className="ql-align-center">
-                    Imprimante in Moldova pentru cecuri, etichete si marcare
-                  </h2>
-                  <p>
-                    <br />
-                  </p>
-                  <p>
-                    Imprimante de cecuri in Chisinau este un dispozitiv indispensabil pentru supermarketuri, cafenele, baruri sau restaurante. Sunt utilizate in diverse industrii si depozite.
-                  </p>
-                  <p>
-                    Aceasta imprimanta este proiectata pentru a imprima cecuri pe banda, etichete sau hartie cu antet. Una dintre cele mai populare este o imprimanta termica pentru cecuri de numerar in Moldova. Astfel, veti obtine un dispozitiv rentabil, care nu necesita consumabile suplimentare, cum ar fi cartuse sau cerneala. Imprimarea se realizeaza prin incalzirea capului de imprimare, care lasa urme pe banda cu un strat termic special.
-                  </p>
-                  <p>
-                    Distingeti intre imprimante desktop si mobile. Imprimanta desktop de etichete in Chisinau este proiectata pentru a fi instalata in zona de lucru: in spatele casei de marcat sau pe masa. Aceste imprimante sunt conectate la un computer utilizand un cablu sau Wi-Fi. Pot face multa munca si pot imprima sute de cecuri sau etichete pe zi. Acestea sunt utilizate in principal in magazinele care au departamente de autoservire pentru clienti. Prezenta unor astfel de dispozitive va contribui la reducerea sarcinii asupra casierilor si la accelerarea procesului de service.
-                  </p>
-                  <p>
-                    Imprimanta industriala pentru coduri de bare in Moldova va permite sa imprimati cantitati mari de etichete pentru marfuri. De obicei, aceste imprimante sunt echipate cu un sasiu mai durabil si performante mai ridicate. Dintre modelele prezentate, va vom ajuta sa alegeti cel care va satisface nevoile si sarcinile dvs.
-                  </p>
-                  <p>
-                    Imprimanta mobila pentru cecuri in Chisinau este mult mai moderna si mai convenabila de utilizat. Astfel de modele sunt convenabile si usor de transportat in orice moment. Sunt foarte ergonomice, de dimensiuni mici si confortabile de tinut in mana. De asemenea, poate fi fixat pe o centura sau chiar ascuns intr-un buzunar. Conectarea unor astfel de imprimante la computer se realizeaza prin Bluetooth, iar munca se efectueaza de la baterie.
-                  </p>
-                  <p>
-                    Pentru intreprinderile mari de afaceri, banci, clinici si alte organizatii, va deveni indispensabila imprimanta pentru ecusoane si pase. In Moldova, multe organizatii carora le pasa de statutul si securitatea lor sunt echipate cu sisteme de pas. De asemenea, o astfel de imprimanta va ajuta organizatiilor care organizeaza diverse evenimente cu un numar mare de participanti. Imprimanta de carduri in Chisinau va va permite sa imprimati cu usurinta si rapid carduri pentru clientii obisnuiti.
-                  </p>
-                  <p>
-                    Va invitam sa alegeti pentru a cumpara imprimanta de producere pentru marcare in Moldova sau un alt tip de imprimanta care va va ajuta sa va dati viata ideilor si sa va imbunatatiti afacerea. De asemenea, puteti alege din catalogul nostru scanere cu laser si terminal de colectare a datelor.
-                  </p>
-                  <p>
-                    Noi oferim produse si solutii complexe pentru automatizarea afacerilor:
-                  </p>
-                  <ul>
-                    <li>
-                      <a href="/category/echipamente-fiscale" target="_blank">
-                        Echipamente fiscale
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/pospc-specializat" target="_blank">
-                        Echipamente POS
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/scanere-coduri-de-bare" target="_blank">
-                        Scanere codurilor de bare
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/cantare-comerciale" target="_blank">
-                        Cantare comerciale
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/category/imprimante" target="_blank">
-                        Imprimante
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/solutii-automatizare-horeca" target="_blank">
-                        Automatizare HoReCa
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/automatizare-retail" target="_blank">
-                        Automatizare retail
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/supraveghere-video" target="_blank">
-                        Sisteme de supraveghere video
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/solutii-sisteme-parcare" target="_blank">
-                        Sisteme de parcare
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/panouri-digitale" target="_blank">
-                        Panouri digitale
-                      </a>
-                    </li>
-                  </ul>
-                  <p>
-                    <br />
-                  </p>
-                  <p className="ql-align-center">
-                    Compania RTI - 
-                    <a href="/" target="_blank">
-                      Automatizarea proceselor de afaceri in Moldova
-                    </a>
-                    !
-                  </p>
-                </div>
-              </div>
-              <div className="extend-button">
-                <div className="button">
-                  <div>
-                     Extinde 
-                  </div>
-                  <div className="seo-arrow"></div>
-                </div>
-              </div>
-            </div>
-          </app-seo-text>
+          <SeoText slug="imprimante" />
         </div>
       </app-product-category>
 

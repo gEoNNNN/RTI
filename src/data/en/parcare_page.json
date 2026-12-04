@@ -1,7 +1,7 @@
 {
  "Widget Page Header Automatizare PARCARE - RO": {
-  "title": "Car park management systems",
-  "description": "Car park automation solutions designed to simplify access management, payment processing and operational control.",
+  "title": "Parking management systems",
+  "description": "Modern parking automation solutions designed to simplify vehicle access management, payment processing, occupancy monitoring and operational efficiency.",
   "bgImage": {
    "mimetype": "image/webp",
    "path": "public/widgets/files/91fa8b08-a204-45b5-874e-36ca188d3fc9.webp"
@@ -225,7 +225,7 @@
     },
     "payload": {
      "label": "Parking management systems",
-     "description": "<p>A modern solution, specially designed for optimizing the parking space, managing the flow of cars, and processing payments.</p>"
+     "description": "<p>We offer integrated parking automation solutions adapted to the specifics of each location, which optimize the use of available space, efficiently manage vehicle flow, control access and automate payment processes.</p>"
     },
     "__v": 0,
     "createdAt": "2022-03-31T13:38:41.776Z",
