@@ -652,3 +652,11 @@ html { overflow-x: hidden; }
 .more-products.is-open { display: flex; }
 
 /* Testimonial + award row: same soft enter as the other swapping content */.widgetEntrust .slideContent { animation: contentSwapIn 0.45s var(--ease-out) both; }.footerSlide { animation: contentSwapIn 0.4s var(--ease-out) both; }.owl-dot span { transition: background-color 0.2s var(--ease-out), transform 0.2s var(--ease-out); }.owl-dot.active span { transform: scale(1.2); }
+
+@media (max-width: 767px) {.solution-tabs--scroll .tabs { overflow-x: auto; scrollbar-width: none; }.solution-tabs--scroll .tabs::-webkit-scrollbar { display: none; }.solution-tabs--scroll .subCategory-card { flex: 0 0 140px; width: 140px; }.widget-pricing-box .background { width: 160vw; right: -60px; }.solution-subpage .video-container .video-placeholder--empty { min-height: 220px; }}
+
+@media (max-width: 767px) {.widget-pricing-box .background { right: -60px !important; }}
+
+@media (max-width: 767px) {.small-post { height: auto; margin-bottom: 20px; }.small-post .body { display: block; }.small-post .body > .left { width: 100%; }.small-post .body > .left .background { height: 210px; }.small-post .body > .right { width: 100%; position: static; }.small-post .body .content { padding: 16px 18px 8px; }.small-post .body .footer { position: static; height: 56px; }.small-post .body .footer .position-arrow-btn { position: static; margin-left: auto; }}
+
+@media (max-width: 767px) {.dualWidgetWrap { display: block !important; }.dualWidgetWrap .left, .dualWidgetWrap .right { width: 100% !important; padding-left: 0 !important; }.dualWidgetWrap .right { margin-top: 24px; }}
