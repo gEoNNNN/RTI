@@ -75,7 +75,7 @@ export default function CatEchipamenteFiscale() {
                             <app-product-card>
                               <div className="product-card">
                                 <div itemscope="" className="product-card__image">
-                                  <a href="/en/product/Imprimanta%20fiscala%20RTI%205000%20INB" style={{backgroundImage: "url('/images/shopping-bag.e9efb.svg')"}}></a>
+                                  <a href="/en/product/Imprimanta%20fiscala%20RTI%205000%20INB" style={{backgroundImage: "url('/images/683fb659-5bd8-480c-8f16-7bfc15aa4da7.jpg')"}}></a>
                                 </div>
                                 <div className="product-card-box-meta">
                                   <div itemscope="" className="product-name">

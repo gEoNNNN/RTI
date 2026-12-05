@@ -170,7 +170,7 @@ export default function ProductPage() {
                   <div className="product-gallery">
                     <div className="body">
                       <div className="over-bg">
-                        <img className="slide-img" src={images[activeImg]} alt={product.title} />
+                        <img className="slide-img" key={activeImg} src={images[activeImg]} alt={product.title} />
                         {images.length > 1 && (
                           <div className="navigation">
                             <div

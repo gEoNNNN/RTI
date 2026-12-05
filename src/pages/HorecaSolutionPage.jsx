@@ -7,9 +7,10 @@ import SolutionTabs from '../components/SolutionTabs';
 import { HORECA_PAGES } from '../data/horecaPages';
 import { useLang, useT, to, pick } from '../lang';
 
-/* widget-dual-title-video: title + copy on the left, video thumbnail on the right
-   (the thumbnail opens the video on YouTube — same as the old site's embed) */
+/* widget-dual-title-video: title + copy on the left, video thumbnail on the right.
+   Clicking the thumbnail plays the clip inside the page (YouTube embed overlay). */
 function DualTitleVideo({ data }) {
+  const [playing, setPlaying] = useState(false);
   const yt = data.video && data.video.url ? String(data.video.url).match(/([\w-]{11})/) : null;
   return (
     <div className="dual-item widget-background">
@@ -20,29 +21,46 @@ function DualTitleVideo({ data }) {
             <div className="sectionDescription" dangerouslySetInnerHTML={{ __html: richText(data.description) }} />
           </div>
         </div>
-        {data.video && data.video.image ? (
-          <div className="video-container">
-            {yt ? (
-              <a
-                className="video-placeholder"
-                href={'https://www.youtube.com/watch?v=' + yt[1]}
-                target="_blank"
-                rel="noreferrer"
-              >
-                <img alt="" src={imgUrl(data.video.image.path)} />
-              </a>
-            ) : (
-              <div className="video-placeholder">
-                <img alt="" src={imgUrl(data.video.image.path)} />
-              </div>
-            )}
-          </div>
-        ) : (
-          <div className="video-container">
-            <div className="solution-video-placeholder" />
-          </div>
-        )}
+        <div className="video-container">
+          {data.video && data.video.image ? (
+            <div
+              className={'video-placeholder' + (yt ? ' is-playable' : '')}
+              role={yt ? 'button' : undefined}
+              tabIndex={yt ? 0 : undefined}
+              onClick={() => yt && setPlaying(true)}
+              onKeyDown={(e) => yt && (e.key === 'Enter' || e.key === ' ') && setPlaying(true)}
+            >
+              <img alt="" src={imgUrl(data.video.image.path)} />
+              {yt && <span className="video-play-triangle" />}
+            </div>
+          ) : (
+            <div className="video-placeholder video-placeholder--empty">
+              <svg viewBox="0 0 24 24" width="110" height="110" aria-hidden="true" focusable="false">
+                <rect x="2" y="4.5" width="20" height="15" rx="2.6" fill="#dcdcdc" />
+                <circle cx="7.6" cy="9.3" r="1.5" fill="#c6c6c6" />
+                <path d="M4 18l5-5.4 3.2 3.6 2.6-2.6 3.7 4.4z" fill="#c6c6c6" />
+                <circle cx="12" cy="12" r="4" fill="#7d7d7d" />
+                <path d="M10.7 10.1l3.6 1.9-3.6 1.9z" fill="#fff" />
+              </svg>
+            </div>
+          )}
+        </div>
       </div>
+      {playing && yt && (
+        <div className="video-modal" onClick={() => setPlaying(false)}>
+          <div className="video-modal__frame" onClick={(e) => e.stopPropagation()}>
+            <iframe
+              src={'https://www.youtube.com/embed/' + yt[1] + '?autoplay=1&rel=0'}
+              title="Video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+              allowFullScreen
+            />
+            <button type="button" className="video-modal__close" aria-label="Close" onClick={() => setPlaying(false)}>
+              ×
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -139,7 +157,7 @@ function ProjectsSlider({ data }) {
         <div className="over-bg">
           <div className="carousel-slider">
             <div className="slide">
-              {slide.image && <img className="current-image" alt="" src={imgUrl(slide.image.path)} />}
+              {slide.image && <img className="current-image" key={idx} alt="" src={imgUrl(slide.image.path)} />}
               <div className="description-next">
                 <img className="red-leave" alt="" src="/images/red-leave.e9efb.svg" />
                 <div className="cover-title">{slide.title}</div>

@@ -14,6 +14,34 @@ import NotFoundPage from './NotFoundPage';
 const ARTICLES = { ro: articlesRo, ru: articlesRu, en: articlesEn };
 const WIDGETS = { ro: widgetsRo, ru: widgetsRu, en: widgetsEn };
 
+const MONTHS = {
+  ro: ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'],
+  ru: ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь'],
+  en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+};
+
+function postDate(value, lang) {
+  const d = new Date(value);
+  if (isNaN(d.getTime())) return '';
+  return MONTHS[lang][d.getMonth()] + ' ' + d.getFullYear();
+}
+
+const ShareIcon = () => (
+  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+    <path d="M15 6.66675C16.3807 6.66675 17.5 5.54746 17.5 4.16675C17.5 2.78604 16.3807 1.66675 15 1.66675C13.6193 1.66675 12.5 2.78604 12.5 4.16675C12.5 5.54746 13.6193 6.66675 15 6.66675Z" stroke="#ACACAC" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M5 12.5C6.38071 12.5 7.5 11.3807 7.5 10C7.5 8.61929 6.38071 7.5 5 7.5C3.61929 7.5 2.5 8.61929 2.5 10C2.5 11.3807 3.61929 12.5 5 12.5Z" stroke="#ACACAC" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M15 18.3333C16.3807 18.3333 17.5 17.214 17.5 15.8333C17.5 14.4525 16.3807 13.3333 15 13.3333C13.6193 13.3333 12.5 14.4525 12.5 15.8333C12.5 17.214 13.6193 18.3333 15 18.3333Z" stroke="#ACACAC" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M7.15833 11.2583L12.85 14.575" stroke="#ACACAC" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M12.8417 5.42505L7.15833 8.74172" stroke="#ACACAC" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
+const ArrowIcon = () => (
+  <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+    <path d="M10.9418 20.4562L17.7379 13.6601L10.9418 6.86401" stroke="#D8242C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
 export function NoutatiPage() {
   const lang = useLang();
   const t = useT();
@@ -25,46 +53,33 @@ export function NoutatiPage() {
       <PageHeader title={newsLabel} crumbs={[{ label: newsLabel }]} />
       <div className="block">
         <div className="container" style={{ paddingTop: 30, paddingBottom: 60 }}>
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))',
-              gap: 24,
-            }}
-          >
+          <div className="row">
             {articles.map((a) => (
-              <Link
-                key={a.slug}
-                to={to('/noutati/' + a.slug)}
-                style={{
-                  border: '1px solid #ececec',
-                  borderRadius: 4,
-                  overflow: 'hidden',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  background: '#fff',
-                  transition: 'box-shadow .2s',
-                }}
-              >
-                <div style={{ height: 180, overflow: 'hidden', background: '#f6f6f6' }}>
-                  <img
-                    src={imgUrl(a.image, '/images/shopping-bag.e9efb.svg')}
-                    alt={a.title}
-                    style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-                  />
+              <div className="col-md-6" key={a.slug}>
+                <div className="small-post">
+                  <Link to={to('/noutati/' + a.slug)}>
+                    <div className="body">
+                      <div className="left">
+                        <div className="background" style={{ backgroundImage: `url("${imgUrl(a.image, '/images/shopping-bag.e9efb.svg')}")` }} />
+                      </div>
+                      <div className="right">
+                        <div className="content">
+                          <div className="left">
+                            <div className="date"><span>{postDate(a.createdAt, lang)}</span></div>
+                            <div className="title"><h4>{a.title}</h4></div>
+                          </div>
+                          <div className="right"><div className="share"><ShareIcon /></div></div>
+                        </div>
+                        <div className="footer">
+                          <div className="position-arrow-btn">
+                            <div className="arrow-btn"><ArrowIcon /></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </Link>
                 </div>
-                <div style={{ padding: 16 }}>
-                  <h3 style={{ fontSize: 16, margin: '0 0 8px', color: '#161616' }}>{a.title}</h3>
-                  {typeof a.description === 'string' && a.description && (
-                    <p
-                      style={{ fontSize: 14, color: '#6c757d', margin: 0 }}
-                      dangerouslySetInnerHTML={{
-                        __html: a.description.replace(/<[^>]+>/g, '').slice(0, 140) + '…',
-                      }}
-                    />
-                  )}
-                </div>
-              </Link>
+              </div>
             ))}
           </div>
         </div>

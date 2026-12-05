@@ -276,10 +276,13 @@ export function Partners({ data = partners }) {
   const navigate = useNavigate();
   const lang = useLang();
   const t = useT();
-  const [start, setStart] = useState(0);
-  const [animate, setAnimate] = useState(true);
   const [showAll, setShowAll] = useState(false);
   const wrapRef = useRef(null);
+  const trackRef = useRef(null);
+  const posRef = useRef(0);
+  const targetRef = useRef(0);
+  const pausedRef = useRef(false);
+  const [reduced, setReduced] = useState(false);
   const [wrapW, setWrapW] = useState(1200);
   const len = list.length;
 
@@ -294,36 +297,63 @@ export function Partners({ data = partners }) {
   }, []);
 
   useEffect(() => {
-    if (showAll || len < 2) return;
-    const t = setInterval(() => setStart((s) => s + 1), 2000);
-    return () => clearInterval(t);
-  }, [showAll, len]);
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const apply = () => setReduced(mq.matches);
+    apply();
+    mq.addEventListener('change', apply);
+    return () => mq.removeEventListener('change', apply);
+  }, []);
 
-  // When the offset reaches the full list length, the doubled track shows the
-  // same logos as offset 0 — snap back without transition to keep it seamless.
+  // Continuous drift instead of a hard step every couple of seconds: the track
+  // glides at a constant speed and wraps invisibly (the list is doubled).
   useEffect(() => {
-    if (start >= len && len > 0) {
-      setAnimate(false);
-      setStart(0);
-      const raf = requestAnimationFrame(() => requestAnimationFrame(() => setAnimate(true)));
-      return () => cancelAnimationFrame(raf);
-    }
-  }, [start, len]);
+    posRef.current = 0;
+    targetRef.current = 0;
+    if (trackRef.current) trackRef.current.style.transform = 'translate3d(0,0,0)';
+  }, [itemW, len]);
+
+  useEffect(() => {
+    if (showAll || reduced || len < 2) return;
+    let raf;
+    let last = performance.now();
+    const tick = (ts) => {
+      const dt = Math.min(64, ts - last);
+      last = ts;
+      const half = len * itemW;
+      if (half > 1) {
+        if (!pausedRef.current) targetRef.current += 0.03 * dt;
+        posRef.current += (targetRef.current - posRef.current) * 0.09;
+        while (posRef.current >= half) {
+          posRef.current -= half;
+          targetRef.current -= half;
+        }
+        while (posRef.current < 0) {
+          posRef.current += half;
+          targetRef.current += half;
+        }
+        if (trackRef.current) trackRef.current.style.transform = `translate3d(${-posRef.current}px,0,0)`;
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [showAll, reduced, len, itemW]);
 
   const go = (dir) => {
-    if (dir === 'next') {
-      setAnimate(true);
-      setStart((s) => s + 1);
-    } else {
-      setAnimate(false);
-      setStart((s) => (s === 0 ? len : s));
-      requestAnimationFrame(() =>
-        requestAnimationFrame(() => {
-          setAnimate(true);
-          setStart((s) => s - 1);
-        })
-      );
+    targetRef.current += dir === 'next' ? itemW : -itemW;
+    if (!reduced) return;
+    const half = len * itemW;
+    posRef.current = targetRef.current;
+    if (half > 0) {
+      if (posRef.current >= half) {
+        posRef.current -= half;
+        targetRef.current -= half;
+      } else if (posRef.current < 0) {
+        posRef.current += half;
+        targetRef.current += half;
+      }
     }
+    if (trackRef.current) trackRef.current.style.transform = `translate3d(${-posRef.current}px,0,0)`;
   };
 
   return (
@@ -366,18 +396,16 @@ export function Partners({ data = partners }) {
               ))}
             </div>
           ) : (
-            <div className="partnersCarousel">
+            <div
+              className="partnersCarousel"
+              onMouseEnter={() => { pausedRef.current = true; }}
+              onMouseLeave={() => { pausedRef.current = false; }}
+            >
               <div className="carousel-arrow left" onClick={() => go('prev')} role="button" tabIndex="0">
                 <Chevron dir="left" />
               </div>
               <div className="partnersTrackWrap" ref={wrapRef}>
-                <div
-                  className="partnersTrack"
-                  style={{
-                    transform: `translateX(-${start * itemW}px)`,
-                    transition: animate ? 'transform 0.45s var(--ease-out)' : 'none',
-                  }}
-                >
+                <div className="partnersTrack" ref={trackRef} style={{ willChange: 'transform' }}>
                   {[...list, ...list].map((p, i) => (
                     <div className="partnersTrackItem" key={i} style={{ width: itemW }}>
                       <img alt="rti clients logos" loading="lazy" src={imgUrl(p.image && p.image.path)} />
@@ -399,9 +427,12 @@ export function Partners({ data = partners }) {
 function DualWidget({ left = dualLeft, right = dualRight }) {
   const media = (right && right.media) || [];
   const footer = (right && right.footer_item) || [];
-  const [mi, setMi] = useState(0);
   const [fi, setFi] = useState(0);
   const mWrapRef = useRef(null);
+  const mediaTrackRef = useRef(null);
+  const mediaPosRef = useRef(0);
+  const mediaTargetRef = useRef(0);
+  const mediaPausedRef = useRef(false);
   const [mW, setMW] = useState(560);
 
   useEffect(() => {
@@ -415,22 +446,36 @@ function DualWidget({ left = dualLeft, right = dualRight }) {
   const mItemW = mW / mVis;
 
   useEffect(() => {
-    if (media.length < 2) return;
-    const t = setInterval(() => setMi((s) => s + 1), 3000);
-    return () => clearInterval(t);
-  }, [media.length]);
-
-  useEffect(() => {
     if (footer.length < 2) return;
     const t = setInterval(() => setFi((s) => (s + 1) % footer.length), 3000);
     return () => clearInterval(t);
   }, [footer.length]);
 
+  // Awards strip drifts continuously instead of jumping a whole slot every 3s.
   useEffect(() => {
-    // the media list is doubled, so offset media.length shows the same logos
-    // as offset 0 — wrap back there for a seamless loop
-    if (mi >= media.length && media.length > 0) setMi(0);
-  }, [mi, media.length]);
+    if (media.length < 2 || mItemW <= 0) return;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
+    let raf;
+    let last = performance.now();
+    const half = media.length * mItemW;
+    mediaPosRef.current = 0;
+    mediaTargetRef.current = 0;
+    const tick = (ts) => {
+      const dt = Math.min(64, ts - last);
+      last = ts;
+      if (!mediaPausedRef.current) mediaTargetRef.current += 0.025 * dt;
+      mediaPosRef.current += (mediaTargetRef.current - mediaPosRef.current) * 0.09;
+      while (mediaPosRef.current >= half) {
+        mediaPosRef.current -= half;
+        mediaTargetRef.current -= half;
+      }
+      if (mediaTrackRef.current) mediaTrackRef.current.style.transform = `translate3d(${-mediaPosRef.current}px,0,0)`;
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [media.length, mItemW]);
 
   const f = footer[fi];
   return (
@@ -472,16 +517,18 @@ function DualWidget({ left = dualLeft, right = dualRight }) {
                   </div>
                   <div className="body">
                     <div className="carousel-media">
-                      <div className="mediaTrackWrap" ref={mWrapRef} style={{ overflow: 'hidden' }}>
-                        <div className="carouselMediaReveal" key={mi}>
+                      <div
+                        className="mediaTrackWrap"
+                        ref={mWrapRef}
+                        style={{ overflow: 'hidden' }}
+                        onMouseEnter={() => { mediaPausedRef.current = true; }}
+                        onMouseLeave={() => { mediaPausedRef.current = false; }}
+                      >
+                        <div className="carouselMediaReveal">
                         <div
                           className="mediaTrack"
-                          style={{
-                            display: 'flex',
-                            flexWrap: 'nowrap',
-                            width: 'max-content',
-                            transform: `translateX(-${mi * mItemW}px)`,
-                          }}
+                          ref={mediaTrackRef}
+                          style={{ display: 'flex', flexWrap: 'nowrap', width: 'max-content', willChange: 'transform' }}
                         >
                           {[...media, ...media].map((m, i) => (
                             <div

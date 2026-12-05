@@ -34,7 +34,9 @@
    "description": "<p>The Syrve POS system for fast food gives you the tools you need to process orders quickly, streamline daily operations and grow your business in the quick service restaurant (QSR) segment.</p><p>Reduce customer waiting time, optimise order taking and kitchen workflow, monitor takeaway and delivery orders, improve the customer experience and create the conditions for higher sales.</p>",
    "video": {
     "url": "https://www.youtube.com/watch?v=hbPs-uHEezg",
-    "image": null
+    "image": {
+     "path": "public/widgets/files/rti-horeca-video.jpg"
+    }
    }
   },
   {

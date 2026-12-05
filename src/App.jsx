@@ -25,6 +25,8 @@ import SolutiiRetailPage from './pages/SolutiiRetailPage';
 import SupraveghereVideoPage from './pages/SupraveghereVideoPage';
 import SupraveghereSubPage from './pages/SupraveghereSubPage';
 import PanouriSubPage from './pages/PanouriSubPage';
+import RetailSubPage from './pages/RetailSubPage';
+import ParcareSubPage from './pages/ParcareSubPage';
 import SolutiiParcarePage from './pages/SolutiiParcarePage';
 import SolutiiPanouriPage from './pages/SolutiiPanouriPage';
 import SyrvePricingPage from './pages/SyrvePricingPage';
@@ -195,6 +197,22 @@ const ROUTES = [
   ['/supraveghere-video-pentru-gara-si-aeroport', <SupraveghereSubPage slug="/supraveghere-video-pentru-gara-si-aeroport" />],
   ['/supraveghere-video-pentru-santier', <SupraveghereSubPage slug="/supraveghere-video-pentru-santier" />],
   ['/supraveghere-video-pentru-fabrica', <SupraveghereSubPage slug="/supraveghere-video-pentru-fabrica" />],
+
+  /* Retail verticals (cards on the retail solution page) */
+  ['/automatizare-retail-hypermarkete', <RetailSubPage slug="/automatizare-retail-hypermarkete" />],
+  ['/automatizare-retail-food-retail', <RetailSubPage slug="/automatizare-retail-food-retail" />],
+  ['/automatizare-retail-textile', <RetailSubPage slug="/automatizare-retail-textile" />],
+  ['/automatizare-retail-constructii', <RetailSubPage slug="/automatizare-retail-constructii" />],
+  ['/automatizare-retail-peco', <RetailSubPage slug="/automatizare-retail-peco" />],
+  ['/automatizare-retail-altele', <RetailSubPage slug="/automatizare-retail-altele" />],
+
+  /* Parking types (cards on the parking solution page) */
+  ['/sisteme-parcare-automata', <ParcareSubPage slug="/sisteme-parcare-automata" />],
+  ['/sisteme-parcare-cu-operator', <ParcareSubPage slug="/sisteme-parcare-cu-operator" />],
+  ['/sisteme-parcare-reversibila', <ParcareSubPage slug="/sisteme-parcare-reversibila" />],
+  ['/sisteme-parcare-publica', <ParcareSubPage slug="/sisteme-parcare-publica" />],
+  ['/sisteme-parcare-centru-comercial', <ParcareSubPage slug="/sisteme-parcare-centru-comercial" />],
+  ['/sisteme-parcare-garaaeroport', <ParcareSubPage slug="/sisteme-parcare-garaaeroport" />],
 
   /* Remaining informational pages */
   ['/panouri-digitale', <SolutiiPanouriPage />],

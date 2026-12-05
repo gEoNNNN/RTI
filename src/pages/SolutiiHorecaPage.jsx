@@ -51,8 +51,6 @@ export default function SolutiiHorecaPage() {
         </div>
       )}
 
-      <div className="empty-space widget-background" style={{ height: 30 }}></div>
-
       <div className="dual-widgets widget-background">
         <div className="container">
           <div className="dualWidgetWrap">

@@ -15,7 +15,7 @@ export function scrollToWidget(value) {
 
 export function ChevronRight({ size = 10 }) {
   return (
-    <svg role="img" aria-hidden="true" focusable="false" viewBox="0 0 320 512" width={size} height={size * 1.6}>
+    <svg role="img" aria-hidden="true" focusable="false" viewBox="0 0 320 512" width={size} height={size * 1.6} style={{ margin: '0 10px' }}>
       <path fill="currentColor" d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z" />
     </svg>
   );
@@ -165,15 +165,6 @@ export default function SyrvePricingPage() {
             <h1>{header.title}</h1>
           </div>
         </div>
-        <div className="links-container">
-          <ul className="links">
-            {(header.links || []).map((l, i) => (
-              <li key={i}>
-                <a onClick={() => l.type === 'SCROLL' && scrollToWidget(l.value)}>{l.name}</a>
-              </li>
-            ))}
-          </ul>
-        </div>
       </div>
 
       {/* 2 — breadcrumbs */}
@@ -186,7 +177,7 @@ export default function SyrvePricingPage() {
                   const last = i === breadcrumbs.length - 1;
                   return (
                     <li key={i} className={`bc-item ${last ? 'active' : ''}`} aria-current={last ? 'page' : undefined}>
-                      {c.link && !last ? <Link to={c.link}>{c.title}</Link> : <span>{c.title}</span>}
+                      {c.link && !last ? <Link to={c.link}>{c.title.trim()}</Link> : <span>{c.title.trim()}</span>}
                       {!last && <ChevronRight />}
                     </li>
                   );

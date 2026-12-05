@@ -1,8 +1,8 @@
-/* Global reset to allow original site styles to take full effect */
-/* Motion token — every animation on the site uses this curve (strong ease-out). */
+﻿/* Global reset to allow original site styles to take full effect */
+/* Motion token â€” every animation on the site uses this curve (strong ease-out). */
 :root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
-/* NOTE: no padding reset here — styles.css sets body{padding-top:60px} on
-   ≤991px to clear the fixed .mobile-header, and its own *{padding:0} reset.
+/* NOTE: no padding reset here â€” styles.css sets body{padding-top:60px} on
+   â‰¤991px to clear the fixed .mobile-header, and its own *{padding:0} reset.
    A later padding:0 here would override it (equal specificity, later wins). */
 html, body {
   margin: 0;
@@ -10,7 +10,7 @@ html, body {
   font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 html { height: 100%; }
-/* min-height, not fixed height — body must grow with content so its
+/* min-height, not fixed height â€” body must grow with content so its
    overflow-y:scroll (from live styles.css) stays the viewport scrollbar.
    Overrides body,html{height:100%} from styles.css which made body a
    second scroll container (double scrollbar). */
@@ -32,7 +32,7 @@ a:hover {
 }
 
 
-/* Font Awesome SVG sizing — extracted styles lost these base rules,
+/* Font Awesome SVG sizing â€” extracted styles lost these base rules,
    so fa-* icons rendered at container width (giant chevrons) */
 .svg-inline--fa {
   display: inline-block;
@@ -48,7 +48,7 @@ a:hover {
 .svg-inline--fa.fa-w-16 { width: 1em; }
 .svg-inline--fa.fa-lg { font-size: 1.33333em; line-height: 0.75em; vertical-align: -0.0667em; }
 
-/* Footer link columns — live app-footer-links structure (red-leave icon,
+/* Footer link columns â€” live app-footer-links structure (red-leave icon,
    flex layout on mobile: title 3 / leaf 1 / links 4) */
 .site__footer .links-component .header { margin-bottom: 17px; display: flex; }
 .site__footer .links-component .header .title {
@@ -113,7 +113,7 @@ a:hover {
 .nav-links__list { flex-wrap: nowrap !important; }
 .nav-links__item .item-title { white-space: nowrap; }
 
-/* Departments list icons — same double-icon protection */
+/* Departments list icons â€” same double-icon protection */
 .departments__links .icon { width: 20px; height: 20px; display: inline-flex; align-items: center; flex: none; }
 .departments__links .icon img { max-width: 20px !important; max-height: 20px !important; }
 .departments__links .icon img.active { display: none !important; }
@@ -122,10 +122,10 @@ a:hover {
 .departments__links .departments__item:hover .icon img.inactive,
 .departments__links .departments__item.active .icon img.inactive { display: none !important; }
 
-/* Mega-menu subcategory icons — live shows 100x100 thumbnails */
+/* Mega-menu subcategory icons â€” live shows 100x100 thumbnails */
 .departments__menu .menu .list a img.icon { width: 100px; height: 100px; object-fit: contain; flex: none; margin: 10px 15px 10px 0; }
 
-/* Entrust slider — text was collapsed by -webkit-box/line-clamp combo */
+/* Entrust slider â€” text was collapsed by -webkit-box/line-clamp combo */
 .entrustSlider .slideContent .left-side .meta .descriptionBox {
   display: block !important;
   -webkit-line-clamp: unset !important;
@@ -147,7 +147,7 @@ a:hover {
   background: transparent !important;
 }
 
-/* Partners carousel — one sliding row, side chevrons, auto-rotate */
+/* Partners carousel â€” one sliding row, side chevrons, auto-rotate */
 .partnersCarousel {
   display: flex;
   align-items: center;
@@ -209,17 +209,17 @@ a:hover {
   background-position: 100% 100%;
 }
 
-/* News dot pattern was painting over the card image — keep it behind */
+/* News dot pattern was painting over the card image â€” keep it behind */
 .widgetNews .news-block { isolation: isolate; }
 .widgetNews .news-block .bullet-mask { z-index: -1; }
 
 /* Footer logo item: the data carries hard <br>s tuned for another column width,
    so a bare "de" ended up alone on a line. Breaks are stripped in the JSX.
-   The row must span the widget — it used to be sized by its own text. */
+   The row must span the widget â€” it used to be sized by its own text. */
 .dualWidgetWrap .infoWidgetWrap .footer { width: 100%; }
 .dualWidgetWrap .footerSlide h4 { text-wrap: balance; }
 @media (max-width: 575px) {
-  /* keep the text column readable on phones — the fixed 140px logo box ate it */
+  /* keep the text column readable on phones â€” the fixed 140px logo box ate it */
   .dualWidgetWrap .footerSlide img { width: 100px !important; height: 44px !important; margin-right: 14px !important; }
 }
 
@@ -231,7 +231,7 @@ a:hover {
   .mediaTrack { transition-duration: 0.01ms !important; }
 }
 
-/* Solution pages — solutions grid must not inherit homepage hero-slide flex rules */
+/* Solution pages â€” solutions grid must not inherit homepage hero-slide flex rules */
 .solutionsBranch .slides {
   display: block !important;
   margin-top: 0 !important;
@@ -257,16 +257,16 @@ a:hover {
   background-position: 50%;
 }
 
-/* Text features — items must stack vertically, not as flex columns */
+/* Text features â€” items must stack vertically, not as flex columns */
 .widget-text-features .features .items { display: block !important; }
 .widget-text-features .features .items .item { display: flex; width: 100%; }
 .widget-text-features .features .items .item .right { flex: 1; min-width: 0; }
 
 /* Prevent decorative absolute elements (200vw backgrounds, offset bullet-masks) from widening the page.
-   Only on html — on body it would turn body into a second scroll container (double scrollbar). */
+   Only on html â€” on body it would turn body into a second scroll container (double scrollbar). */
 html { overflow-x: hidden; }
 
-/* Landing dual-widget — right-side photo must be full-size, not logo-thumbnail */
+/* Landing dual-widget â€” right-side photo must be full-size, not logo-thumbnail */
 .dualWidgetWrap .custom-column { padding: 0; }
 .dualWidgetWrap .custom-column img { max-height: none; width: 100%; }
 
@@ -279,12 +279,12 @@ html { overflow-x: hidden; }
 
 /* Footer menu columns had no gap between them: a heading is a few px wider than
    its column (leaf 6 + 10px margin + text), so "Companie" ran into the next
-   column's leaf at ≤1100px */
+   column's leaf at â‰¤1100px */
 .footer .menu-container { column-gap: 40px; }
 .footer .links-component .header .title { white-space: nowrap; }
 
-/* News cards — the whole card is the link, so it needs the hand cursor everywhere.
-   Hover used to swap font-weight (400→500/600), which re-wrapped the clamped
+/* News cards â€” the whole card is the link, so it needs the hand cursor everywhere.
+   Hover used to swap font-weight (400â†’500/600), which re-wrapped the clamped
    title and made the text jump between lines. Keep the weight, lift the card. */
 .big-post, .small-post { cursor: pointer; }
 /* decorative SVG covers the left half of the news block and swallowed the
@@ -305,7 +305,7 @@ html { overflow-x: hidden; }
 .arrow-btn { transition: background-color 0.3s ease; }
 .big-post .arrow-btn svg path, .small-post .arrow-btn svg path { transition: stroke 0.3s ease; }
 
-/* Article page — title, hero image and body share one column, as on the old
+/* Article page â€” title, hero image and body share one column, as on the old
    site; the page header used to sit at container width while the body was
    capped at 860px, so the two left edges did not line up */
 .article-page .page-header { background: #fff; }
@@ -346,7 +346,7 @@ html { overflow-x: hidden; }
 .article-page .typography figure img { display: block; width: 100%; height: auto; }
 .article-page .typography figcaption { margin-top: 8px; font-size: 13px; line-height: 20px; color: #8a8a8a; text-align: center; }
 @media (max-width: 767px) {
-  /* the global ".header h1{font-size:40px!important}" (≤425px) otherwise wins —
+  /* the global ".header h1{font-size:40px!important}" (â‰¤425px) otherwise wins â€”
      PageHeader's wrapper is a .header */
   .article-page .header h1 { font-size: 28px !important; line-height: 120% !important; margin: 8px 0 22px; }
   .article-page .typography h2 { font-size: 22px; margin: 32px 0 12px; }
@@ -355,7 +355,7 @@ html { overflow-x: hidden; }
   .article-page .typography li { line-height: 24px; }
 }
 
-/* About page — the company description now carries h2 sections and lists
+/* About page â€” the company description now carries h2 sections and lists
    (it used to be one flat block of paragraphs) */
 .about-page .sectionDescription h2 {
   font-size: 26px;
@@ -375,7 +375,7 @@ html { overflow-x: hidden; }
 .dualWidgetWrap .widget-accordion .accordions .item .right{width:auto!important;flex:1;padding-left:0!important;padding-bottom:0!important;padding-top:0!important}
 .dualWidgetWrap .widget-accordion .accordions .item{padding:15px 0!important}
 
-/* HoReCa solution pages — the hero copy is longer than the other pages',
+/* HoReCa solution pages â€” the hero copy is longer than the other pages',
    so on phones it overflows the fixed 471.6px hero height */
 @media (max-width: 575px) {
   .horeca-solution-page .widgetBusinessBranch .background { height: auto; }
@@ -387,7 +387,7 @@ html { overflow-x: hidden; }
   }
 }
 
-/* HoReCa solution tabs — black strip overlaying the hero bottom (old-site look).
+/* HoReCa solution tabs â€” black strip overlaying the hero bottom (old-site look).
    Height 0 so the strip eats into the hero instead of adding a section. */
 .solution-tabs { position: relative; height: 0; z-index: 20; }
 .solution-tabs .container { position: relative; }
@@ -411,29 +411,30 @@ html { overflow-x: hidden; }
   .solution-tabs .subCategory-card { flex: 1 1 calc(50% - 5px); }
 }
 
-/* Surveillance / digital-signage sub-pages: same overlay strip as the live site,
-   but the tabs are fixed 160px cards in a single horizontally scrollable row. */.solution-tabs--scroll .tabs { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; padding-bottom: 12px; }
-.solution-tabs--scroll .subCategory-card { flex: 0 0 160px; width: 160px; }
+/* Surveillance / digital-signage sub-pages: overlay strip with all tabs in one
+   row (equal widths, no scrollbar), flush against the section below. */
+.solution-tabs--scroll .tabs { flex-wrap: nowrap; overflow: visible; padding-bottom: 0; }
+.solution-tabs--scroll .subCategory-card { flex: 1 1 0; width: auto; min-width: 0; }
 .solution-tabs--scroll .subCategory-card.active { background: #f2f2f2; border-top-color: #e72d35; }
 .solution-tabs--scroll .subCategory-card.active .subCategory-title { color: #e72d35; font-weight: 500; }
 @media (max-width: 1202px) {
   .solution-tabs--scroll { height: 0; }
   .solution-tabs--scroll .tabs { position: absolute; bottom: 0; flex-wrap: nowrap; padding-top: 0; }
-  .solution-tabs--scroll .subCategory-card { flex: 0 0 160px; }
+  .solution-tabs--scroll .subCategory-card { flex: 1 1 0; }
 }
 
 /* Image galleries: rows were left-packed, leaving the whole block off-centre */
 .horeca-solution-page .widgetImages .row.flex { justify-content: center; }
 
-/* Prices already read "39 €/lună" — the component's separate "/" would double it */
+/* Prices already read "39 â‚¬/lunÄƒ" â€” the component's separate "/" would double it */
 .horeca-solution-page .widget-pricing-box .pricing .time { display: none; }
 
 /* --- HoReCa solution pages: blocks that had no styles yet (old-site look) --- */
 
-/* widget-dual-title-video — copy left, video thumbnail right */
-.dual-item { background: linear-gradient(90deg, #fff 80px, #f2f2f2 0); }
-.dual-item .flex-item { display: flex; gap: 40px; padding: 40px 15px; align-items: flex-start; }
-.dual-item .title-parent { flex: 0 0 38%; max-width: 38%; }
+/* widget-dual-title-video â€” copy left, video thumbnail right */
+.dual-item { background: linear-gradient(90deg, #fff calc((100vw - 1200px) / 3), #f2f2f2 0); }
+.dual-item .flex-item { display: flex; gap: 40px; padding: 40px 15px; align-items: stretch; }
+.dual-item .title-parent { flex: 0 0 44%; max-width: 44%; }
 .dual-item .title.container,
 .dual-item .content.container { padding: 0; width: auto; max-width: none; }
 .dual-item .title h1,
@@ -441,9 +442,10 @@ html { overflow-x: hidden; }
 .dual-item .sectionDescription { font-size: 16px; line-height: 30px; color: #161616; }
 .dual-item .video-container { flex: 1 1 0; min-width: 0; }
 .dual-item .video-placeholder { display: block; position: relative; }
-.dual-item .video-placeholder img { display: block; width: 100%; height: auto; }
+.dual-item .video-placeholder img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dual-item .video-container { display: flex; }
 
-/* widget-solution-item-description — steps with arrows */
+/* widget-solution-item-description â€” steps with arrows */
 .item-box { padding: 60px 15px; }
 .item-box .title { font-weight: 300; font-size: 48px; line-height: 120%; color: #161616; margin-bottom: 45px; }
 .item-box .flex-item { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
@@ -454,7 +456,7 @@ html { overflow-x: hidden; }
 .item-box .title-card { font-weight: 500; font-size: 28px; line-height: 110%; color: #161616; margin-top: 35px; }
 .item-box .title-description { font-size: 16px; line-height: 24px; color: #464646; margin-top: 10px; }
 
-/* widget-news-slider — big project photo with caption and prev/next */
+/* widget-news-slider â€” big project photo with caption and prev/next */
 .horeca-news { padding: 40px 0 50px; }
 .horeca-news .news-title { font-weight: 300; font-size: 48px; line-height: 120%; color: #161616; margin-bottom: 30px; }
 .horeca-news .news-photo { position: relative; height: 525px; overflow: hidden; background: #f2f2f2; }
@@ -514,3 +516,139 @@ html { overflow-x: hidden; }
 }
 
 .solution-video-placeholder { aspect-ratio: 16 / 9; min-height: 0; height: auto; }
+
+/* --- solution sub-pages: intro block --- */
+/* breadcrumbs sit on white, only the intro below carries the grey background */
+.solution-subpage .bottom-breadcrumbs { background: #fff; }
+/* give the copy a wider column so the section does not stretch so far down */
+.solution-subpage .dual-item .title-parent { flex: 1 1 52%; max-width: none; }
+.solution-subpage .dual-item .video-container { flex: 1 1 42%; max-width: none; }
+.solution-subpage .dual-item .sectionDescription { line-height: 28px; }
+/* default "no video" placeholder, like the live widget */
+.video-placeholder--empty {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 340px; height: 100%; background: transparent;
+}
+.video-placeholder.is-playable { position: relative; cursor: pointer; display: block; }
+.video-play-triangle {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: 0; height: 0; border-style: solid;
+  border-width: 22px 0 22px 36px; border-color: transparent transparent transparent #fff;
+  filter: drop-shadow(0 0 8px rgba(0,0,0,.45));
+}
+.video-modal {
+  position: fixed; inset: 0; z-index: 2000; background: rgba(0,0,0,.82);
+  display: flex; align-items: center; justify-content: center; padding: 24px;
+}
+.video-modal__frame {
+  position: relative; width: min(1100px, 92vw); aspect-ratio: 16 / 9; background: #000;
+}
+.video-modal__frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+.video-modal__close {
+  position: absolute; top: -42px; right: 0; width: 32px; height: 32px;
+  border: 0; border-radius: 50%; background: #fff; color: #161616;
+  font-size: 22px; line-height: 1; cursor: pointer;
+}
+
+.solution-subpage .dual-item .title-parent { flex: 1 1 48%; }
+.solution-subpage .dual-item .video-container { flex: 1 1 48%; display: flex; align-items: flex-start; justify-content: center; }
+.video-placeholder--empty { width: 100%; min-height: 360px; }
+
+.solution-subpage .video-container .video-placeholder--empty,
+.video-container .video-placeholder--empty {
+  display: flex; align-items: center; justify-content: center; width: 100%; min-height: 360px;
+}
+
+/* Category pages are scraped with every card in the DOM; show 16 like the live
+   pagination and reveal the rest from the "Mai multe" button. */
+.products-list .row.is-paged > *:nth-child(n+17) { display: none; }
+
+/* The generic .overlay rule pins the fade to the top; the read-more fade belongs
+   to the bottom edge, just above the "Extinde" link. */
+.product-page .read-more .overlay { top: auto; bottom: 50px; width: 100%; }
+
+/* Intro "title + copy" block: the copy must start at the same level as the title */
+.dual-widgets .right .sectionDescription > p:first-child { margin-top: 0; }
+/* decorative red frames are drawn over the card row so the line stays continuous
+   above the cards (was hidden behind the white card boxes) */
+.widget-red-features .container .background,
+.solutionsBranch .container .background-red { z-index: 3; }
+
+/* red frame: keep its top border above the card row, never touching the cards */
+.widget-red-features .container .background { height: calc(100% + 30px); }
+
+/* Dual "title + copy" blocks use the same 16px/30px typography and full column
+   width as the live site (the local rules forced 20px in a 400px box). */
+.dual-widgets .right .sectionDescription,
+.dual-widgets .right .sectionDescription p { font-size: 16px; max-width: none; }
+
+.dual-widgets .right .sectionDescription p { width: auto; }
+
+
+/* News list cards: image on the left, copy on the right (live "small-post" look) */
+.small-post .body { display: flex; }
+.small-post .body > .left { width: 50%; }
+.small-post .body > .left .background { width: 100%; height: 100%; background-size: cover; background-position: 50%; background-repeat: no-repeat; }
+.small-post .body > .right { width: 50%; position: relative; }
+.small-post .body > .right .content { height: 100%; }
+
+/* Consultation page: breathing room between the copy and the partners block */
+.consult-page .paragraph-section { padding-bottom: 60px; }
+
+/* decorative red frames must not swallow clicks on the cards underneath */
+.widget-red-features .container .background,
+.solutionsBranch .container .background-red { pointer-events: none; }
+
+/* Breadcrumb chevrons: live site uses 5x8px; local components set bigger ones */
+.breadcrumb svg { width: 5px; height: 8px; color: #737373; }
+
+/* the strip variant lets cards grow with wrapped labels (no clipped text) */
+.solution-tabs--scroll .tabs { align-items: stretch; }
+.solution-tabs--scroll .subCategory-card { height: auto; }
+
+
+/* ---- Motion: production polish (Jakub-weighted, Emil restraint) ----
+   Press feedback on controls + a soft "materializing" enter for swapped media.
+   Only transform/opacity/filter are animated, and everything degrades under
+   prefers-reduced-motion. */
+:where(.btn, button, .button, .carousel-arrow, .news-arrow, .btn-nav, .arrow-btn, .extend-button .button, .load-more) {
+  transition:
+    background-color 0.18s var(--ease-out),
+    color 0.18s var(--ease-out),
+    border-color 0.18s var(--ease-out),
+    opacity 0.18s var(--ease-out),
+    transform 0.12s var(--ease-out);
+}
+:where(.btn, button, .button, .carousel-arrow, .news-arrow, .btn-nav, .arrow-btn, .extend-button .button, .load-more):active {
+  transform: scale(0.97);
+}
+
+@keyframes contentSwapIn {
+  from { opacity: 0; transform: translateY(6px) scale(1.012); filter: blur(4px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+.product-gallery .slide-img,
+.news-photo > img,
+.single-post .current-image {
+  animation: contentSwapIn 0.42s var(--ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(.btn, button, .button, .carousel-arrow, .news-arrow, .btn-nav, .arrow-btn, .extend-button .button, .load-more):active {
+    transform: none;
+  }
+  .product-gallery .slide-img,
+  .news-photo > img,
+  .single-post .current-image {
+    animation-duration: 0.01ms;
+  }
+}
+
+/* `Vezi toate` swaps the logo strip for a grid - fade the new content in */
+.partnersGrid { animation: contentSwapIn 0.35s var(--ease-out) both; }
+
+/* Extra products revealed by the category page `Mai multe` button */
+.more-products { display: none; }
+.more-products.is-open { display: flex; }
+
+/* Testimonial + award row: same soft enter as the other swapping content */.widgetEntrust .slideContent { animation: contentSwapIn 0.45s var(--ease-out) both; }.footerSlide { animation: contentSwapIn 0.4s var(--ease-out) both; }.owl-dot span { transition: background-color 0.2s var(--ease-out), transform 0.2s var(--ease-out); }.owl-dot.active span { transform: scale(1.2); }

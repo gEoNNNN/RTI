@@ -14,7 +14,7 @@ export default function ConsultPage() {
   const paragraph = (page.widgets[2].payload || {}).paragraph || '';
   const partners = page.widgets[3].payload || {};
   return (
-    <div className="site__body">
+    <div className="site__body consult-page">
       {/* widget-1: page header */}
       <div
         className="page-header widget bg-image"

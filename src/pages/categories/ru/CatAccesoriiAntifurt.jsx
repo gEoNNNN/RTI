@@ -1,4 +1,5 @@
 import React from 'react';
+import LoadMoreProducts from '../../../components/LoadMoreProducts';
 import { Link } from 'react-router-dom';
 
 export default function CatAccesoriiAntifurt() {
@@ -662,6 +663,7 @@ export default function CatAccesoriiAntifurt() {
                           </div>
                         </div>
                       </div>
+                      <LoadMoreProducts slug="accesorii-antifurt" />
                       <div className="products-view__pagination">
                         <app-pagination>
                           <div className="pagination justify-content-center">

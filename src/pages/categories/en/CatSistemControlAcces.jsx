@@ -1,4 +1,5 @@
 import React from 'react';
+import LoadMoreProducts from '../../../components/LoadMoreProducts';
 import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
@@ -715,6 +716,7 @@ export default function CatSistemControlAcces() {
                           </div>
                         </div>
                       </div>
+                      <LoadMoreProducts slug="sistem-control-acces" />
                       <div className="products-view__pagination">
                         <app-pagination>
                           <div className="pagination justify-content-center">

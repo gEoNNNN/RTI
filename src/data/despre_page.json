@@ -353,6 +353,45 @@
     }
    },
    {
+    "type": "dual-widget",
+    "left": {
+     "widget": {
+      "type": "video-widget",
+      "payload": {
+       "video": {
+        "url": "https://www.youtube.com/watch?v=6hZerpOQGKw",
+        "image": {
+         "mimetype": "image/png",
+         "path": "public/widgets/files/137e22ed-30ca-4fa8-b151-42ee9d7b15be.png"
+        }
+       },
+       "layout": "BULLET",
+       "paddingZero": true
+      }
+     }
+    },
+    "right": {
+     "widget": {
+      "type": "widget-user-quote",
+      "payload": {
+       "quote": "Conlucram cu antreprenori din toata Moldova, oferindu-le solutii de automatizare reiesind din complexitatea proceselor de afaceri. Misiunea noastra este sa incurajam afacerile sa creasca, incepand cu deschiderea afacerii si finisand cu dezvoltarea unei retele de anvergura.",
+       "author": {
+        "image": {
+         "mimetype": "image/png",
+         "path": "public/widgets/files/c11d48ea-9478-4fb7-ac2d-bc0d62692b54.png"
+        },
+        "name": "Ruslan Ivanov",
+        "bio": "Director general RTI",
+        "social": {
+         "text": "@ruslaniv_rti",
+         "link": "https://www.facebook.com/rticompanygroup/"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
     "name": "Empty Space-76-30",
     "type": "widget-empty-space",
     "payload": {

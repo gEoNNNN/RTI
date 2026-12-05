@@ -1,4 +1,5 @@
 import React from 'react';
+import LoadMoreProducts from '../../../components/LoadMoreProducts';
 import SeoText from '../../../components/SeoText';
 import { Link } from 'react-router-dom';
 
@@ -767,6 +768,7 @@ export default function CatScanereCoduriDeBare() {
                           </div>
                         </div>
                       </div>
+                      <LoadMoreProducts slug="scanere-coduri-de-bare" />
                       <div className="products-view__pagination">
                         <app-pagination>
                           <div className="pagination justify-content-center">

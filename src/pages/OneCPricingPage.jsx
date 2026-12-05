@@ -57,7 +57,7 @@ export default function OneCPricingPage() {
                   const last = i === breadcrumbs.length - 1;
                   return (
                     <li key={i} className={`bc-item ${last ? 'active' : ''}`} aria-current={last ? 'page' : undefined}>
-                      {c.link && !last ? <Link to={c.link}>{c.title}</Link> : <span>{c.title}</span>}
+                      {c.link && !last ? <Link to={c.link}>{c.title.trim()}</Link> : <span>{c.title.trim()}</span>}
                       {!last && <ChevronRight />}
                     </li>
                   );
